@@ -8,6 +8,7 @@ Usage:
   py tools/serve.py [port]   (default: 8080)
 """
 import http.server
+import io
 import json
 import os
 import socketserver
@@ -24,13 +25,73 @@ import split_audio
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
 
 
+class LimitedStream(io.RawIOBase):
+    """Wrapper that reads only up to `length` bytes from an underlying stream."""
+    def __init__(self, f, length):
+        self.f = f
+        self.remaining = length
+
+    def readinto(self, b):
+        if self.remaining <= 0:
+            return 0
+        to_read = min(len(b), self.remaining)
+        chunk = self.f.read(to_read)
+        if not chunk:
+            return 0
+        n = len(chunk)
+        b[:n] = chunk
+        self.remaining -= n
+        return n
+
+    def readable(self):
+        return True
+
+    def close(self):
+        self.f.close()
+
+
 class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, Range")
+        self.send_header("Access-Control-Expose-Headers", "Content-Range, Content-Length, Accept-Ranges")
+        self.send_header("Accept-Ranges", "bytes")
         self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
         super().end_headers()
+
+    def send_head(self):
+        path = self.translate_path(self.path)
+        if not os.path.exists(path) or os.path.isdir(path):
+            return super().send_head()
+
+        range_header = self.headers.get("Range")
+        if not range_header or not range_header.startswith("bytes="):
+            return super().send_head()
+
+        try:
+            total_size = os.path.getsize(path)
+            parts = range_header.replace("bytes=", "").split("-")
+            start = int(parts[0]) if parts[0] else 0
+            end = int(parts[1]) if parts[1] else total_size - 1
+            if start >= total_size or end >= total_size or start > end:
+                self.send_error(416, "Requested Range Not Satisfiable")
+                return None
+
+            length = end - start + 1
+            f = open(path, "rb")
+            f.seek(start)
+
+            self.send_response(206)
+            self.send_header("Content-Type", self.guess_type(path))
+            self.send_header("Content-Range", f"bytes {start}-{end}/{total_size}")
+            self.send_header("Content-Length", str(length))
+            self.send_header("Accept-Ranges", "bytes")
+            self.end_headers()
+            return io.BufferedReader(LimitedStream(f, length))
+        except Exception:
+            return super().send_head()
+
 
     def do_OPTIONS(self):
         self.send_response(200)
