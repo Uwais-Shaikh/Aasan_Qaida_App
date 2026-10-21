@@ -51,38 +51,42 @@
 @lesson Sabaq 1/4 · Murakkabaat
 @title Murakkabaat
 @note Mile hue huroof ko "murakkabaat" kehte hain.
-@note Takhti ke 29 huroof mein se ye 9 huroof likhne mein kabhi aadhe nahin hote: د ذ ر ز ط ظ ء و ه. Isliye murakkabaat mein inki mustaqil pehchaan karaane ki zaroorat nahin hai. Baaqi huroof ka sabaq in majmoo'on ke aitibaar se padhaaen.
-@section Huroof ke majmoo'e {cols=8 size=l}
+@note Takhti ke 29 huroof mein se ye 9 huroof likhne mein kabhi aadhe nahin hote. Isliye murakkabaat mein inki mustaqil pehchaan karaane ki zaroorat nahin hai. Baaqi huroof ka sabaq in majmoo'on ke aitibaar se padhaaen.
+@section Ye 9 huroof kabhi aadhe nahin hote {kind=groups}
+د ذ ر ز ط ظ ء و ه
+@section Huroof ke majmoo'e {kind=groups}
 ا ب ت ث ن ی
 ج ح خ
 س ش
+/
 ص ض
 ل
 ك م
 ف ق
 ع غ
 @title Huroof ki shaklen (Ibtidaai, Darmiyaani, Aakhiri)
-@section Huroof ki shaklen {cols=4 size=xl}
-ب | ببب
-ت | تتت
-ث | ثثث
-ن | ننن
-ی | ییی
-ج | ججج
-ح | ححح
-خ | خخخ
-س | سسس
-ش | ششش
-ص | صصص
-ض | ضضض
-ع | ععع
-غ | غغغ
-ف | ففف
-ق | ققق
-ك | ككك
-م | ممم
-ل | للل
-ا | لا
+@section Huroof ki shaklen {cols=4 kind=shapes}
+# mufrad | ibtidaai | darmiyaani | aakhiri  (ـ = tatweel, sirf shakl dikhane ke liye)
+ب | بـ | ـبـ | ـب
+ت | تـ | ـتـ | ـت
+ث | ثـ | ـثـ | ـث
+ن | نـ | ـنـ | ـن
+ی | یـ | ـیـ | ـی
+ج | جـ | ـجـ | ـج
+ح | حـ | ـحـ | ـح
+خ | خـ | ـخـ | ـخ
+س | سـ | ـسـ | ـس
+ش | شـ | ـشـ | ـش
+ص | صـ | ـصـ | ـص
+ض | ضـ | ـضـ | ـض
+ع | عـ | ـعـ | ـع
+غ | غـ | ـغـ | ـغ
+ف | فـ | ـفـ | ـف
+ق | قـ | ـقـ | ـق
+ك | كـ | ـكـ | ـك
+م | مـ | ـمـ | ـم
+ل | لـ | ـلـ | ـل
+ا | ـا | لا
 
 @page 5
 @lesson Sabaq 2/1 · Murakkabaat

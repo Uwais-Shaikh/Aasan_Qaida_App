@@ -67,9 +67,14 @@ html, body {
 }
 
 /* App container */
+/* js/fit.js sets the size to a 1920x1080-based frame and scales it to the real screen */
 #app {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
+  transform-origin: 0 0;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -308,21 +313,19 @@ html, body {
   padding: 24px 28px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
   font-size: 20px;
   line-height: 1.42;
   color: #633806;
   flex: none;
   overflow: hidden;
+  height: 100%;
 }
 
 .side-content {
-  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 12px;
-  overflow-y: auto;
-  min-height: 0;
 }
 
 .side h3 {
@@ -338,9 +341,22 @@ html, body {
   flex-direction: column;
   gap: 10px;
   font-size: 19px;
-  flex: 1;
+  flex: 1 1 auto;
   overflow-y: auto;
-  min-height: 0;
+  overflow-x: hidden;
+  min-height: 180px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* No scrollbars on TV: scrolling follows the remote focus (and still works with touch/wheel) */
+.side-notes, .sheet, .home, .cards, .body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.side-notes::-webkit-scrollbar, .sheet::-webkit-scrollbar, .home::-webkit-scrollbar,
+.cards::-webkit-scrollbar, .body::-webkit-scrollbar {
+  display: none;
 }
 
 /* Rule / Qayda audio card in sidebar */
@@ -354,6 +370,7 @@ html, body {
   border: 2px solid rgba(239, 159, 39, 0.3);
   box-shadow: 0 4px 12px rgba(99, 56, 6, 0.05);
   transition: all 0.25s ease;
+  flex: none;
 }
 
 .rule-card.playing {
@@ -402,63 +419,61 @@ html, body {
 .now {
   margin-top: auto;
   background: #ffffff;
-  border-radius: 22px;
-  padding: 16px 14px;
+  border-radius: 20px;
+  padding: 12px 14px;
   text-align: center;
-  box-shadow: 0 6px 16px rgba(99, 56, 6, 0.08);
-  flex: none;
+  box-shadow: 0 4px 14px rgba(99, 56, 6, 0.08);
+  flex: 0 0 auto;
+  max-height: 190px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .now .prompt-text {
-  font-size: 20px;
+  font-size: 15px;
   color: var(--muted);
   font-weight: 700;
-  margin-bottom: 6px;
+  margin-bottom: 2px;
+  letter-spacing: 0.5px;
 }
 
 .now .big {
-  font-size: 96px;
-  line-height: 1.25;
   color: #412402;
-  min-height: 120px;
+  min-height: 55px;
+  max-height: 85px;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
+  line-height: 1.25;
+}
+
+.now .big .ar {
+  display: inline-block;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: center;
+  max-width: 100%;
 }
 
 .now .say {
-  font-size: 24px;
+  font-size: 18px;
   font-weight: 700;
   color: #D85A30;
-  min-height: 32px;
+  min-height: 22px;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
 }
 
 .steps {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 10px;
-}
-
-.steps span {
-  background: var(--sun);
-  color: #633806;
-  border-radius: 999px;
-  padding: 5px 14px;
-  font-size: 17px;
-  font-weight: 700;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-
-.steps span.cur {
-  background: var(--coral);
-  color: #ffffff;
-}
-
-.steps span.past {
-  background: var(--leaf);
-  color: #27500A;
+  display: none !important;
 }
 
 /* Right sheet area */
@@ -763,7 +778,9 @@ html, body {
 /* ============================================================
    RESPONSIVE DESIGN (Mobile & Portrait / Small Screens)
    ============================================================ */
-@media (max-width: 900px), (max-height: 600px) and (orientation: landscape) {
+/* Keep in sync with isCompact() in js/fit.js: phones in portrait and very short windows.
+   TVs (even with a 960x540 CSS viewport) use the scaled 1920x1080 layout instead. */
+@media (orientation: portrait) and (max-width: 900px), (max-height: 419px) {
   html, body, #app {
     overflow-x: hidden !important;
     max-width: 100vw;
@@ -873,6 +890,9 @@ html, body {
   }
   .side {
     width: 100%;
+    max-width: 100vw;
+    height: auto;
+    flex: none;
     padding: 12px;
     gap: 8px;
     font-size: 14px;
@@ -884,6 +904,12 @@ html, body {
   }
   .side-notes {
     font-size: 13px;
+    min-height: 0;
+    flex: none;
+  }
+  .side-content, .side-notes, .rule-card, .now {
+    max-width: 100%;
+    min-width: 0;
   }
   .now {
     padding: 8px;
@@ -920,13 +946,13 @@ html, body {
     box-sizing: border-box;
   }
   .tile .ar {
-    font-size: 42px;
+    font-size: 42px !important;
   }
   .tile.single .ar {
-    font-size: 48px;
+    font-size: 48px !important;
   }
   .tile.word .ar {
-    font-size: 36px;
+    font-size: 36px !important;
   }
   .line {
     min-height: 52px;
@@ -935,7 +961,10 @@ html, body {
     box-sizing: border-box;
   }
   .line .ar {
-    font-size: 28px;
+    font-size: 28px !important;
+  }
+  .side-content {
+    font-size: 14px !important;
   }
   .foot {
     height: 46px;

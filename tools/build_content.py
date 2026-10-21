@@ -12,6 +12,8 @@ Syntax of qaida.txt (one directive per line, '#' starts a comment line):
 Section options:
   cols   tiles per row (default 4)
   kind   grid (default) | lines (one wide tile per line, for phrases/ayaat)
+         | groups (one joined strip of letter boxes per line, e.g. letter families; '/' = new row)
+         | shapes (one card per line: "mufrad | ibtidaai | darmiyaani | aakhiri" letter forms)
   size   s | m | l | xl  Arabic font size of the tiles
   hijje / rawan   recording key (recordings/SABAQ NO-<key>.mp3). Items of all sections that
                   share a key are numbered in book order; that order must match the recording.
@@ -81,6 +83,16 @@ def parse(src_text):
             continue
         if section is None:
             sys.exit(f"line {lineno}: item row outside a @section: {line}")
+        if section["kind"] == "groups":
+            if line == "/":  # row break, layout only
+                section["items"].append({"t": "/", "letters": [], "br": True})
+                continue
+            section["items"].append({"t": line, "letters": line.split()})
+            continue
+        if section["kind"] == "shapes":
+            cells = [c.strip() for c in line.split("|")]
+            section["items"].append({"t": cells[0], "forms": cells[1:]})
+            continue
         if section["kind"] == "lines":
             cells = [line]
         elif "|" in line:

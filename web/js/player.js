@@ -55,14 +55,11 @@
     var stepsEl = document.getElementById('stepsContainer');
 
     if (bigW) {
-      bigW.className = 'big ar hw';
-      bigW.innerHTML = '<span class="L" style="color:var(--accent);font-size:1.6rem">قاعدہ / ہدایت</span>';
+      bigW.className = 'big ar';
+      bigW.innerHTML = '<span class="ar" style="font-size:36px;color:#993C1D">قاعدہ / ہدایت</span>';
     }
     if (nowSay) {
       nowSay.textContent = 'Qayda sun rahe hain...';
-    }
-    if (stepsEl) {
-      stepsEl.innerHTML = '<span>🔊 Qayda / Rule</span>';
     }
 
     audio.src = 'audio/' + key + '/rule.mp3';
@@ -233,28 +230,9 @@
           }
         }
 
-        // Update Big Word in Now Playing
-        if (bigW) {
-          bigW.classList.toggle('all', isWhole);
-          var bigSpans = bigW.querySelectorAll('.L');
-          for (var b = 0; b < bigSpans.length; b++) {
-            var bCur = activeLetters.indexOf(b) !== -1;
-            var bPast = !isWhole && (b < activeLetters[0]);
-            bigSpans[b].className = 'L' + (isWhole ? '' : bPast ? ' d' : bCur ? ' c' : '');
-          }
-        }
-
-        // Update say text
-        if (nowSay && curPart.say) {
+        // Update say text only if in hijje mode
+        if (nowSay && curPart.say && (currentItem && currentItem.isHijje)) {
           nowSay.textContent = curPart.say;
-        }
-
-        // Update step pills
-        if (stepsEl) {
-          var stepSpans = stepsEl.children;
-          for (var s = 0; s < stepSpans.length; s++) {
-            stepSpans[s].className = (s < curPartIdx) ? 'past' : (s === curPartIdx) ? 'cur' : '';
-          }
         }
       }
 
@@ -279,6 +257,7 @@
     }
 
     currentItem = item;
+    item.isHijje = (mode === 'hijje');
     isPlaying = true;
 
     // Highlight playing tile
@@ -290,20 +269,29 @@
       } catch (e) {}
     }
 
-    // Populate Now Playing Box
+    // Populate Now Playing Box cleanly without breaking Arabic letters
     var bigW = document.getElementById('bigW');
     var nowSay = document.getElementById('nowSay');
-    var stepsEl = document.getElementById('stepsContainer');
 
     if (bigW) {
-      bigW.className = 'big ar hw';
-      bigW.innerHTML = QaidaArabic.renderShapedWord(item.t);
+      bigW.className = 'big ar';
+      var text = item.t || '';
+      var cleanChars = text.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\s]/g, '').length;
+      var fs = 72;
+      if (cleanChars > 16) fs = 34;
+      else if (cleanChars > 10) fs = 42;
+      else if (cleanChars > 5) fs = 54;
+      else if (cleanChars > 2) fs = 64;
+
+      bigW.innerHTML = '<span class="ar" style="font-size:' + fs + 'px">' + text + '</span>';
     }
     if (nowSay) {
-      nowSay.textContent = '';
-    }
-    if (stepsEl) {
-      stepsEl.innerHTML = '';
+      var clusters = QaidaArabic.splitClusters(item.t);
+      if (clusters.length === 1) {
+        nowSay.textContent = QaidaArabic.describeCluster(clusters[0] || item.t);
+      } else {
+        nowSay.textContent = '';
+      }
     }
 
     var url = getAudioUrl(item, mode);
@@ -327,15 +315,6 @@
       }
       if (!parts) {
         parts = QaidaArabic.generateDefaultParts(item.t, dur, isHijje);
-      }
-
-      // Render step pills in now playing
-      if (stepsEl && parts.length > 1) {
-        var pillsHtml = '';
-        for (var p = 0; p < parts.length; p++) {
-          pillsHtml += '<span>' + (parts[p].say || '') + '</span>';
-        }
-        stepsEl.innerHTML = pillsHtml;
       }
 
       startSyncLoop(item, parts);

@@ -182,10 +182,8 @@
     // Reset Now Playing Box
     var bigW = document.getElementById('bigW');
     var nowSay = document.getElementById('nowSay');
-    var stepsEl = document.getElementById('stepsContainer');
-    if (bigW) bigW.innerHTML = '<span class="L" style="color:#c9b89a">...</span>';
+    if (bigW) bigW.innerHTML = '<span class="ar" style="color:#c9b89a;font-size:36px">...</span>';
     if (nowSay) nowSay.textContent = 'Harf chunein';
-    if (stepsEl) stepsEl.innerHTML = '';
 
     // 4. Right Sheet: Sections & Tiles
     var sheetContainer = document.getElementById('lessonSheet');
@@ -442,6 +440,9 @@
     renderHomeCards();
     setupEvents();
     showScreen('screenHome');
+    // index.html?screen=N opens a lesson screen directly (handy for previews and testing)
+    var m = /[?&]screen=(\d+)/.exec(window.location.search);
+    if (m) openScreen(parseInt(m[1], 10));
   }
 
   // Expose API on window
