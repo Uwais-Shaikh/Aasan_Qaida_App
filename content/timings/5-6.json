@@ -1,0 +1,428 @@
+{
+ "key": "5-6",
+ "auto": false,
+ "segments": [
+  [
+   0.35,
+   31.48
+  ],
+  [
+   32.4,
+   33.27
+  ],
+  [
+   34.22,
+   35.27
+  ],
+  [
+   36.33,
+   37.21
+  ],
+  [
+   38.17,
+   39.06
+  ],
+  [
+   40.07,
+   41.11
+  ],
+  [
+   42.15,
+   43.2
+  ],
+  [
+   44.22,
+   45.31
+  ],
+  [
+   46.26,
+   47.36
+  ],
+  [
+   48.39,
+   49.37
+  ],
+  [
+   50.47,
+   51.46
+  ],
+  [
+   52.54,
+   53.61
+  ],
+  [
+   54.61,
+   55.66
+  ],
+  [
+   56.8,
+   57.86
+  ],
+  [
+   58.92,
+   62.04
+  ],
+  [
+   63.02,
+   63.91
+  ],
+  [
+   64.98,
+   66.02
+  ],
+  [
+   67.05,
+   67.92
+  ],
+  [
+   68.88,
+   69.77
+  ],
+  [
+   70.75,
+   71.72
+  ],
+  [
+   72.85,
+   73.61
+  ],
+  [
+   74.71,
+   75.53
+  ],
+  [
+   76.76,
+   77.75
+  ],
+  [
+   78.68,
+   79.5
+  ],
+  [
+   80.59,
+   81.67
+  ],
+  [
+   82.54,
+   83.37
+  ],
+  [
+   84.39,
+   85.31
+  ],
+  [
+   86.2,
+   87.12
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 31.13,
+    "say": "alif khadi zer ee",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.87,
+    "say": "be khadi zer bee",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.05,
+    "say": "te khadi zer tee",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.88,
+    "say": "se khadi zer see",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "jeem khadi zer jee",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.04,
+    "say": "haa khadi zer hee",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.05,
+    "say": "khaa khadi zer khee",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.09,
+    "say": "daal khadi zer dee",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.1,
+    "say": "zaal khadi zer zee",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.98,
+    "say": "re khadi zer ree",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.99,
+    "say": "ze khadi zer zee",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.07,
+    "say": "seen khadi zer see",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.05,
+    "say": "sheen khadi zer shee",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.06,
+    "say": "suaad khadi zer see",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.12,
+    "say": "zuaad khadi zer zee",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "toe khadi zer tee",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.04,
+    "say": "zoe khadi zer zee",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.87,
+    "say": "ain khadi zer aee",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "ghain khadi zer ghee",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.97,
+    "say": "fe khadi zer fee",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.76,
+    "say": "qaaf khadi zer qee",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.82,
+    "say": "kaaf khadi zer kee",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.99,
+    "say": "laam khadi zer lee",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.82,
+    "say": "meem khadi zer mee",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.08,
+    "say": "noon khadi zer nee",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.83,
+    "say": "waao khadi zer wee",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.92,
+    "say": "haa khadi zer hee",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.92,
+    "say": "ی khadi zer",
+    "whole": true
+   }
+  ]
+ }
+}

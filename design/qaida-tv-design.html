@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qaida TV Design</title>
+<style>
+@font-face{font-family:Ubu;src:url(../web/fonts/Ubuntu-Bold.ttf);font-weight:700}
+@font-face{font-family:Ubu;src:url(../web/fonts/Ubuntu-Regular.ttf);font-weight:400}
+:root{
+  --cream:#FFF6E0; --sand:#FAEEDA; --orange:#EF9F27; --orange-d:#633806; --coral:#D85A30; --green:#1D9E75;
+  --pink:#F4C0D1; --pink-t:#72243E; --mint:#9FE1CB; --mint-t:#085041; --sky:#B5D4F4; --sky-t:#0C447C;
+  --sun:#FAC775; --sun-t:#633806; --lav:#CECBF6; --lav-t:#3C3489; --leaf:#C0DD97; --leaf-t:#27500A;
+  --ink:#412402; --page:#F3EFE6; --card:#fff; --muted:#6b6255;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#1d1b18;--card:#2a2723;--ink:#f3e9d8;--muted:#b9ad9a}}
+:root[data-theme="dark"]{--page:#1d1b18;--card:#2a2723;--ink:#f3e9d8;--muted:#b9ad9a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Ubu,system-ui,sans-serif;padding:24px 16px 60px}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:40px 0 6px}
+p.lead{color:var(--muted);margin:0 0 12px;font-weight:400;line-height:1.5}
+.ar{font-family:"Noto Naskh Arabic","Traditional Arabic","Sakkal Majalla","Arabic Typesetting",serif;direction:rtl;font-weight:400}
+
+/* ---- TV frame (all screens drawn at 1920x1080, scaled to fit) ---- */
+.tv{background:#222;border-radius:18px;padding:12px 12px 22px;position:relative}
+.tv:after{content:"";position:absolute;left:50%;bottom:6px;width:60px;height:5px;margin-left:-30px;border-radius:3px;background:#444}
+.fit{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;container-type:inline-size}
+.s{width:1920px;height:1080px;transform-origin:0 0;transform:scale(calc(100cqw / 1920px));background:var(--cream);color:var(--ink);display:flex;flex-direction:column;font-family:Ubu,sans-serif;color:#412402}
+@supports not (transform:scale(calc(100cqw / 1920px))){.s{zoom:.5}}
+
+.bar{height:120px;background:var(--orange);display:flex;align-items:center;gap:22px;padding:0 44px;flex:none}
+.logo{font-size:44px;font-weight:700}
+.logo-ar{margin-left:auto;font-size:52px;color:#633806}
+.btn{border-radius:999px;padding:14px 30px;font:700 30px Ubu;background:var(--sand);color:#633806;border:5px solid transparent;display:inline-flex;align-items:center;gap:12px;white-space:nowrap}
+.btn.on{background:var(--coral);color:#fff}
+.btn.go{background:var(--green);color:#fff}
+.btn.focus{border-color:#fff;box-shadow:0 0 0 6px #412402}
+.seg{display:flex;background:var(--sand);border-radius:999px;padding:5px}
+.seg .btn{padding:10px 26px}
+.title{font-size:34px;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.home{flex:1;padding:30px 60px 40px;display:flex;flex-direction:column}
+.hello{font-size:34px;color:#854F0B;margin:4px 0 26px}
+.cards{flex:1;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr);gap:26px}
+.card{border-radius:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:8px solid transparent;position:relative}
+.card .ar{font-size:130px;line-height:1.2;white-space:nowrap}
+.card .n{font-size:28px;font-weight:400}
+.card .t{font-size:34px;font-weight:700}
+.card.focus{border-color:var(--coral);transform:scale(1.08);box-shadow:0 18px 0 -6px #0002}
+.star{position:absolute;top:14px;right:18px;font-size:30px}
+
+.body{flex:1;display:flex;min-height:0}
+.side{width:440px;background:var(--sand);padding:34px 34px;display:flex;flex-direction:column;gap:20px;font-size:28px;line-height:1.45;color:#633806;flex:none}
+.side h3{margin:0;font-size:38px;color:#993C1D}
+.now{margin-top:auto;background:#fff;border-radius:28px;padding:24px;text-align:center}
+.now .big{font-size:150px;line-height:1.3;color:#412402}
+.now .say{font-size:34px;font-weight:700;color:#D85A30}
+.steps{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
+.steps span{background:var(--sun);border-radius:999px;padding:6px 16px;font-size:24px;font-weight:700}
+.steps span.cur{background:var(--coral);color:#fff}
+
+.sheet{flex:1;padding:30px 40px;display:flex;flex-direction:column;gap:18px;overflow:hidden}
+.sec{font-size:30px;font-weight:700;color:#993C1D;display:flex;align-items:center;gap:14px}
+.sec:after{content:"";flex:1;height:4px;border-radius:2px;background:#EF9F2755}
+.grid{display:grid;gap:18px;direction:rtl}
+.tile{border-radius:30px;display:flex;align-items:center;justify-content:center;border:7px solid transparent;position:relative;min-height:128px}
+.tile .ar{font-size:132px;line-height:1.15}
+.tile.word .ar{font-size:100px}
+.tile.focus{border-color:#412402}
+.tile.play{background:var(--sun)!important;border-color:var(--coral);transform:scale(1.1);z-index:2;box-shadow:0 0 0 10px #D85A3033}
+.tile.play:before{content:"\266B";position:absolute;top:8px;left:16px;font-size:34px;color:#D85A30;direction:ltr}
+.hw .L{color:#c9b89a;transition:color .2s}
+.hw .L.d{color:#412402}
+.hw .L.c{color:#D85A30;text-shadow:0 0 0 #D85A30}
+.hw.all .L{color:#1D9E75}
+.steps span.past{background:#C0DD97;color:#27500A}
+.tile.done{opacity:.55}
+.tile.mute{opacity:.45}
+.tile.mute:after{content:"\1F507";position:absolute;bottom:8px;left:14px;font-size:24px;filter:grayscale(1)}
+.line{border-radius:30px;padding:10px 40px;display:flex;align-items:center;justify-content:center;border:7px solid transparent}
+.line .ar{font-size:84px;line-height:1.5}
+
+.foot{height:84px;background:#fff8;display:flex;align-items:center;gap:20px;padding:0 44px;font-size:26px;color:#854F0B;flex:none}
+.prog{flex:1;height:18px;background:var(--sand);border-radius:9px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--green);border-radius:9px}
+.toast{position:absolute;left:50%;bottom:120px;transform:translateX(-50%);background:#412402;color:#fff;border-radius:999px;padding:20px 40px;font-size:30px}
+.rel{position:relative}
+
+/* ---- style guide ---- */
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.sw{border-radius:14px;padding:14px;min-height:96px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px}
+.sw b{font-size:15px}
+.spec{background:var(--card);border-radius:14px;padding:16px 18px;line-height:1.6;font-size:15px}
+.spec td{padding:4px 14px 4px 0;vertical-align:top}
+.spec td:first-child{color:var(--muted);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+@media (max-width:600px){h1{font-size:22px}body{padding:16px 16px 40px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Aasan Qurani Qaida — Android TV design</h1>
+<p class="lead">Saari screens 1920×1080 (TV) par banayi gayi hain. Remote: arrow keys se chunna, OK se chalana, Back se wapas, Play/Pause se poora page.</p>
+
+<!-- ================= 1. HOME ================= -->
+<h2>1. Home — sabaq chunein</h2>
+<p class="lead">Har sabaq ek bada rangeen card. Focus wala card bada hokar narangi border leta hai. Mukammal sabaq par sitara.</p>
+<div class="tv"><div class="fit"><div class="s">
+  <div class="bar"><span class="logo">Aasan Qurani Qaida</span><span class="logo-ar ar">آسان قرآنی قاعدہ</span></div>
+  <div class="home">
+    <div class="hello">Assalamu alaikum! Aaj kaunsa sabaq padhenge?</div>
+    <div class="cards">
+      <div class="card" style="background:var(--pink);color:var(--pink-t)"><span class="star">&#9733;</span><span class="ar">ا ب</span><span class="n">Sabaq 1</span><span class="t">Mufradaat</span></div>
+      <div class="card" style="background:var(--mint);color:var(--mint-t)"><span class="star">&#9733;</span><span class="ar">لا</span><span class="n">Sabaq 2</span><span class="t">Murakkabaat</span></div>
+      <div class="card focus" style="background:var(--sky);color:var(--sky-t)"><span class="ar">بَ بِ</span><span class="n">Sabaq 3</span><span class="t">Harakaat</span></div>
+      <div class="card" style="background:var(--sun);color:var(--sun-t)"><span class="ar">بَا</span><span class="n">Sabaq 4</span><span class="t">Huroof-e-madd</span></div>
+      <div class="card" style="background:var(--lav);color:var(--lav-t)"><span class="ar">بٰ</span><span class="n">Sabaq 5</span><span class="t">Harakaat-e-madd</span></div>
+      <div class="card" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">بَوْ</span><span class="n">Sabaq 6</span><span class="t">Huroof-e-leen</span></div>
+      <div class="card" style="background:var(--pink);color:var(--pink-t)"><span class="ar">بً</span><span class="n">Sabaq 7</span><span class="t">Tanween</span></div>
+      <div class="card" style="background:var(--mint);color:var(--mint-t)"><span class="ar">اَبْ</span><span class="n">Sabaq 8</span><span class="t">Jazm</span></div>
+      <div class="card" style="background:var(--sky);color:var(--sky-t)"><span class="ar">قْ</span><span class="n">Sabaq 9</span><span class="t">Qalqala</span></div>
+      <div class="card" style="background:var(--sun);color:var(--sun-t)"><span class="ar">بّ</span><span class="n">Sabaq 10</span><span class="t">Tashdeed</span></div>
+      <div class="card" style="background:var(--lav);color:var(--lav-t)"><span class="ar">مِنْ</span><span class="n">Sabaq 11–15</span><span class="t">Noon / Meem saakin</span></div>
+      <div class="card" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">ﷲ</span><span class="n">Sabaq 16–22</span><span class="t">Qawaid</span></div>
+    </div>
+  </div>
+</div></div></div>
+
+<!-- ================= 2. SABAQ - RAWAAN ================= -->
+<h2>2. Sabaq screen — Rawaan (seedha padhna)</h2>
+<p class="lead">Upar: Wapas · sabaq ka naam · Hijje/Rawaan · Poora page · Loop · Raftaar. Baayen hidayat (Roman), daayen huroof RTL tarteeb me. Remote ka focus gehra border.</p>
+<div class="tv"><div class="fit"><div class="s">
+  <div class="bar">
+    <span class="btn">&#8592; Wapas</span>
+    <span class="title">Sabaq 1/1 · Mufradaat</span>
+    <span class="btn go">&#9654; Poora page</span>
+    <span class="btn">&#8635; Loop: off</span>
+    <span class="btn">Raftaar 1x</span>
+  </div>
+  <div class="body">
+    <div class="side">
+      <h3>Nuqton ki pehchaan</h3>
+      <div>Ek nuqta (•), do nuqte (••), teen nuqte (∴).</div>
+      <div>Kisi bhi harf par OK dabayen — Qari sahab ki awaaz me sunen.</div>
+      <div class="now"><div style="font-size:26px">Harf chunein</div><div class="big ar" style="color:#c9b89a">ب</div></div>
+    </div>
+    <div class="sheet">
+      <div class="sec">Huroof-e-Tahajji</div>
+      <div class="grid" style="grid-template-columns:repeat(8,1fr)">
+        <div class="tile" style="background:var(--pink);color:var(--pink-t)"><span class="ar">ا</span></div>
+        <div class="tile focus" style="background:var(--mint);color:var(--mint-t)"><span class="ar">ب</span></div>
+        <div class="tile" style="background:var(--sky);color:var(--sky-t)"><span class="ar">ت</span></div>
+        <div class="tile" style="background:var(--sun);color:var(--sun-t)"><span class="ar">ث</span></div>
+        <div class="tile" style="background:var(--lav);color:var(--lav-t)"><span class="ar">ج</span></div>
+        <div class="tile" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">ح</span></div>
+        <div class="tile" style="background:var(--pink);color:var(--pink-t)"><span class="ar">خ</span></div>
+        <div class="tile" style="background:var(--mint);color:var(--mint-t)"><span class="ar">د</span></div>
+        <div class="tile" style="background:var(--sky);color:var(--sky-t)"><span class="ar">ذ</span></div>
+        <div class="tile" style="background:var(--sun);color:var(--sun-t)"><span class="ar">ر</span></div>
+        <div class="tile" style="background:var(--lav);color:var(--lav-t)"><span class="ar">ز</span></div>
+        <div class="tile" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">س</span></div>
+        <div class="tile" style="background:var(--pink);color:var(--pink-t)"><span class="ar">ش</span></div>
+        <div class="tile" style="background:var(--mint);color:var(--mint-t)"><span class="ar">ص</span></div>
+        <div class="tile" style="background:var(--sky);color:var(--sky-t)"><span class="ar">ض</span></div>
+        <div class="tile" style="background:var(--sun);color:var(--sun-t)"><span class="ar">ط</span></div>
+        <div class="tile" style="background:var(--lav);color:var(--lav-t)"><span class="ar">ظ</span></div>
+        <div class="tile" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">ع</span></div>
+        <div class="tile" style="background:var(--pink);color:var(--pink-t)"><span class="ar">غ</span></div>
+        <div class="tile" style="background:var(--mint);color:var(--mint-t)"><span class="ar">ف</span></div>
+        <div class="tile" style="background:var(--sky);color:var(--sky-t)"><span class="ar">ق</span></div>
+        <div class="tile" style="background:var(--sun);color:var(--sun-t)"><span class="ar">ك</span></div>
+        <div class="tile" style="background:var(--lav);color:var(--lav-t)"><span class="ar">ل</span></div>
+        <div class="tile" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">م</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">Page 1 / 75 <div class="prog"><i style="width:2%"></i></div> &#9664; Pichla &nbsp; Agla &#9654;</div>
+</div></div></div>
+
+<!-- ================= 3. HIJJE + PLAYING ================= -->
+<h2>3. Hijje mode — poora page chal raha hai</h2>
+<p class="lead">Audio ke saath <b>ek ek harf</b> roshan hota hai: jo harf bola ja raha hai woh coral rang me bada, pichle huroof gehre, aage wale halke. Aakhir me poora lafz ek saath chamakta hai (= kataba). Neeche ye chal kar dikh raha hai.</p>
+<div class="tv"><div class="fit"><div class="s">
+  <div class="bar">
+    <span class="btn">&#8592; Wapas</span>
+    <span class="title">Sabaq 3/3 Hijje · Zabar ki misaalen</span>
+    <div class="seg"><span class="btn on">Hijje</span><span class="btn" style="background:transparent">Rawaan</span></div>
+    <span class="btn on">&#10074;&#10074; Rokein</span>
+    <span class="btn">&#8635; Loop: off</span>
+    <span class="btn">Raftaar 1x</span>
+  </div>
+  <div class="body">
+    <div class="side">
+      <h3>Zabar ( ـَ )</h3>
+      <div>Zabar wale harf ko jaldi padhen, zara bhi na kheenchen.</div>
+      <div class="now">
+        <div class="big ar hw" id="bigW"><span class="L">كَ</span><span class="L">تَ</span><span class="L">بَ</span></div>
+        <div class="steps" id="steps"><span>kaaf zabar ka</span><span>te zabar ta</span><span>be zabar ba</span><span>= kataba</span></div>
+      </div>
+    </div>
+    <div class="sheet">
+      <div class="sec">Zabar ki misaalen</div>
+      <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+        <div class="tile word done" style="background:var(--pink);color:var(--pink-t)"><span class="ar">وَرَدَ</span></div>
+        <div class="tile word done" style="background:var(--mint);color:var(--mint-t)"><span class="ar">بَدَءَ</span></div>
+        <div class="tile word done" style="background:var(--sky);color:var(--sky-t)"><span class="ar">لَمَعَ</span></div>
+        <div class="tile word done" style="background:var(--sun);color:var(--sun-t)"><span class="ar">حَضَرَ</span></div>
+        <div class="tile word done" style="background:var(--lav);color:var(--lav-t)"><span class="ar">فَطَرَ</span></div>
+        <div class="tile word done" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">طَلَعَ</span></div>
+        <div class="tile word done" style="background:var(--pink);color:var(--pink-t)"><span class="ar">حَكَمَ</span></div>
+        <div class="tile word play" style="color:#412402"><span class="ar hw" id="tileW"><span class="L">كَ</span><span class="L">تَ</span><span class="L">بَ</span></span></div>
+        <div class="tile word" style="background:var(--sky);color:var(--sky-t)"><span class="ar">عَرَفَ</span></div>
+        <div class="tile word" style="background:var(--sun);color:var(--sun-t)"><span class="ar">بَصَرَ</span></div>
+        <div class="tile word" style="background:var(--lav);color:var(--lav-t)"><span class="ar">عَرَضَ</span></div>
+        <div class="tile word" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">عَزَمَ</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">&#9835; 8 / 51 baj raha hai <div class="prog"><i style="width:16%"></i></div> Page 11</div>
+</div></div></div>
+
+<!-- ================= 4. LOOP + AYAAT LINES ================= -->
+<h2>4. Loop chalu — aayaat / lambi lines</h2>
+<p class="lead">Lambi ibaarat ek poori chaudi line me. Loop button teen haalat: off → ek lafz → poora page (peela = chalu).</p>
+<div class="tv"><div class="fit"><div class="s">
+  <div class="bar">
+    <span class="btn">&#8592; Wapas</span>
+    <span class="title">Sabaq 20 · Lafz-e-Allah ke laam ka qaida</span>
+    <span class="btn go">&#9654; Poora page</span>
+    <span class="btn focus" style="background:var(--sun)">&#8635; Loop: ek lafz</span>
+    <span class="btn">Raftaar 0.75x</span>
+  </div>
+  <div class="body">
+    <div class="side">
+      <h3>Laam ka qaida</h3>
+      <div>Lafz-e-Allah se pehle zabar ya pesh ho to laam <b>pur</b> (moti awaaz).</div>
+      <div>Pehle zer ho to laam <b>baareek</b>.</div>
+      <div class="now"><div style="font-size:26px">&#8635; Baar baar chal raha hai</div><div class="say">3 martaba</div></div>
+    </div>
+    <div class="sheet">
+      <div class="sec">Misaalen</div>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="tile word" style="background:var(--pink);color:var(--pink-t);min-height:120px"><span class="ar" style="font-size:84px">قَالَ اللّٰهُ</span></div>
+        <div class="tile word play" style="min-height:120px"><span class="ar" style="font-size:84px">بِسْمِ اللّٰهِ</span></div>
+        <div class="tile word" style="background:var(--sky);color:var(--sky-t);min-height:120px"><span class="ar" style="font-size:84px">رَسُوْلُ اللّٰهِ</span></div>
+      </div>
+      <div class="sec">Aayaat</div>
+      <div class="line" style="background:var(--lav);color:var(--lav-t)"><span class="ar">ذٰلِكَ مِنْ اٰيٰتِ اللّٰهِ</span></div>
+      <div class="line" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">اَنْ تَقُوْلُوْا عَلَى اللّٰهِ مَا لَا تَعْلَمُوْنَ</span></div>
+      <div class="line" style="background:var(--sun);color:var(--sun-t)"><span class="ar">مَا نَزَّلَ اللّٰهُ بِهَا مِنْ سُلْطٰنٍ</span></div>
+    </div>
+  </div>
+  <div class="foot">Page 67 <div class="prog"><i style="width:89%"></i></div> &#9664; Pichla &nbsp; Agla &#9654;</div>
+</div></div></div>
+
+<!-- ================= 5. NO AUDIO ================= -->
+<h2>5. Jis harf ki audio abhi nahi</h2>
+<p class="lead">Tile halka + chhota mute nishaan. Dabane par neeche pyaara sa paigham.</p>
+<div class="tv"><div class="fit"><div class="s rel">
+  <div class="bar">
+    <span class="btn">&#8592; Wapas</span>
+    <span class="title">Sabaq 2/1 · Murakkabaat</span>
+    <span class="btn go">&#9654; Poora page</span>
+    <span class="btn">&#8635; Loop: off</span>
+  </div>
+  <div class="body">
+    <div class="side"><h3>Murakkabaat</h3><div>Mile hue huroof ko murakkabaat kehte hain.</div></div>
+    <div class="sheet">
+      <div class="sec">Mile hue huroof ki mashq</div>
+      <div class="grid" style="grid-template-columns:repeat(6,1fr)">
+        <div class="tile word mute" style="background:var(--pink);color:var(--pink-t)"><span class="ar">ل</span></div>
+        <div class="tile word mute focus" style="background:var(--mint);color:var(--mint-t)"><span class="ar">لا لا</span></div>
+        <div class="tile word mute" style="background:var(--sky);color:var(--sky-t)"><span class="ar">للب</span></div>
+        <div class="tile word mute" style="background:var(--sun);color:var(--sun-t)"><span class="ar">بل</span></div>
+        <div class="tile word mute" style="background:var(--lav);color:var(--lav-t)"><span class="ar">للل</span></div>
+        <div class="tile word mute" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">بب</span></div>
+        <div class="tile word mute" style="background:var(--pink);color:var(--pink-t)"><span class="ar">تب</span></div>
+        <div class="tile word mute" style="background:var(--mint);color:var(--mint-t)"><span class="ar">لت</span></div>
+        <div class="tile word mute" style="background:var(--sky);color:var(--sky-t)"><span class="ar">نن</span></div>
+        <div class="tile word mute" style="background:var(--sun);color:var(--sun-t)"><span class="ar">يي</span></div>
+        <div class="tile word mute" style="background:var(--lav);color:var(--lav-t)"><span class="ar">جج</span></div>
+        <div class="tile word mute" style="background:var(--leaf);color:var(--leaf-t)"><span class="ar">حح</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="toast">Is sabaq ki audio jald aa rahi hai, In shaa Allah</div>
+</div></div></div>
+
+<!-- ================= STYLE GUIDE ================= -->
+<h2>Rang (colours)</h2>
+<div class="guide">
+  <div class="sw" style="background:#FFF6E0;color:#412402;border:1px solid #0001"><b>Cream</b>#FFF6E0 · background</div>
+  <div class="sw" style="background:#EF9F27;color:#412402"><b>Orange</b>#EF9F27 · top bar</div>
+  <div class="sw" style="background:#D85A30;color:#fff"><b>Coral</b>#D85A30 · active / playing</div>
+  <div class="sw" style="background:#1D9E75;color:#fff"><b>Green</b>#1D9E75 · Poora page</div>
+  <div class="sw" style="background:#F4C0D1;color:#72243E"><b>Pink</b>#F4C0D1 / #72243E</div>
+  <div class="sw" style="background:#9FE1CB;color:#085041"><b>Mint</b>#9FE1CB / #085041</div>
+  <div class="sw" style="background:#B5D4F4;color:#0C447C"><b>Sky</b>#B5D4F4 / #0C447C</div>
+  <div class="sw" style="background:#FAC775;color:#633806"><b>Sun</b>#FAC775 / #633806</div>
+  <div class="sw" style="background:#CECBF6;color:#3C3489"><b>Lavender</b>#CECBF6 / #3C3489</div>
+  <div class="sw" style="background:#C0DD97;color:#27500A"><b>Leaf</b>#C0DD97 / #27500A</div>
+</div>
+
+<h2>Typography aur qawaid</h2>
+<div class="cols">
+<div class="spec"><table>
+  <tr><td>Arabic</td><td>Noto Naskh Arabic (Android me pehle se) · huroof 132px, alfaaz 100px, aayaat 84px</td></tr>
+  <tr><td>Roman</td><td>Ubuntu Bold/Regular · title 34px, button 30px, hidayat 28px</td></tr>
+  <tr><td>Tarteeb</td><td>Tiles right-to-left, bilkul kitab ki tarah</td></tr>
+  <tr><td>Kone</td><td>Tiles 30px, cards 36px, buttons poore gol</td></tr>
+  <tr><td>Safe area</td><td>TV kinaaron se kam az kam 44px andar</td></tr>
+</table></div>
+<div class="spec"><table>
+  <tr><td>Focus</td><td>Gehra 7px border (remote kahan hai saaf dikhe)</td></tr>
+  <tr><td>Baj raha</td><td>Peela tile, coral border, 110% bada, ♫ nishaan</td></tr>
+  <tr><td>Harf-ba-harf</td><td>Bola ja raha harf coral, pichle gehre, aage wale halke; aakhir me poora lafz hara</td></tr>
+  <tr><td>Ho chuka</td><td>55% halka</td></tr>
+  <tr><td>Audio nahi</td><td>45% halka + mute nishaan</td></tr>
+  <tr><td>Remote</td><td>Arrows = chunna · OK = sunna · Play/Pause = poora page · Back = wapas</td></tr>
+</table></div>
+</div>
+</div>
+<script>
+(function(){
+  var ws=[document.getElementById('bigW'),document.getElementById('tileW')],st=document.getElementById('steps').children,n=3,i=0;
+  function show(){
+    ws.forEach(function(w){var L=w.querySelectorAll('.L');w.classList.toggle('all',i===n);
+      for(var k=0;k<n;k++){L[k].className='L'+(i===n?'':k<i?' d':k===i?' c':'');}});
+    for(var k=0;k<st.length;k++)st[k].className=k<i?'past':k===i?'cur':'';
+    i=(i+1)%(n+2>n+1?n+1:n+1);
+  }
+  show();setInterval(show,1300);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+{
+ "key": "3-9",
+ "auto": false,
+ "segments": [
+  [
+   0.51,
+   4.78
+  ],
+  [
+   5.67,
+   28.13
+  ],
+  [
+   29.19,
+   66.42
+  ],
+  [
+   68.2,
+   70.05
+  ],
+  [
+   70.9,
+   73.79
+  ],
+  [
+   75.3,
+   78.44
+  ],
+  [
+   79.26,
+   82.28
+  ],
+  [
+   83.22,
+   86.26
+  ],
+  [
+   87.08,
+   90.08
+  ],
+  [
+   90.84,
+   91.7
+  ],
+  [
+   92.53,
+   94.14
+  ],
+  [
+   94.99,
+   98.58
+  ],
+  [
+   99.43,
+   117.82
+  ],
+  [
+   118.91,
+   121.97
+  ],
+  [
+   122.86,
+   123.81
+  ],
+  [
+   124.56,
+   129.58
+  ],
+  [
+   130.37,
+   130.84
+  ],
+  [
+   131.67,
+   135.13
+  ],
+  [
+   136.04,
+   139.07
+  ],
+  [
+   139.9,
+   151.4
+  ],
+  [
+   152.27,
+   155.33
+  ],
+  [
+   156.16,
+   163.17
+  ],
+  [
+   163.97,
+   167.23
+  ],
+  [
+   167.98,
+   168.73
+  ],
+  [
+   169.58,
+   171.25
+  ],
+  [
+   172.03,
+   172.9
+  ],
+  [
+   173.65,
+   175.45
+  ],
+  [
+   176.37,
+   179.63
+  ],
+  [
+   180.48,
+   191.3
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.27,
+    "say": "alif pesh u",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 22.46,
+    "say": "be pesh bu",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 37.23,
+    "say": "te pesh tu",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.85,
+    "say": "se pesh su",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.89,
+    "say": "jeem pesh ju",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.14,
+    "say": "haa pesh hu",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.02,
+    "say": "khaa pesh khu",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.04,
+    "say": "daal pesh du",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.0,
+    "say": "zaal pesh zu",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.86,
+    "say": "re pesh ru",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.61,
+    "say": "ze pesh zu",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.59,
+    "say": "seen pesh su",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 18.39,
+    "say": "sheen pesh shu",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.06,
+    "say": "suaad pesh su",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.95,
+    "say": "zuaad pesh zu",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 5.02,
+    "say": "toe pesh tu",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.5,
+    "say": "zoe pesh zu",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.46,
+    "say": "ain pesh au",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.03,
+    "say": "ghain pesh ghu",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 11.5,
+    "say": "fe pesh fu",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.06,
+    "say": "qaaf pesh qu",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 7.01,
+    "say": "kaaf pesh ku",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.26,
+    "say": "laam pesh lu",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.75,
+    "say": "meem pesh mu",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.67,
+    "say": "noon pesh nu",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.87,
+    "say": "waao pesh wu",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.8,
+    "say": "haa pesh hu",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.26,
+    "say": "hamza pesh u",
+    "whole": true
+   }
+  ],
+  "28": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 10.82,
+    "say": "ye pesh yu",
+    "whole": true
+   }
+  ]
+ }
+}

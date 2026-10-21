@@ -1,0 +1,629 @@
+{
+ "key": "12-2",
+ "auto": true,
+ "segments": [
+  [
+   0.26,
+   2.62
+  ],
+  [
+   4.03,
+   9.96
+  ],
+  [
+   12.28,
+   16.11
+  ],
+  [
+   17.68,
+   21.43
+  ],
+  [
+   22.58,
+   26.36
+  ],
+  [
+   28.11,
+   31.62
+  ],
+  [
+   32.51,
+   36.94
+  ],
+  [
+   37.66,
+   45.82
+  ],
+  [
+   46.47,
+   50.17
+  ],
+  [
+   50.91,
+   54.94
+  ],
+  [
+   55.47,
+   59.16
+  ],
+  [
+   59.92,
+   63.67
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.47,
+    "say": "mantaba",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.47,
+    "end": 0.94,
+    "say": "mantaba",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.94,
+    "end": 1.42,
+    "say": "mantaba",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.42,
+    "end": 1.89,
+    "say": "mantaba",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.89,
+    "end": 2.36,
+    "say": "mantaba",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.99,
+    "say": "minsamaratin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.99,
+    "end": 1.98,
+    "say": "minsamaratin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.98,
+    "end": 2.97,
+    "say": "minsamaratin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.97,
+    "end": 3.95,
+    "say": "minsamaratin",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.95,
+    "end": 4.94,
+    "say": "minsamaratin",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 4.94,
+    "end": 5.93,
+    "say": "minsamaratin",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.64,
+    "say": "mandakhalahoo",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.64,
+    "end": 1.28,
+    "say": "mandakhalahoo",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.28,
+    "end": 1.92,
+    "say": "mandakhalahoo",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.92,
+    "end": 2.55,
+    "say": "mandakhalahoo",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.55,
+    "end": 3.19,
+    "say": "mandakhalahoo",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.19,
+    "end": 3.83,
+    "say": "mandakhalahoo",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.75,
+    "say": "minzikrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.75,
+    "end": 1.5,
+    "say": "minzikrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.5,
+    "end": 2.25,
+    "say": "minzikrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.25,
+    "end": 3.0,
+    "say": "minzikrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.0,
+    "end": 3.75,
+    "say": "minzikrin",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.63,
+    "say": "manzakaaha",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.63,
+    "end": 1.26,
+    "say": "manzakaaha",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.26,
+    "end": 1.89,
+    "say": "manzakaaha",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.89,
+    "end": 2.52,
+    "say": "manzakaaha",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.52,
+    "end": 3.15,
+    "say": "manzakaaha",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.15,
+    "end": 3.78,
+    "say": "manzakaaha",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.59,
+    "say": "minsabiylin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.59,
+    "end": 1.17,
+    "say": "minsabiylin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.17,
+    "end": 1.76,
+    "say": "minsabiylin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.76,
+    "end": 2.34,
+    "say": "minsabiylin",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.34,
+    "end": 2.93,
+    "say": "minsabiylin",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.93,
+    "end": 3.51,
+    "say": "minsabiylin",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "aanshayin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.89,
+    "end": 1.77,
+    "say": "aanshayin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.77,
+    "end": 2.66,
+    "say": "aanshayin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.66,
+    "end": 3.54,
+    "say": "aanshayin",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.54,
+    "end": 4.43,
+    "say": "aanshayin",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.63,
+    "say": "mansabara",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.63,
+    "end": 3.26,
+    "say": "mansabara",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.26,
+    "end": 4.9,
+    "say": "mansabara",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.9,
+    "end": 6.53,
+    "say": "mansabara",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 6.53,
+    "end": 8.16,
+    "say": "mansabara",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.62,
+    "say": "minzariyain",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.62,
+    "end": 1.23,
+    "say": "minzariyain",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.23,
+    "end": 1.85,
+    "say": "minzariyain",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.85,
+    "end": 2.47,
+    "say": "minzariyain",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.47,
+    "end": 3.08,
+    "say": "minzariyain",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.08,
+    "end": 3.7,
+    "say": "minzariyain",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.81,
+    "say": "mintiynin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.81,
+    "end": 1.61,
+    "say": "mintiynin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.61,
+    "end": 2.42,
+    "say": "mintiynin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.42,
+    "end": 3.22,
+    "say": "mintiynin",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.22,
+    "end": 4.03,
+    "say": "mintiynin",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.84,
+    "say": "min",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.84,
+    "end": 3.69,
+    "say": "min",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.94,
+    "say": "zahiyrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.94,
+    "end": 1.88,
+    "say": "zahiyrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.88,
+    "end": 2.81,
+    "say": "zahiyrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.81,
+    "end": 3.75,
+    "say": "zahiyrin",
+    "whole": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "key": "1-1",
+ "auto": false,
+ "segments": [
+  [
+   7.15,
+   8.15
+  ],
+  [
+   8.75,
+   10.35
+  ],
+  [
+   10.9,
+   12.25
+  ],
+  [
+   12.85,
+   14.3
+  ],
+  [
+   14.5,
+   15.8
+  ],
+  [
+   16.55,
+   18.15
+  ],
+  [
+   18.45,
+   20.15
+  ],
+  [
+   20.25,
+   21.75
+  ],
+  [
+   22.0,
+   23.65
+  ],
+  [
+   23.75,
+   25.15
+  ],
+  [
+   25.3,
+   26.85
+  ],
+  [
+   27.4,
+   28.8
+  ],
+  [
+   29.3,
+   30.75
+  ],
+  [
+   31.55,
+   33.2
+  ],
+  [
+   33.55,
+   35.2
+  ],
+  [
+   35.6,
+   37.0
+  ],
+  [
+   37.4,
+   39.05
+  ],
+  [
+   39.3,
+   40.5
+  ],
+  [
+   41.1,
+   42.55
+  ],
+  [
+   43.05,
+   44.65
+  ],
+  [
+   44.8,
+   46.45
+  ],
+  [
+   46.85,
+   48.25
+  ],
+  [
+   48.65,
+   50.35
+  ],
+  [
+   50.55,
+   51.9
+  ],
+  [
+   52.4,
+   53.75
+  ],
+  [
+   54.3,
+   55.95
+  ],
+  [
+   56.25,
+   57.75
+  ],
+  [
+   57.85,
+   58.98
+  ],
+  [
+   59.3,
+   60.25
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.0,
+    "say": "alif",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.6,
+    "say": "be",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.35,
+    "say": "te",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.45,
+    "say": "se",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.3,
+    "say": "jeem",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.6,
+    "say": "haa",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.7,
+    "say": "khaa",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.5,
+    "say": "daal",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.65,
+    "say": "zaal",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.4,
+    "say": "re",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.55,
+    "say": "ze",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.4,
+    "say": "seen",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.45,
+    "say": "sheen",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.65,
+    "say": "suaad",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.65,
+    "say": "zuaad",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.4,
+    "say": "toe",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.65,
+    "say": "zoe",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.2,
+    "say": "ain",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.45,
+    "say": "ghain",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.6,
+    "say": "fe",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.65,
+    "say": "qaaf",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.4,
+    "say": "kaaf",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.7,
+    "say": "laam",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.35,
+    "say": "meem",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.35,
+    "say": "noon",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.65,
+    "say": "waao",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.5,
+    "say": "haa",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.13,
+    "say": "hamza",
+    "whole": true
+   }
+  ],
+  "28": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.95,
+    "say": "ye",
+    "whole": true
+   }
+  ]
+ }
+}

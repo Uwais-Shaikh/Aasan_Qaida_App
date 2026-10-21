@@ -1,0 +1,4967 @@
+{
+ "key": "21-1",
+ "auto": true,
+ "segments": [
+  [
+   0.76,
+   37.63
+  ],
+  [
+   38.96,
+   45.66
+  ],
+  [
+   47.12,
+   61.01
+  ],
+  [
+   63.09,
+   101.76
+  ],
+  [
+   103.13,
+   106.34
+  ],
+  [
+   107.96,
+   112.15
+  ],
+  [
+   113.54,
+   117.49
+  ],
+  [
+   118.85,
+   123.07
+  ],
+  [
+   124.29,
+   145.48
+  ],
+  [
+   146.72,
+   152.46
+  ],
+  [
+   154.34,
+   161.78
+  ],
+  [
+   163.84,
+   170.99
+  ],
+  [
+   172.53,
+   190.27
+  ],
+  [
+   191.67,
+   197.72
+  ],
+  [
+   199.06,
+   235.44
+  ],
+  [
+   236.75,
+   248.62
+  ],
+  [
+   249.83,
+   261.32
+  ],
+  [
+   262.59,
+   273.09
+  ],
+  [
+   274.87,
+   278.43
+  ],
+  [
+   279.68,
+   289.45
+  ],
+  [
+   290.8,
+   305.16
+  ],
+  [
+   306.4,
+   345.2
+  ],
+  [
+   346.7,
+   353.38
+  ],
+  [
+   355.58,
+   372.45
+  ],
+  [
+   373.65,
+   380.18
+  ],
+  [
+   381.34,
+   409.54
+  ],
+  [
+   411.01,
+   417.46
+  ],
+  [
+   419.52,
+   434.43
+  ],
+  [
+   435.91,
+   448.56
+  ],
+  [
+   449.8,
+   455.09
+  ],
+  [
+   456.28,
+   473.59
+  ],
+  [
+   475.18,
+   481.97
+  ],
+  [
+   483.53,
+   501.6
+  ],
+  [
+   503.63,
+   509.28
+  ],
+  [
+   510.76,
+   517.38
+  ],
+  [
+   519.62,
+   527.64
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.41,
+    "say": "ghain zabar gha"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.41,
+    "end": 4.83,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.83,
+    "end": 7.24,
+    "say": "seen zer si"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 7.24,
+    "end": 9.65,
+    "say": "qaaf do zer qin"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 9.65,
+    "end": 12.07,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 12.07,
+    "end": 14.48,
+    "say": "zaal zabar za"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 14.48,
+    "end": 16.89,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 16.89,
+    "end": 19.31,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 19.31,
+    "end": 21.72,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 21.72,
+    "end": 24.13,
+    "say": "be zabar ba"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 24.13,
+    "end": 26.55,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "start": 26.55,
+    "end": 36.87,
+    "say": "= ghasiqinizawaqaba",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.48,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.48,
+    "end": 0.96,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.96,
+    "end": 1.45,
+    "say": "sheen zabar sha"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.45,
+    "end": 1.93,
+    "say": "re zer tashdeed ri"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.93,
+    "end": 2.41,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.41,
+    "end": 2.89,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.89,
+    "end": 3.38,
+    "say": "khaa zabar kha"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 3.38,
+    "end": 3.86,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 3.86,
+    "end": 4.34,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 4.34,
+    "end": 4.82,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "start": 4.82,
+    "end": 6.7,
+    "say": "= minsharimakhalaqa",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.67,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.67,
+    "end": 1.33,
+    "say": "te tashdeed khada zabar taa"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.33,
+    "end": 2.0,
+    "say": "ye"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.0,
+    "end": 2.67,
+    "say": "ze pesh zu"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.67,
+    "end": 3.33,
+    "say": "re jazm"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.33,
+    "end": 4.0,
+    "say": "te pesh tu"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 4.0,
+    "end": 4.67,
+    "say": "meem pesh mu"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 4.67,
+    "end": 5.33,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 5.33,
+    "end": 6.0,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 6.0,
+    "end": 6.67,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 6.67,
+    "end": 7.33,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 7.33,
+    "end": 8.0,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 8.0,
+    "end": 8.67,
+    "say": "be zer bi"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 8.67,
+    "end": 9.33,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 9.33,
+    "end": 10.0,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "start": 10.0,
+    "end": 13.89,
+    "say": "= hataaazurtumulmaqabira",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.74,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.74,
+    "end": 3.48,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.48,
+    "end": 5.22,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 5.22,
+    "end": 6.96,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 6.96,
+    "end": 8.7,
+    "say": "ain jazm"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 8.7,
+    "end": 10.44,
+    "say": "toe zabar ta"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 10.44,
+    "end": 12.18,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 12.18,
+    "end": 13.92,
+    "say": "noon khada zabar naa"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 13.92,
+    "end": 15.66,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 15.66,
+    "end": 17.4,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 17.4,
+    "end": 19.14,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 19.14,
+    "end": 20.88,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 20.88,
+    "end": 22.62,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 22.62,
+    "end": 24.36,
+    "say": "se zabar sa"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 24.36,
+    "end": 26.1,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 26.1,
+    "end": 27.84,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "start": 27.84,
+    "end": 38.67,
+    "say": "= inaaataynaakalkawsara",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.17,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.17,
+    "end": 0.33,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.33,
+    "end": 0.5,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.5,
+    "end": 0.66,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 0.66,
+    "end": 0.83,
+    "say": "suaad zabar sa"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 0.83,
+    "end": 0.99,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 0.99,
+    "end": 1.16,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 1.16,
+    "end": 1.32,
+    "say": "be zer bi"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 1.32,
+    "end": 1.49,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 1.49,
+    "end": 1.65,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 1.65,
+    "end": 1.82,
+    "say": "suaad zabar tashdeed sa"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 1.82,
+    "end": 1.98,
+    "say": "be jazm"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 1.98,
+    "end": 2.15,
+    "say": "re zer ri"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 2.15,
+    "end": 2.31,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "start": 2.31,
+    "end": 3.21,
+    "say": "= watawasawbilsabri",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.27,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.27,
+    "end": 0.55,
+    "say": "meem zabar tashdeed ma"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.55,
+    "end": 0.82,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.82,
+    "end": 1.1,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.1,
+    "end": 1.37,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.37,
+    "end": 1.65,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.65,
+    "end": 1.92,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 1.92,
+    "end": 2.19,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.19,
+    "end": 2.47,
+    "say": "toe zabar ta"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.47,
+    "end": 2.74,
+    "say": "be zer bi"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 2.74,
+    "end": 3.02,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "start": 3.02,
+    "end": 4.19,
+    "say": "= hamalatalhatabi",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.24,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.24,
+    "end": 0.47,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.47,
+    "end": 0.71,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.71,
+    "end": 0.95,
+    "say": "haa jazm"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 0.95,
+    "end": 1.18,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.18,
+    "end": 1.42,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.42,
+    "end": 1.66,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 1.66,
+    "end": 1.9,
+    "say": "kaaf zer ki"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 1.9,
+    "end": 2.13,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.13,
+    "end": 2.37,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 2.37,
+    "end": 2.61,
+    "say": "be zer bi"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 2.61,
+    "end": 2.84,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "start": 2.84,
+    "end": 3.95,
+    "say": "= minahlilkitabi",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.34,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.34,
+    "end": 0.68,
+    "say": "laam khada zabar laa"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.68,
+    "end": 1.01,
+    "say": "haa zer hi"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.01,
+    "end": 1.35,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.35,
+    "end": 1.69,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.69,
+    "end": 2.03,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.03,
+    "end": 2.36,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.36,
+    "end": 2.7,
+    "say": "seen zer si"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.7,
+    "end": 3.04,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "start": 3.04,
+    "end": 4.22,
+    "say": "= ilaahilnasi",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.53,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.53,
+    "end": 3.05,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.05,
+    "end": 4.58,
+    "say": "laam tashdeed khada zabar laa"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.58,
+    "end": 6.1,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 6.1,
+    "end": 7.63,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 7.63,
+    "end": 9.15,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 9.15,
+    "end": 10.68,
+    "say": "suaad zabar tashdeed sa"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 10.68,
+    "end": 12.21,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 12.21,
+    "end": 13.73,
+    "say": "daal pesh du"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 13.73,
+    "end": 15.26,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "start": 15.26,
+    "end": 21.19,
+    "say": "= allaahulsamadu",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.21,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.21,
+    "end": 0.41,
+    "say": "zaal zabar za"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.41,
+    "end": 0.62,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.62,
+    "end": 0.83,
+    "say": "jeem zabar ja"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 0.83,
+    "end": 1.03,
+    "say": "alif madd"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.03,
+    "end": 1.24,
+    "say": "hamza zabar a"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.24,
+    "end": 1.45,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 1.45,
+    "end": 1.65,
+    "say": "suaad jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 1.65,
+    "end": 1.86,
+    "say": "re pesh ru"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 1.86,
+    "end": 2.07,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 2.07,
+    "end": 2.27,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 2.27,
+    "end": 2.48,
+    "say": "laam tashdeed khada zabar laa"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 2.48,
+    "end": 2.69,
+    "say": "haa zer hi"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 2.69,
+    "end": 2.89,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 2.89,
+    "end": 3.1,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 3.1,
+    "end": 3.31,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     16
+    ],
+    "start": 3.31,
+    "end": 3.51,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     17
+    ],
+    "start": 3.51,
+    "end": 3.72,
+    "say": "te jazm"
+   },
+   {
+    "letters": [
+     18
+    ],
+    "start": 3.72,
+    "end": 3.93,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     19
+    ],
+    "start": 3.93,
+    "end": 4.13,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "start": 4.13,
+    "end": 5.74,
+    "say": "= izajaanasrullaahiwalfathu",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.54,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.54,
+    "end": 1.07,
+    "say": "khaa zabar kha"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.07,
+    "end": 1.61,
+    "say": "seen zabar sa"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.61,
+    "end": 2.14,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.14,
+    "end": 2.68,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.68,
+    "end": 3.21,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 3.21,
+    "end": 3.75,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 3.75,
+    "end": 4.29,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 4.29,
+    "end": 4.82,
+    "say": "re pesh ru"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 4.82,
+    "end": 5.36,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "start": 5.36,
+    "end": 7.44,
+    "say": "= wakhasafalqamaru",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.34,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.34,
+    "end": 0.69,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.69,
+    "end": 1.03,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.03,
+    "end": 1.37,
+    "say": "laam zabar tashdeed la"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.37,
+    "end": 1.72,
+    "say": "zaal zer zi"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.72,
+    "end": 2.06,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.06,
+    "end": 2.4,
+    "say": "ye pesh yu"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.4,
+    "end": 2.75,
+    "say": "haa jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.75,
+    "end": 3.09,
+    "say": "ye khadi zer yee"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 3.09,
+    "end": 3.43,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 3.43,
+    "end": 3.78,
+    "say": "ye pesh yu"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.78,
+    "end": 4.12,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 4.12,
+    "end": 4.46,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 4.46,
+    "end": 4.8,
+    "say": "te pesh tu"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 4.8,
+    "end": 5.15,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "start": 5.15,
+    "end": 7.15,
+    "say": "= huwalaziyyuhyeewayumiytu",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.8,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.8,
+    "end": 1.6,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.6,
+    "end": 2.39,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.39,
+    "end": 3.19,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.19,
+    "end": 3.99,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.99,
+    "end": 4.79,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 4.79,
+    "end": 5.59,
+    "say": "seen zabar sa"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 5.59,
+    "end": 6.39,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 6.39,
+    "end": 7.18,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 7.18,
+    "end": 7.98,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 7.98,
+    "end": 8.78,
+    "say": "fe zer fi"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 8.78,
+    "end": 9.58,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 9.58,
+    "end": 10.38,
+    "say": "khaa pesh khu"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 10.38,
+    "end": 11.18,
+    "say": "seen jazm"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 11.18,
+    "end": 11.97,
+    "say": "re do zer rin"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 11.97,
+    "end": 12.77,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "start": 12.77,
+    "end": 17.74,
+    "say": "= inalinsanalafiykhusrin",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.34,
+    "say": "khaa pesh khu"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.34,
+    "end": 0.67,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.67,
+    "end": 1.01,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.01,
+    "end": 1.34,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.34,
+    "end": 1.68,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.68,
+    "end": 2.01,
+    "say": "meem zabar tashdeed ma"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.01,
+    "end": 2.35,
+    "say": "alif madd"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.35,
+    "end": 2.68,
+    "say": "hamza do zer in"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.68,
+    "end": 3.02,
+    "say": "daal zabar da"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 3.02,
+    "end": 3.35,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 3.35,
+    "end": 3.69,
+    "say": "fe zer fi"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.69,
+    "end": 4.02,
+    "say": "qaaf do zer qin"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 4.02,
+    "end": 4.36,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 4.36,
+    "end": 6.05,
+    "say": "= khuliqaminmaindafiqin",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.64,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.64,
+    "end": 3.27,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.27,
+    "end": 4.91,
+    "say": "re jazm"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.91,
+    "end": 6.55,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 6.55,
+    "end": 8.19,
+    "say": "be pesh bu"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 8.19,
+    "end": 9.82,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 9.82,
+    "end": 11.46,
+    "say": "toe zabar ta"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 11.46,
+    "end": 13.1,
+    "say": "be zabar ba"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 13.1,
+    "end": 14.73,
+    "say": "qaaf do zabar qan"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 14.73,
+    "end": 16.37,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 16.37,
+    "end": 18.01,
+    "say": "ain zabar aa"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 18.01,
+    "end": 19.65,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 19.65,
+    "end": 21.28,
+    "say": "toe zabar ta"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 21.28,
+    "end": 22.92,
+    "say": "be zabar ba"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 22.92,
+    "end": 24.56,
+    "say": "qaaf do zer qin"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 24.56,
+    "end": 26.19,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "start": 26.19,
+    "end": 36.38,
+    "say": "= latarkabunatabaqanaantabaqin",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.47,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.47,
+    "end": 0.95,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.95,
+    "end": 1.42,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.42,
+    "end": 1.9,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.9,
+    "end": 2.37,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.37,
+    "end": 2.85,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.85,
+    "end": 3.32,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 3.32,
+    "end": 3.8,
+    "say": "qaaf pesh qu"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 3.8,
+    "end": 4.27,
+    "say": "waao zabar tashdeed wa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 4.27,
+    "end": 4.75,
+    "say": "te do zer tin"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 4.75,
+    "end": 5.22,
+    "say": "waao zabar tashdeed wa"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 5.22,
+    "end": 5.7,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 5.7,
+    "end": 6.17,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 6.17,
+    "end": 6.65,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 6.65,
+    "end": 7.12,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 7.12,
+    "end": 7.6,
+    "say": "suaad zer si"
+   },
+   {
+    "letters": [
+     16
+    ],
+    "start": 7.6,
+    "end": 8.07,
+    "say": "re do zer rin"
+   },
+   {
+    "letters": [
+     17
+    ],
+    "start": 8.07,
+    "end": 8.55,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "start": 8.55,
+    "end": 11.87,
+    "say": "= famalahoominquwatinwalanasirin",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.69,
+    "say": "qaaf pesh qu"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.69,
+    "end": 1.38,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.38,
+    "end": 2.07,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.07,
+    "end": 2.76,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.76,
+    "end": 3.45,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.45,
+    "end": 4.14,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 4.14,
+    "end": 4.83,
+    "say": "laam tashdeed khada zabar laa"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 4.83,
+    "end": 5.52,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 5.52,
+    "end": 6.2,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 6.2,
+    "end": 6.89,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 6.89,
+    "end": 7.58,
+    "say": "daal do pesh dun"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 7.58,
+    "end": 8.27,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "start": 8.27,
+    "end": 11.49,
+    "say": "= qulhuwallaahuahadun",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.58,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.58,
+    "end": 1.16,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.16,
+    "end": 1.74,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.74,
+    "end": 2.33,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.33,
+    "end": 2.91,
+    "say": "seen zabar sa"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.91,
+    "end": 3.49,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 3.49,
+    "end": 4.07,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 4.07,
+    "end": 4.65,
+    "say": "be zer bi"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 4.65,
+    "end": 5.23,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 5.23,
+    "end": 5.82,
+    "say": "ain zer ai"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 5.82,
+    "end": 6.4,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 6.4,
+    "end": 6.98,
+    "say": "meem do pesh mun"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 6.98,
+    "end": 7.56,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 7.56,
+    "end": 10.5,
+    "say": "= malaysaliybiheeailmun",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.16,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.16,
+    "end": 0.32,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.32,
+    "end": 0.48,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.48,
+    "end": 0.64,
+    "say": "ain zabar aa"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 0.64,
+    "end": 0.8,
+    "say": "laam khada zabar laa"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 0.8,
+    "end": 0.96,
+    "say": "ye"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 0.96,
+    "end": 1.12,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 1.12,
+    "end": 1.28,
+    "say": "jeem jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 1.28,
+    "end": 1.44,
+    "say": "ain zer ai"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 1.44,
+    "end": 1.6,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 1.6,
+    "end": 1.76,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 1.76,
+    "end": 1.92,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 1.92,
+    "end": 2.08,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 2.08,
+    "end": 2.24,
+    "say": "daal zer di"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 2.24,
+    "end": 2.4,
+    "say": "re do pesh run"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 2.4,
+    "end": 2.56,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "start": 2.56,
+    "end": 3.56,
+    "say": "= inahooaalaaarajaiheelaqadirun",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.44,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.44,
+    "end": 0.88,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.88,
+    "end": 1.32,
+    "say": "meem jazm"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.32,
+    "end": 1.76,
+    "say": "ye zabar ya"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.76,
+    "end": 2.2,
+    "say": "kaaf pesh ku"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.2,
+    "end": 2.64,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.64,
+    "end": 3.08,
+    "say": "laam zabar tashdeed la"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 3.08,
+    "end": 3.52,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 3.52,
+    "end": 3.96,
+    "say": "kaaf pesh ku"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 3.96,
+    "end": 4.4,
+    "say": "fe pesh fu"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 4.4,
+    "end": 4.84,
+    "say": "waao do zabar wan"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 4.84,
+    "end": 5.28,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 5.28,
+    "end": 5.72,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 5.72,
+    "end": 6.16,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 6.16,
+    "end": 6.59,
+    "say": "daal do pesh dun"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 6.59,
+    "end": 7.03,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "start": 7.03,
+    "end": 9.77,
+    "say": "= walamyakunlahookufuwanahadun",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.86,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.86,
+    "end": 1.72,
+    "say": "khaa zabar kha"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.72,
+    "end": 2.58,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.58,
+    "end": 3.45,
+    "say": "jeem zabar ja"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.45,
+    "end": 4.31,
+    "say": "ain zabar aa"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 4.31,
+    "end": 5.17,
+    "say": "laam khada zabar laa"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 5.17,
+    "end": 6.03,
+    "say": "ye"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 6.03,
+    "end": 6.89,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 6.89,
+    "end": 7.75,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 7.75,
+    "end": 8.62,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 8.62,
+    "end": 9.48,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 9.48,
+    "end": 10.34,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "start": 10.34,
+    "end": 14.36,
+    "say": "= fakharajaaalaaaqawmihee",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.15,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.15,
+    "end": 4.3,
+    "say": "ye pesh yu"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.3,
+    "end": 6.45,
+    "say": "re zer ri"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 6.45,
+    "end": 8.6,
+    "say": "ye zabar ya"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 8.6,
+    "end": 10.74,
+    "say": "kaaf pesh ku"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 10.74,
+    "end": 12.89,
+    "say": "meem jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 12.89,
+    "end": 15.04,
+    "say": "meem zer tashdeed mi"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 15.04,
+    "end": 17.19,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 17.19,
+    "end": 19.34,
+    "say": "alif khada zabar aa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 19.34,
+    "end": 21.49,
+    "say": "ye khada zabar yaa"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 21.49,
+    "end": 23.64,
+    "say": "te zer ti"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 23.64,
+    "end": 25.79,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 25.79,
+    "end": 27.94,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 27.94,
+    "end": 38.8,
+    "say": "= liyuriyakumminaayaatihee",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.4,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.4,
+    "end": 0.8,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.8,
+    "end": 1.2,
+    "say": "meem pesh mu"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.2,
+    "end": 1.6,
+    "say": "ain zabar aa"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.6,
+    "end": 2.0,
+    "say": "qaaf zer tashdeed qi"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.0,
+    "end": 2.4,
+    "say": "be zabar ba"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.4,
+    "end": 2.81,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.81,
+    "end": 3.21,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 3.21,
+    "end": 3.61,
+    "say": "kaaf jazm"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 3.61,
+    "end": 4.01,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 4.01,
+    "end": 4.41,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 4.41,
+    "end": 4.81,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "start": 4.81,
+    "end": 6.68,
+    "say": "= lamuaaqibalihukmihee",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.76,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.76,
+    "end": 1.52,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.52,
+    "end": 2.28,
+    "say": "be jazm"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.28,
+    "end": 3.04,
+    "say": "te zer ti"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.04,
+    "end": 3.8,
+    "say": "ghain zabar gha"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.8,
+    "end": 4.55,
+    "say": "alif madd"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 4.55,
+    "end": 5.31,
+    "say": "waao hamza pesh"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 5.31,
+    "end": 6.07,
+    "say": "kaaf pesh ku"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 6.07,
+    "end": 6.83,
+    "say": "meem jazm"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 6.83,
+    "end": 7.59,
+    "say": "meem zer tashdeed mi"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 7.59,
+    "end": 8.35,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 8.35,
+    "end": 9.11,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 9.11,
+    "end": 9.87,
+    "say": "zuaad jazm"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 9.87,
+    "end": 10.63,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 10.63,
+    "end": 11.39,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 11.39,
+    "end": 12.15,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "start": 12.15,
+    "end": 16.87,
+    "say": "= wabtighaukumminfazlihee",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.28,
+    "say": "kaaf pesh ku"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.28,
+    "end": 0.55,
+    "say": "laam pesh tashdeed lu"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.55,
+    "end": 0.83,
+    "say": "sheen zabar sha"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.83,
+    "end": 1.11,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.11,
+    "end": 1.38,
+    "say": "hamza do zer in"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.38,
+    "end": 1.66,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.66,
+    "end": 1.94,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 1.94,
+    "end": 2.21,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.21,
+    "end": 2.49,
+    "say": "kaaf do pesh kun"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.49,
+    "end": 2.77,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 2.77,
+    "end": 3.04,
+    "say": "laam zabar tashdeed la"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.04,
+    "end": 3.32,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 3.32,
+    "end": 3.6,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 3.6,
+    "end": 3.87,
+    "say": "jeem jazm"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 3.87,
+    "end": 4.15,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 4.15,
+    "end": 4.43,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     16
+    ],
+    "start": 4.43,
+    "end": 4.7,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "start": 4.7,
+    "end": 6.53,
+    "say": "= kulushayinhalikunilawajhahoo",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.56,
+    "say": "zaal khada zabar zaa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.56,
+    "end": 3.12,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.12,
+    "end": 4.69,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.69,
+    "end": 6.25,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 6.25,
+    "end": 7.81,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 7.81,
+    "end": 9.37,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 9.37,
+    "end": 10.93,
+    "say": "khaa zabar kha"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 10.93,
+    "end": 12.49,
+    "say": "sheen zer shi"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 12.49,
+    "end": 14.06,
+    "say": "ye zabar ya"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 14.06,
+    "end": 15.62,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 15.62,
+    "end": 17.18,
+    "say": "be zabar tashdeed ba"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 17.18,
+    "end": 18.74,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 18.74,
+    "end": 20.3,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 20.3,
+    "end": 28.2,
+    "say": "= zaalikalimankhashiyarabahoo",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.31,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.31,
+    "end": 0.62,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.62,
+    "end": 0.93,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.93,
+    "end": 1.24,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.24,
+    "end": 1.55,
+    "say": "meem jazm"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.55,
+    "end": 1.86,
+    "say": "meem zabar tashdeed ma"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.86,
+    "end": 2.17,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.17,
+    "end": 2.48,
+    "say": "qaaf zabar qa"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.48,
+    "end": 2.79,
+    "say": "zuaad khada zabar zaa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.79,
+    "end": 3.1,
+    "say": "ye"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 3.1,
+    "end": 3.41,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.41,
+    "end": 3.72,
+    "say": "haa jazm"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 3.72,
+    "end": 4.02,
+    "say": "be zabar ba"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 4.02,
+    "end": 4.33,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 4.33,
+    "end": 4.64,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "start": 4.64,
+    "end": 6.45,
+    "say": "= faminhummanqazaaanahbahoo",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.63,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.63,
+    "end": 1.26,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.26,
+    "end": 1.89,
+    "say": "noon jazm"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.89,
+    "end": 2.53,
+    "say": "ye zabar tashdeed ya"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.53,
+    "end": 3.16,
+    "say": "ain jazm"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.16,
+    "end": 3.79,
+    "say": "suaad zer si"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 3.79,
+    "end": 4.42,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 4.42,
+    "end": 5.05,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 5.05,
+    "end": 5.68,
+    "say": "laam tashdeed khada zabar laa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 5.68,
+    "end": 6.31,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 6.31,
+    "end": 6.95,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 6.95,
+    "end": 7.58,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 7.58,
+    "end": 8.21,
+    "say": "seen pesh su"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 8.21,
+    "end": 8.84,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 8.84,
+    "end": 9.47,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     15
+    ],
+    "start": 9.47,
+    "end": 10.1,
+    "say": "haa ulta pesh hoo"
+   },
+   {
+    "letters": [
+     16
+    ],
+    "start": 10.1,
+    "end": 10.74,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "start": 10.74,
+    "end": 14.91,
+    "say": "= wamanyaasillaahawarasuwlahoo",
+    "whole": true
+   }
+  ],
+  "28": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.61,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.61,
+    "end": 1.21,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.21,
+    "end": 1.82,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.82,
+    "end": 2.43,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.43,
+    "end": 3.04,
+    "say": "meem pesh mu"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 3.04,
+    "end": 3.64,
+    "say": "te zabar tashdeed ta"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 3.64,
+    "end": 4.25,
+    "say": "qaaf zer qi"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 4.25,
+    "end": 4.86,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 4.86,
+    "end": 5.46,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 5.46,
+    "end": 6.07,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 6.07,
+    "end": 6.68,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 6.68,
+    "end": 7.29,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 7.29,
+    "end": 7.89,
+    "say": "ze do zabar zan"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 7.89,
+    "end": 8.5,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 8.5,
+    "end": 9.11,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "start": 9.11,
+    "end": 12.65,
+    "say": "= inalilmutaqiynamafazan",
+    "whole": true
+   }
+  ],
+  "29": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.29,
+    "say": "fe zer fi"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.29,
+    "end": 0.59,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.59,
+    "end": 0.88,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.88,
+    "end": 1.17,
+    "say": "haa jazm"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.17,
+    "end": 1.46,
+    "say": "laam zer li"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.46,
+    "end": 1.76,
+    "say": "haa khadi zer hee"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.76,
+    "end": 2.05,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.05,
+    "end": 2.34,
+    "say": "seen jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.34,
+    "end": 2.64,
+    "say": "re pesh ru"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.64,
+    "end": 2.93,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 2.93,
+    "end": 3.22,
+    "say": "re do zabar ran"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.22,
+    "end": 3.52,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 3.52,
+    "end": 3.81,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 3.81,
+    "end": 5.29,
+    "say": "= fiyahliheemasruwran",
+    "whole": true
+   }
+  ],
+  "30": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.89,
+    "end": 1.78,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.78,
+    "end": 2.67,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.67,
+    "end": 3.56,
+    "say": "jeem zer ji"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.56,
+    "end": 4.45,
+    "say": "be zabar ba"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 4.45,
+    "end": 5.34,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 5.34,
+    "end": 6.23,
+    "say": "laam zabar la"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 6.23,
+    "end": 7.12,
+    "say": "alif zabar a"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 7.12,
+    "end": 8.01,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 8.01,
+    "end": 8.9,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 8.9,
+    "end": 9.79,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 9.79,
+    "end": 10.68,
+    "say": "daal do zabar dan"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 10.68,
+    "end": 11.57,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 11.57,
+    "end": 12.46,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "start": 12.46,
+    "end": 17.31,
+    "say": "= waljibalaawtadan",
+    "whole": true
+   }
+  ],
+  "31": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.49,
+    "say": "jeem zabar ja"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.49,
+    "end": 0.98,
+    "say": "ze zabar za"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.98,
+    "end": 1.47,
+    "say": "alif madd"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.47,
+    "end": 1.96,
+    "say": "hamza do zabar an"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.96,
+    "end": 2.44,
+    "say": "waao zer tashdeed wi"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.44,
+    "end": 2.93,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.93,
+    "end": 3.42,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 3.42,
+    "end": 3.91,
+    "say": "qaaf do zabar qan"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 3.91,
+    "end": 4.4,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 4.4,
+    "end": 4.89,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "start": 4.89,
+    "end": 6.79,
+    "say": "= jazaanwifaqan",
+    "whole": true
+   }
+  ],
+  "32": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.0,
+    "say": "waao zabar wa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.0,
+    "end": 2.0,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 2.0,
+    "end": 3.0,
+    "say": "zaal zabar za"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 3.0,
+    "end": 4.0,
+    "say": "re pesh ru"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 4.0,
+    "end": 5.0,
+    "say": "waao jazm"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 5.0,
+    "end": 6.0,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 6.0,
+    "end": 7.01,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 7.01,
+    "end": 8.01,
+    "say": "laam jazm"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 8.01,
+    "end": 9.01,
+    "say": "alif khada zabar aa"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 9.01,
+    "end": 10.01,
+    "say": "khaa zer khi"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 10.01,
+    "end": 11.01,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 11.01,
+    "end": 12.01,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 12.01,
+    "end": 13.01,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 13.01,
+    "end": 18.07,
+    "say": "= watazaruwnalaakhirata",
+    "whole": true
+   }
+  ],
+  "33": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.31,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.31,
+    "end": 0.63,
+    "say": "laam khada zabar laa"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.63,
+    "end": 0.94,
+    "say": "ye"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.94,
+    "end": 1.25,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.25,
+    "end": 1.56,
+    "say": "be zer tashdeed bi"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.56,
+    "end": 1.88,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.88,
+    "end": 2.19,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.19,
+    "end": 2.5,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.5,
+    "end": 2.82,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.82,
+    "end": 3.13,
+    "say": "zoe zer zi"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 3.13,
+    "end": 3.44,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.44,
+    "end": 3.76,
+    "say": "te do pesh tun"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 3.76,
+    "end": 4.07,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "start": 4.07,
+    "end": 5.65,
+    "say": "= ilaaarabihanaziratun",
+    "whole": true
+   }
+  ],
+  "34": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.32,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.32,
+    "end": 0.64,
+    "say": "alif zer i"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.64,
+    "end": 0.95,
+    "say": "zaal zabar za"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.95,
+    "end": 1.27,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.27,
+    "end": 1.59,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.59,
+    "end": 1.91,
+    "say": "meem jazm"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 1.91,
+    "end": 2.22,
+    "say": "be zer bi"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.22,
+    "end": 2.54,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 2.54,
+    "end": 2.86,
+    "say": "laam"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 2.86,
+    "end": 3.18,
+    "say": "seen zabar tashdeed sa"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 3.18,
+    "end": 3.5,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 3.5,
+    "end": 3.81,
+    "say": "haa zer hi"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 3.81,
+    "end": 4.13,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 4.13,
+    "end": 4.45,
+    "say": "te zer ti"
+   },
+   {
+    "letters": [
+     14
+    ],
+    "start": 4.45,
+    "end": 4.77,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "start": 4.77,
+    "end": 6.62,
+    "say": "= faizahumbilsahirati",
+    "whole": true
+   }
+  ],
+  "35": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.41,
+    "say": "te zabar ta"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.41,
+    "end": 0.82,
+    "say": "suaad jazm"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.82,
+    "end": 1.24,
+    "say": "laam khada zabar laa"
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.24,
+    "end": 1.65,
+    "say": "ye"
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.65,
+    "end": 2.06,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.06,
+    "end": 2.47,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     6
+    ],
+    "start": 2.47,
+    "end": 2.89,
+    "say": "re do zabar ran"
+   },
+   {
+    "letters": [
+     7
+    ],
+    "start": 2.89,
+    "end": 3.3,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     8
+    ],
+    "start": 3.3,
+    "end": 3.71,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     9
+    ],
+    "start": 3.71,
+    "end": 4.12,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     10
+    ],
+    "start": 4.12,
+    "end": 4.54,
+    "say": "meem zer mi"
+   },
+   {
+    "letters": [
+     11
+    ],
+    "start": 4.54,
+    "end": 4.95,
+    "say": "ye zabar ya"
+   },
+   {
+    "letters": [
+     12
+    ],
+    "start": 4.95,
+    "end": 5.36,
+    "say": "te do zabar tan"
+   },
+   {
+    "letters": [
+     13
+    ],
+    "start": 5.36,
+    "end": 5.77,
+    "say": ""
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "start": 5.77,
+    "end": 8.02,
+    "say": "= taslaaanaranhamiyatan",
+    "whole": true
+   }
+  ]
+ }
+}

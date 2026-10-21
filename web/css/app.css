@@ -1,0 +1,809 @@
+@font-face {
+  font-family: 'Ubu';
+  src: url('../fonts/Ubuntu-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Ubu';
+  src: url('../fonts/Ubuntu-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --cream: #FFF6E0;
+  --sand: #FAEEDA;
+  --orange: #EF9F27;
+  --orange-d: #633806;
+  --coral: #D85A30;
+  --green: #1D9E75;
+
+  --pink: #F4C0D1;
+  --pink-t: #72243E;
+  --mint: #9FE1CB;
+  --mint-t: #085041;
+  --sky: #B5D4F4;
+  --sky-t: #0C447C;
+  --sun: #FAC775;
+  --sun-t: #633806;
+  --lav: #CECBF6;
+  --lav-t: #3C3489;
+  --leaf: #C0DD97;
+  --leaf-t: #27500A;
+
+  --ink: #412402;
+  --page: #FFF6E0;
+  --card: #ffffff;
+  --muted: #6b6255;
+
+  /* Scale factor: 1 at 1920x1080 */
+  --tv-scale: 1;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Ubu', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ar {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", "Sakkal Majalla", "Arabic Typesetting", serif;
+  direction: rtl;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+}
+
+/* App container */
+#app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+/* Screen container */
+.screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 1;
+}
+
+.screen.active {
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+/* Top bar */
+.bar {
+  height: 90px;
+  min-height: 90px;
+  background: var(--orange);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 36px;
+  flex: none;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(99, 56, 6, 0.12);
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #412402;
+  white-space: nowrap;
+}
+
+.logo-ar {
+  margin-left: auto;
+  font-size: 38px;
+  color: #633806;
+  white-space: nowrap;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  flex: 1;
+  color: #412402;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 999px;
+  padding: 10px 22px;
+  font: 700 20px 'Ubu', sans-serif;
+  background: var(--sand);
+  color: #633806;
+  border: 4px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.12s ease, border-color 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn.on {
+  background: var(--coral);
+  color: #ffffff;
+}
+
+.btn.go {
+  background: var(--green);
+  color: #ffffff;
+}
+
+.btn.focus, .btn:focus-visible {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 5px #412402;
+  transform: scale(1.05);
+}
+
+.seg {
+  display: flex;
+  background: var(--sand);
+  border-radius: 999px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.seg .btn {
+  padding: 8px 18px;
+  font-size: 19px;
+}
+
+.seg .btn.inactive {
+  background: transparent;
+  color: #633806;
+}
+
+/* ============================================================
+   1. HOME SCREEN
+   ============================================================ */
+.home {
+  flex: 1;
+  padding: 24px 44px 30px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.hello {
+  font-size: 26px;
+  font-weight: 700;
+  color: #854F0B;
+  margin: 0 0 20px;
+}
+
+.cards {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+  min-height: 0;
+}
+
+.card {
+  border-radius: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 6px solid transparent;
+  position: relative;
+  cursor: pointer;
+  outline: none;
+  padding: 16px 12px;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  min-height: 150px;
+}
+
+.card .ar {
+  font-size: 72px;
+  line-height: 1.15;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+
+.card .n {
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.card .t {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.card.focus, .card:focus-visible {
+  border-color: var(--coral);
+  transform: scale(1.06);
+  box-shadow: 0 12px 24px rgba(65, 36, 2, 0.2);
+  z-index: 5;
+}
+
+.star {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 24px;
+  color: #EF9F27;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+  display: none;
+}
+
+.card.completed .star {
+  display: block;
+}
+
+/* ============================================================
+   2. LESSON SCREEN
+   ============================================================ */
+.body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Left sidebar */
+.side {
+  width: 380px;
+  background: var(--sand);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 20px;
+  line-height: 1.45;
+  color: #633806;
+  flex: none;
+  overflow-y: auto;
+}
+
+.side h3 {
+  margin: 0;
+  font-size: 28px;
+  color: #993C1D;
+  font-weight: 700;
+}
+
+.side-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 19px;
+}
+
+/* Now playing box */
+.now {
+  margin-top: auto;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 16px 14px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(99, 56, 6, 0.08);
+  flex: none;
+}
+
+.now .prompt-text {
+  font-size: 20px;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.now .big {
+  font-size: 96px;
+  line-height: 1.25;
+  color: #412402;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.now .say {
+  font-size: 24px;
+  font-weight: 700;
+  color: #D85A30;
+  min-height: 32px;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.steps span {
+  background: var(--sun);
+  color: #633806;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 17px;
+  font-weight: 700;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.steps span.cur {
+  background: var(--coral);
+  color: #ffffff;
+}
+
+.steps span.past {
+  background: var(--leaf);
+  color: #27500A;
+}
+
+/* Right sheet area */
+.sheet {
+  flex: 1;
+  padding: 24px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.sec {
+  font-size: 24px;
+  font-weight: 700;
+  color: #993C1D;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.sec:after {
+  content: "";
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(239, 159, 39, 0.35);
+}
+
+.grid {
+  display: grid;
+  gap: 14px;
+  direction: rtl;
+}
+
+/* Tiles */
+.tile {
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 6px solid transparent;
+  position: relative;
+  min-height: 105px;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease, opacity 0.15s ease;
+}
+
+.tile .ar {
+  font-size: 88px;
+  line-height: 1.15;
+}
+
+.tile.single .ar {
+  font-size: 96px;
+}
+
+.tile.word .ar {
+  font-size: 78px;
+}
+
+.tile.focus, .tile:focus-visible {
+  border-color: #412402;
+  transform: scale(1.05);
+  z-index: 3;
+}
+
+.tile.play {
+  background: var(--sun) !important;
+  color: #412402 !important;
+  border-color: var(--coral) !important;
+  transform: scale(1.08) !important;
+  z-index: 4 !important;
+  box-shadow: 0 0 0 8px rgba(216, 90, 48, 0.25);
+}
+
+.tile.play:before {
+  content: "♫";
+  position: absolute;
+  top: 6px;
+  left: 12px;
+  font-size: 24px;
+  color: var(--coral);
+  direction: ltr;
+}
+
+/* Per-letter highlight inside Arabic text */
+.hw .L {
+  color: #c9b89a;
+  transition: color 0.15s ease;
+  display: inline;
+}
+
+/* Idle tiles have full contrast and matching palette color */
+.tile:not(.play) .hw .L,
+.line:not(.play) .hw .L {
+  color: inherit !important;
+}
+
+.hw .L.d {
+  color: #412402;
+}
+
+.hw .L.c {
+  color: #D85A30;
+  text-shadow: 0 0 1px #D85A30;
+}
+
+.hw.all .L {
+  color: #1D9E75;
+}
+
+.tile.done {
+  opacity: 0.55;
+}
+
+.tile.mute {
+  opacity: 0.45;
+}
+
+.tile.mute:after {
+  content: "🔇";
+  position: absolute;
+  bottom: 6px;
+  left: 10px;
+  font-size: 18px;
+  filter: grayscale(1);
+}
+
+/* Full width line tiles (e.g. Bismillah, Aayaat) */
+.line {
+  border-radius: 24px;
+  padding: 8px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 6px solid transparent;
+  cursor: pointer;
+  outline: none;
+  min-height: 90px;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.line .ar {
+  font-size: 60px;
+  line-height: 1.45;
+}
+
+.line.focus, .line:focus-visible {
+  border-color: #412402;
+  transform: scale(1.03);
+  z-index: 3;
+}
+
+.line.play {
+  background: var(--sun) !important;
+  color: #412402 !important;
+  border-color: var(--coral) !important;
+  transform: scale(1.05) !important;
+  box-shadow: 0 0 0 8px rgba(216, 90, 48, 0.25);
+}
+
+.line.play:before {
+  content: "♫";
+  position: absolute;
+  top: 6px;
+  left: 14px;
+  font-size: 22px;
+  color: var(--coral);
+}
+
+/* Footer bar */
+.foot {
+  height: 64px;
+  min-height: 64px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 36px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #854F0B;
+  flex: none;
+  border-top: 1px solid rgba(99, 56, 6, 0.08);
+}
+
+.prog {
+  flex: 1;
+  height: 14px;
+  background: var(--sand);
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.prog i {
+  display: block;
+  height: 100%;
+  background: var(--green);
+  border-radius: 7px;
+  transition: width 0.2s ease;
+  width: 0%;
+}
+
+.foot-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Toast popup */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 90px;
+  transform: translateX(-50%) translateY(20px);
+  background: #412402;
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 14px 32px;
+  font-size: 22px;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 100;
+  max-width: 90%;
+  text-align: center;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN (Mobile & Portrait / Small Screens)
+   ============================================================ */
+@media (max-width: 900px), (max-height: 600px) and (orientation: landscape) {
+  html, body, #app {
+    overflow-x: hidden !important;
+    max-width: 100vw;
+    width: 100%;
+  }
+
+  .screen {
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
+  .bar {
+    height: auto;
+    min-height: 54px;
+    padding: 6px 10px;
+    gap: 6px;
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .logo {
+    font-size: 16px;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .logo-ar {
+    font-size: 18px;
+    flex: none;
+  }
+  .title {
+    font-size: 15px;
+    max-width: 140px;
+  }
+  .btn {
+    padding: 5px 10px;
+    font-size: 13px;
+    gap: 5px;
+    border-width: 2px;
+  }
+  .seg {
+    padding: 2px;
+    gap: 2px;
+  }
+  .seg .btn {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  .home {
+    padding: 12px 10px 18px;
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+  .hello {
+    font-size: 15px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+    white-space: normal;
+    word-break: break-word;
+  }
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: auto;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .card {
+    min-height: 100px;
+    padding: 8px;
+    border-radius: 18px;
+    border-width: 4px;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  .card.focus, .card:focus-visible {
+    transform: scale(1.02);
+  }
+  .card .ar {
+    font-size: 36px;
+  }
+  .card .n {
+    font-size: 12px;
+  }
+  .card .t {
+    font-size: 14px;
+  }
+
+  /* Lesson screen layout on smaller screens */
+  .body {
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .side {
+    width: 100%;
+    padding: 12px;
+    gap: 8px;
+    font-size: 14px;
+    border-bottom: 2px solid rgba(99, 56, 6, 0.08);
+    box-sizing: border-box;
+  }
+  .side h3 {
+    font-size: 18px;
+  }
+  .side-notes {
+    font-size: 13px;
+  }
+  .now {
+    padding: 8px;
+    border-radius: 14px;
+  }
+  .now .big {
+    font-size: 52px;
+    min-height: 58px;
+  }
+  .now .say {
+    font-size: 15px;
+  }
+  .steps span {
+    font-size: 12px;
+    padding: 3px 8px;
+  }
+  .sheet {
+    padding: 12px;
+    overflow: visible;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .sec {
+    font-size: 16px;
+  }
+  .grid {
+    gap: 8px;
+    grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)) !important;
+  }
+  .tile {
+    min-height: 64px;
+    border-radius: 14px;
+    border-width: 3px;
+    box-sizing: border-box;
+  }
+  .tile .ar {
+    font-size: 42px;
+  }
+  .tile.single .ar {
+    font-size: 48px;
+  }
+  .tile.word .ar {
+    font-size: 36px;
+  }
+  .line {
+    min-height: 52px;
+    padding: 6px 10px;
+    border-radius: 14px;
+    box-sizing: border-box;
+  }
+  .line .ar {
+    font-size: 28px;
+  }
+  .foot {
+    height: 46px;
+    min-height: 46px;
+    padding: 0 10px;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .toast {
+    font-size: 14px;
+    padding: 8px 16px;
+    bottom: 54px;
+  }
+}

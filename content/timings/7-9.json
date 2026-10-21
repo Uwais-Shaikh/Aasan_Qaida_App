@@ -1,0 +1,428 @@
+{
+ "key": "7-9",
+ "auto": false,
+ "segments": [
+  [
+   0.24,
+   9.97
+  ],
+  [
+   11.05,
+   17.06
+  ],
+  [
+   18.27,
+   33.65
+  ],
+  [
+   35.03,
+   39.46
+  ],
+  [
+   40.38,
+   45.17
+  ],
+  [
+   46.96,
+   51.77
+  ],
+  [
+   52.75,
+   57.19
+  ],
+  [
+   58.77,
+   59.8
+  ],
+  [
+   60.72,
+   63.79
+  ],
+  [
+   64.8,
+   69.61
+  ],
+  [
+   71.11,
+   75.57
+  ],
+  [
+   76.84,
+   81.56
+  ],
+  [
+   83.35,
+   88.16
+  ],
+  [
+   89.22,
+   99.33
+  ],
+  [
+   100.28,
+   104.65
+  ],
+  [
+   105.94,
+   110.28
+  ],
+  [
+   111.82,
+   116.69
+  ],
+  [
+   117.73,
+   122.38
+  ],
+  [
+   124.18,
+   125.13
+  ],
+  [
+   126.09,
+   129.19
+  ],
+  [
+   130.15,
+   134.76
+  ],
+  [
+   135.72,
+   136.52
+  ],
+  [
+   137.58,
+   153.1
+  ],
+  [
+   154.02,
+   156.98
+  ],
+  [
+   157.93,
+   168.13
+  ],
+  [
+   169.05,
+   169.96
+  ],
+  [
+   170.89,
+   173.52
+  ],
+  [
+   174.5,
+   179.09
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 9.73,
+    "say": "alif do pesh un",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.01,
+    "say": "be do pesh bun",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 15.38,
+    "say": "te do pesh tun",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.43,
+    "say": "se do pesh sun",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.79,
+    "say": "jeem do pesh jun",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.81,
+    "say": "haa do pesh hun",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.44,
+    "say": "khaa do pesh khun",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.03,
+    "say": "daal do pesh dun",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.07,
+    "say": "zaal do pesh zun",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.81,
+    "say": "re do pesh run",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.46,
+    "say": "ze do pesh zun",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.72,
+    "say": "seen do pesh sun",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.81,
+    "say": "sheen do pesh shun",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 10.11,
+    "say": "suaad do pesh sun",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.37,
+    "say": "zuaad do pesh zun",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.34,
+    "say": "toe do pesh tun",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.87,
+    "say": "zoe do pesh zun",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.65,
+    "say": "ain do pesh aun",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.95,
+    "say": "ghain do pesh ghun",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.1,
+    "say": "fe do pesh fun",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.61,
+    "say": "qaaf do pesh qun",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.8,
+    "say": "kaaf do pesh kun",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 15.52,
+    "say": "laam do pesh lun",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.96,
+    "say": "meem do pesh mun",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 10.2,
+    "say": "noon do pesh nun",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.91,
+    "say": "waao do pesh wun",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.63,
+    "say": "haa do pesh hun",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.59,
+    "say": "ye do pesh yun",
+    "whole": true
+   }
+  ]
+ }
+}

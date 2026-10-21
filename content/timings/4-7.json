@@ -1,0 +1,2231 @@
+{
+ "key": "4-7",
+ "auto": false,
+ "segments": [
+  [
+   0.93,
+   6.9
+  ],
+  [
+   8.69,
+   15.08
+  ],
+  [
+   16.48,
+   20.37
+  ],
+  [
+   21.48,
+   40.95
+  ],
+  [
+   42.03,
+   80.32
+  ],
+  [
+   81.45,
+   82.39
+  ],
+  [
+   83.45,
+   85.56
+  ],
+  [
+   86.71,
+   103.05
+  ],
+  [
+   104.49,
+   117.22
+  ],
+  [
+   118.59,
+   119.47
+  ],
+  [
+   120.67,
+   152.68
+  ],
+  [
+   154.16,
+   167.19
+  ],
+  [
+   168.24,
+   174.29
+  ],
+  [
+   175.77,
+   220.44
+  ],
+  [
+   221.57,
+   228.11
+  ],
+  [
+   229.51,
+   230.39
+  ],
+  [
+   231.61,
+   232.47
+  ],
+  [
+   233.54,
+   243.32
+  ],
+  [
+   244.39,
+   250.54
+  ],
+  [
+   251.6,
+   258.35
+  ],
+  [
+   259.65,
+   273.65
+  ],
+  [
+   274.74,
+   275.79
+  ],
+  [
+   276.86,
+   278.93
+  ],
+  [
+   280.08,
+   281.02
+  ],
+  [
+   282.39,
+   289.39
+  ],
+  [
+   290.61,
+   295.02
+  ],
+  [
+   296.28,
+   299.42
+  ],
+  [
+   301.04,
+   305.65
+  ],
+  [
+   307.24,
+   311.44
+  ],
+  [
+   312.69,
+   313.63
+  ],
+  [
+   314.69,
+   321.48
+  ],
+  [
+   323.01,
+   323.91
+  ],
+  [
+   325.05,
+   327.37
+  ],
+  [
+   328.46,
+   337.55
+  ],
+  [
+   338.72,
+   342.81
+  ],
+  [
+   343.97,
+   352.85
+  ],
+  [
+   354.21,
+   358.67
+  ],
+  [
+   359.72,
+   368.8
+  ],
+  [
+   370.13,
+   374.11
+  ],
+  [
+   375.41,
+   378.48
+  ],
+  [
+   379.55,
+   384.42
+  ],
+  [
+   385.78,
+   386.61
+  ],
+  [
+   387.76,
+   389.8
+  ],
+  [
+   391.13,
+   401.33
+  ],
+  [
+   402.41,
+   404.59
+  ],
+  [
+   405.76,
+   408.87
+  ],
+  [
+   409.96,
+   414.73
+  ],
+  [
+   415.93,
+   429.88
+  ],
+  [
+   430.98,
+   445.44
+  ],
+  [
+   446.57,
+   447.46
+  ],
+  [
+   448.63,
+   468.0
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.99,
+    "say": "tuwri",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.99,
+    "end": 3.98,
+    "say": "tuwri",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.98,
+    "end": 5.97,
+    "say": "tuwri",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.13,
+    "say": "duwni",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.13,
+    "end": 4.26,
+    "say": "duwni",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.26,
+    "end": 6.39,
+    "say": "duwni",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.3,
+    "say": "yuwqa",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.3,
+    "end": 2.59,
+    "say": "yuwqa",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 2.59,
+    "end": 3.89,
+    "say": "yuwqa",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.49,
+    "say": "huwta",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 6.49,
+    "end": 12.98,
+    "say": "huwta",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 12.98,
+    "end": 19.47,
+    "say": "huwta",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 12.76,
+    "say": "zuwrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 12.76,
+    "end": 25.53,
+    "say": "zuwrin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 25.53,
+    "end": 38.29,
+    "say": "zuwrin",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.23,
+    "say": "nushuwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.23,
+    "end": 0.47,
+    "say": "nushuwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.47,
+    "end": 0.7,
+    "say": "nushuwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.7,
+    "end": 0.94,
+    "say": "nushuwru",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.7,
+    "say": "uwfi",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.7,
+    "end": 1.41,
+    "say": "uwfi",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.41,
+    "end": 2.11,
+    "say": "uwfi",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 5.45,
+    "say": "juwain",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 5.45,
+    "end": 10.89,
+    "say": "juwain",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 10.89,
+    "end": 16.34,
+    "say": "juwain",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.18,
+    "say": "atuwbu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 3.18,
+    "end": 6.37,
+    "say": "atuwbu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 6.37,
+    "end": 9.55,
+    "say": "atuwbu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 9.55,
+    "end": 12.73,
+    "say": "atuwbu",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.22,
+    "say": "rasuwlu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.22,
+    "end": 0.44,
+    "say": "rasuwlu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.44,
+    "end": 0.66,
+    "say": "rasuwlu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.66,
+    "end": 0.88,
+    "say": "rasuwlu",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 8.0,
+    "say": "waquwdu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 8.0,
+    "end": 16.01,
+    "say": "waquwdu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 16.01,
+    "end": 24.01,
+    "say": "waquwdu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 24.01,
+    "end": 32.01,
+    "say": "waquwdu",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.17,
+    "say": "taquwluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.17,
+    "end": 4.34,
+    "say": "taquwluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.34,
+    "end": 6.52,
+    "say": "taquwluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 6.52,
+    "end": 8.69,
+    "say": "taquwluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 8.69,
+    "end": 10.86,
+    "say": "taquwluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 10.86,
+    "end": 13.03,
+    "say": "taquwluwna",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.51,
+    "say": "akhuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.51,
+    "end": 3.02,
+    "say": "akhuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.02,
+    "end": 4.54,
+    "say": "akhuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.54,
+    "end": 6.05,
+    "say": "akhuw",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 11.17,
+    "say": "haduw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 11.17,
+    "end": 22.33,
+    "say": "haduw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 22.33,
+    "end": 33.5,
+    "say": "haduw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 33.5,
+    "end": 44.67,
+    "say": "haduw",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.64,
+    "say": "khuzuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.64,
+    "end": 3.27,
+    "say": "khuzuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.27,
+    "end": 4.91,
+    "say": "khuzuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.91,
+    "end": 6.54,
+    "say": "khuzuw",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.22,
+    "say": "duauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.22,
+    "end": 0.44,
+    "say": "duauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.44,
+    "end": 0.66,
+    "say": "duauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.66,
+    "end": 0.88,
+    "say": "duauw",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.21,
+    "say": "nasuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.21,
+    "end": 0.43,
+    "say": "nasuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.43,
+    "end": 0.64,
+    "say": "nasuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.64,
+    "end": 0.86,
+    "say": "nasuw",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.45,
+    "say": "aizuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.45,
+    "end": 4.89,
+    "say": "aizuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.89,
+    "end": 7.34,
+    "say": "aizuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 7.34,
+    "end": 9.78,
+    "say": "aizuw",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.54,
+    "say": "zaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.54,
+    "end": 3.08,
+    "say": "zaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.08,
+    "end": 4.61,
+    "say": "zaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 4.61,
+    "end": 6.15,
+    "say": "zaruw",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.69,
+    "say": "razuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.69,
+    "end": 3.38,
+    "say": "razuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.38,
+    "end": 5.06,
+    "say": "razuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 5.06,
+    "end": 6.75,
+    "say": "razuw",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.5,
+    "say": "laquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 3.5,
+    "end": 7.0,
+    "say": "laquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 7.0,
+    "end": 10.5,
+    "say": "laquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 10.5,
+    "end": 14.0,
+    "say": "laquw",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.26,
+    "say": "qafuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.26,
+    "end": 0.53,
+    "say": "qafuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.53,
+    "end": 0.79,
+    "say": "qafuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.79,
+    "end": 1.05,
+    "say": "qafuw",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.52,
+    "say": "kuluw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.52,
+    "end": 1.03,
+    "say": "kuluw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.03,
+    "end": 1.55,
+    "say": "kuluw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.55,
+    "end": 2.07,
+    "say": "kuluw",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.23,
+    "say": "nuhuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.23,
+    "end": 0.47,
+    "say": "nuhuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.47,
+    "end": 0.7,
+    "say": "nuhuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.7,
+    "end": 0.94,
+    "say": "nuhuw",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.75,
+    "say": "aamuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.75,
+    "end": 3.5,
+    "say": "aamuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.5,
+    "end": 5.25,
+    "say": "aamuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 5.25,
+    "end": 7.0,
+    "say": "aamuw",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.1,
+    "say": "lazuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.1,
+    "end": 2.2,
+    "say": "lazuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 2.2,
+    "end": 3.31,
+    "say": "lazuw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 3.31,
+    "end": 4.41,
+    "say": "lazuw",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.63,
+    "say": "jamaauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.63,
+    "end": 1.26,
+    "say": "jamaauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.26,
+    "end": 1.88,
+    "say": "jamaauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.88,
+    "end": 2.51,
+    "say": "jamaauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.51,
+    "end": 3.14,
+    "say": "jamaauw",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.15,
+    "say": "majuwsa",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.15,
+    "end": 2.3,
+    "say": "majuwsa",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 2.3,
+    "end": 3.46,
+    "say": "majuwsa",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 3.46,
+    "end": 4.61,
+    "say": "majuwsa",
+    "whole": true
+   }
+  ],
+  "28": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.05,
+    "say": "yuwsufu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.05,
+    "end": 2.1,
+    "say": "yuwsufu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 2.1,
+    "end": 3.15,
+    "say": "yuwsufu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 3.15,
+    "end": 4.2,
+    "say": "yuwsufu",
+    "whole": true
+   }
+  ],
+  "29": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.23,
+    "say": "yuwnuu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.23,
+    "end": 0.47,
+    "say": "yuwnuu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.47,
+    "end": 0.7,
+    "say": "yuwnuu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.7,
+    "end": 0.94,
+    "say": "yuwnuu",
+    "whole": true
+   }
+  ],
+  "30": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.7,
+    "say": "yaquwlu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.7,
+    "end": 3.4,
+    "say": "yaquwlu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.4,
+    "end": 5.09,
+    "say": "yaquwlu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 5.09,
+    "end": 6.79,
+    "say": "yaquwlu",
+    "whole": true
+   }
+  ],
+  "31": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.23,
+    "say": "yaquwmu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.23,
+    "end": 0.45,
+    "say": "yaquwmu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.45,
+    "end": 0.68,
+    "say": "yaquwmu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.68,
+    "end": 0.9,
+    "say": "yaquwmu",
+    "whole": true
+   }
+  ],
+  "32": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.58,
+    "say": "takuwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.58,
+    "end": 1.16,
+    "say": "takuwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.16,
+    "end": 1.74,
+    "say": "takuwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.74,
+    "end": 2.32,
+    "say": "takuwnu",
+    "whole": true
+   }
+  ],
+  "33": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.27,
+    "say": "samuwu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.27,
+    "end": 4.55,
+    "say": "samuwu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.55,
+    "end": 6.82,
+    "say": "samuwu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 6.82,
+    "end": 9.09,
+    "say": "samuwu",
+    "whole": true
+   }
+  ],
+  "34": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.02,
+    "say": "suduwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.02,
+    "end": 2.04,
+    "say": "suduwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 2.04,
+    "end": 3.07,
+    "say": "suduwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 3.07,
+    "end": 4.09,
+    "say": "suduwru",
+    "whole": true
+   }
+  ],
+  "35": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.22,
+    "say": "quruwnin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.22,
+    "end": 4.44,
+    "say": "quruwnin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 4.44,
+    "end": 6.66,
+    "say": "quruwnin",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 6.66,
+    "end": 8.88,
+    "say": "quruwnin",
+    "whole": true
+   }
+  ],
+  "36": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "samiauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.89,
+    "end": 1.78,
+    "say": "samiauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.78,
+    "end": 2.68,
+    "say": "samiauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.68,
+    "end": 3.57,
+    "say": "samiauw",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.57,
+    "end": 4.46,
+    "say": "samiauw",
+    "whole": true
+   }
+  ],
+  "37": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.82,
+    "say": "yasluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.82,
+    "end": 3.63,
+    "say": "yasluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.63,
+    "end": 5.45,
+    "say": "yasluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 5.45,
+    "end": 7.26,
+    "say": "yasluwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 7.26,
+    "end": 9.08,
+    "say": "yasluwna",
+    "whole": true
+   }
+  ],
+  "38": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.8,
+    "say": "yuwauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.8,
+    "end": 1.59,
+    "say": "yuwauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.59,
+    "end": 2.39,
+    "say": "yuwauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.39,
+    "end": 3.18,
+    "say": "yuwauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.18,
+    "end": 3.98,
+    "say": "yuwauwna",
+    "whole": true
+   }
+  ],
+  "39": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.51,
+    "say": "fazuwquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.51,
+    "end": 1.02,
+    "say": "fazuwquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.02,
+    "end": 1.53,
+    "say": "fazuwquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.53,
+    "end": 2.05,
+    "say": "fazuwquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.05,
+    "end": 2.56,
+    "say": "fazuwquw",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 2.56,
+    "end": 3.07,
+    "say": "fazuwquw",
+    "whole": true
+   }
+  ],
+  "40": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.81,
+    "say": "sabaquwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.81,
+    "end": 1.62,
+    "say": "sabaquwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.62,
+    "end": 2.44,
+    "say": "sabaquwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.44,
+    "end": 3.25,
+    "say": "sabaquwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.25,
+    "end": 4.06,
+    "say": "sabaquwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 4.06,
+    "end": 4.87,
+    "say": "sabaquwna",
+    "whole": true
+   }
+  ],
+  "41": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.14,
+    "say": "kafiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.14,
+    "end": 0.28,
+    "say": "kafiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.28,
+    "end": 0.42,
+    "say": "kafiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.42,
+    "end": 0.55,
+    "say": "kafiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 0.55,
+    "end": 0.69,
+    "say": "kafiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 0.69,
+    "end": 0.83,
+    "say": "kafiruwna",
+    "whole": true
+   }
+  ],
+  "42": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.34,
+    "say": "basituwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.34,
+    "end": 0.68,
+    "say": "basituwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.68,
+    "end": 1.02,
+    "say": "basituwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.02,
+    "end": 1.36,
+    "say": "basituwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.36,
+    "end": 1.7,
+    "say": "basituwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.7,
+    "end": 2.04,
+    "say": "basituwna",
+    "whole": true
+   }
+  ],
+  "43": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.7,
+    "say": "dakhiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.7,
+    "end": 3.4,
+    "say": "dakhiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.4,
+    "end": 5.1,
+    "say": "dakhiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 5.1,
+    "end": 6.8,
+    "say": "dakhiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 6.8,
+    "end": 8.5,
+    "say": "dakhiruwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 8.5,
+    "end": 10.2,
+    "say": "dakhiruwna",
+    "whole": true
+   }
+  ],
+  "44": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.36,
+    "say": "rajiauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.36,
+    "end": 0.73,
+    "say": "rajiauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.73,
+    "end": 1.09,
+    "say": "rajiauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.09,
+    "end": 1.45,
+    "say": "rajiauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.45,
+    "end": 1.82,
+    "say": "rajiauwna",
+    "whole": false
+   },
+   {
+    "letters": [
+     5
+    ],
+    "start": 1.82,
+    "end": 2.18,
+    "say": "rajiauwna",
+    "whole": true
+   }
+  ],
+  "45": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.62,
+    "say": "qaruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.62,
+    "end": 1.24,
+    "say": "qaruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.24,
+    "end": 1.87,
+    "say": "qaruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 1.87,
+    "end": 2.49,
+    "say": "qaruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 2.49,
+    "end": 3.11,
+    "say": "qaruwnu",
+    "whole": true
+   }
+  ],
+  "46": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.95,
+    "say": "haruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.95,
+    "end": 1.91,
+    "say": "haruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.91,
+    "end": 2.86,
+    "say": "haruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 2.86,
+    "end": 3.82,
+    "say": "haruwnu",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 3.82,
+    "end": 4.77,
+    "say": "haruwnu",
+    "whole": true
+   }
+  ],
+  "47": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.65,
+    "say": "nuwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 4.65,
+    "end": 9.3,
+    "say": "nuwru",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 9.3,
+    "end": 13.95,
+    "say": "nuwru",
+    "whole": true
+   }
+  ],
+  "48": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.82,
+    "say": "suwqin",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 4.82,
+    "end": 9.64,
+    "say": "suwqin",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 9.64,
+    "end": 14.46,
+    "say": "suwqin",
+    "whole": true
+   }
+  ],
+  "49": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.3,
+    "say": "ruwmu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.3,
+    "end": 0.59,
+    "say": "ruwmu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.59,
+    "end": 0.89,
+    "say": "ruwmu",
+    "whole": true
+   }
+  ],
+  "50": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.46,
+    "say": "suwri",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 6.46,
+    "end": 12.91,
+    "say": "suwri",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 12.91,
+    "end": 19.37,
+    "say": "suwri",
+    "whole": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "key": "10-1",
+ "auto": false,
+ "segments": [
+  [
+   0.45,
+   1.91
+  ],
+  [
+   2.97,
+   18.14
+  ],
+  [
+   18.99,
+   36.85
+  ],
+  [
+   39.68,
+   41.33
+  ],
+  [
+   42.26,
+   44.1
+  ],
+  [
+   45.42,
+   50.92
+  ],
+  [
+   51.86,
+   57.05
+  ],
+  [
+   58.06,
+   84.0
+  ],
+  [
+   85.13,
+   94.42
+  ],
+  [
+   95.33,
+   138.71
+  ],
+  [
+   140.33,
+   164.73
+  ],
+  [
+   165.57,
+   168.95
+  ],
+  [
+   169.92,
+   180.94
+  ],
+  [
+   181.86,
+   199.15
+  ],
+  [
+   200.46,
+   211.17
+  ],
+  [
+   212.28,
+   233.13
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.53,
+    "say": "re zabar ra"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.53,
+    "end": 1.05,
+    "say": "be zer tashdeed bi"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 1.05,
+    "end": 1.46,
+    "say": "= rabi",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 5.46,
+    "say": "haa zabar ha"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 5.46,
+    "end": 10.92,
+    "say": "jeem zabar tashdeed ja"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 10.92,
+    "end": 15.17,
+    "say": "= haja",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.43,
+    "say": "kaaf pesh ku"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 6.43,
+    "end": 12.86,
+    "say": "laam pesh tashdeed lu"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 12.86,
+    "end": 17.86,
+    "say": "= kulu",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.59,
+    "say": "suaad zabar sa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.59,
+    "end": 1.19,
+    "say": "laam zer tashdeed li"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 1.19,
+    "end": 1.65,
+    "say": "= sali",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.66,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.66,
+    "end": 1.32,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 1.32,
+    "end": 1.84,
+    "say": "= mana",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.98,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.98,
+    "end": 3.96,
+    "say": "daal zabar tashdeed da"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 3.96,
+    "end": 5.5,
+    "say": "= mada",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.87,
+    "say": "sheen zabar sha"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.87,
+    "end": 3.74,
+    "say": "re do zer tashdeed rin"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 3.74,
+    "end": 5.19,
+    "say": "= sharin",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 9.34,
+    "say": "ghain pesh ghu"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 9.34,
+    "end": 18.68,
+    "say": "laam do zer tashdeed lin"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 18.68,
+    "end": 25.94,
+    "say": "= ghulin",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.34,
+    "say": "zuaad zabar za"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 3.34,
+    "end": 6.69,
+    "say": "laam zabar tashdeed la"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 6.69,
+    "end": 9.29,
+    "say": "= zala",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 15.62,
+    "say": "ghain zabar gha"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 15.62,
+    "end": 31.23,
+    "say": "meem do zer tashdeed min"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 31.23,
+    "end": 43.38,
+    "say": "= ghamin",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 8.78,
+    "say": "meem zabar ma"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 8.78,
+    "end": 17.57,
+    "say": "seen zabar tashdeed sa"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 17.57,
+    "end": 24.4,
+    "say": "= masa",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.22,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.22,
+    "end": 2.43,
+    "say": "fe zabar tashdeed fa"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 2.43,
+    "end": 3.38,
+    "say": "= kafa",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.64,
+    "say": "haa pesh hu"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.64,
+    "end": 5.29,
+    "say": "be do zabar tashdeed ban"
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 5.29,
+    "end": 7.93,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 7.93,
+    "end": 11.02,
+    "say": "= huban",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.22,
+    "say": "jeem zabar ja"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 6.22,
+    "end": 12.45,
+    "say": "laam pesh tashdeed lu"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 12.45,
+    "end": 17.29,
+    "say": "= jalu",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.86,
+    "say": "fe zabar fa"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 3.86,
+    "end": 7.71,
+    "say": "kaaf pesh tashdeed ku"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 7.71,
+    "end": 10.71,
+    "say": "= faku",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 7.51,
+    "say": "jeem pesh ju"
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 7.51,
+    "end": 15.01,
+    "say": "be do zer tashdeed bin"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 15.01,
+    "end": 20.85,
+    "say": "= jubin",
+    "whole": true
+   }
+  ]
+ }
+}

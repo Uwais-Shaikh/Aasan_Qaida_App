@@ -1,0 +1,428 @@
+{
+ "key": "5-10",
+ "auto": false,
+ "segments": [
+  [
+   0.34,
+   35.52
+  ],
+  [
+   36.32,
+   41.76
+  ],
+  [
+   42.85,
+   43.75
+  ],
+  [
+   44.46,
+   45.61
+  ],
+  [
+   46.7,
+   47.61
+  ],
+  [
+   48.55,
+   49.52
+  ],
+  [
+   50.42,
+   51.48
+  ],
+  [
+   52.38,
+   53.52
+  ],
+  [
+   54.37,
+   55.5
+  ],
+  [
+   56.31,
+   57.48
+  ],
+  [
+   58.24,
+   59.34
+  ],
+  [
+   60.13,
+   61.09
+  ],
+  [
+   61.94,
+   63.02
+  ],
+  [
+   63.87,
+   68.54
+  ],
+  [
+   69.31,
+   70.48
+  ],
+  [
+   71.62,
+   72.61
+  ],
+  [
+   73.73,
+   74.85
+  ],
+  [
+   75.94,
+   76.97
+  ],
+  [
+   77.92,
+   79.07
+  ],
+  [
+   80.13,
+   81.06
+  ],
+  [
+   82.14,
+   83.07
+  ],
+  [
+   84.15,
+   85.05
+  ],
+  [
+   86.02,
+   87.06
+  ],
+  [
+   87.96,
+   88.95
+  ],
+  [
+   89.93,
+   90.97
+  ],
+  [
+   92.01,
+   93.0
+  ],
+  [
+   93.95,
+   94.98
+  ],
+  [
+   95.85,
+   96.82
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 35.18,
+    "say": "alif ulta pesh oo",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 5.44,
+    "say": "be ulta pesh boo",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.9,
+    "say": "te ulta pesh too",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.15,
+    "say": "se ulta pesh soo",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.91,
+    "say": "jeem ulta pesh joo",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.97,
+    "say": "haa ulta pesh hoo",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.06,
+    "say": "khaa ulta pesh khoo",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.14,
+    "say": "daal ulta pesh doo",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.13,
+    "say": "zaal ulta pesh zoo",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.17,
+    "say": "re ulta pesh roo",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.1,
+    "say": "ze ulta pesh zoo",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.96,
+    "say": "seen ulta pesh soo",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.08,
+    "say": "sheen ulta pesh shoo",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.67,
+    "say": "suaad ulta pesh soo",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.17,
+    "say": "zuaad ulta pesh zoo",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.99,
+    "say": "toe ulta pesh too",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.12,
+    "say": "zoe ulta pesh zoo",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.03,
+    "say": "ain ulta pesh aoo",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.15,
+    "say": "ghain ulta pesh ghoo",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.93,
+    "say": "fe ulta pesh foo",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.93,
+    "say": "qaaf ulta pesh qoo",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.9,
+    "say": "kaaf ulta pesh koo",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.04,
+    "say": "laam ulta pesh loo",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.99,
+    "say": "meem ulta pesh moo",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.04,
+    "say": "noon ulta pesh noo",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.99,
+    "say": "waao ulta pesh woo",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.03,
+    "say": "haa ulta pesh hoo",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.97,
+    "say": "ی ulta pesh",
+    "whole": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.islahul.qaida'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.islahul.qaida'
+        minSdk 21
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Debug key so the APK installs directly on a TV; replace with a real key before Play Store.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // The whole UI (HTML/JS/fonts/audio clips) lives in ../../web and is shipped as assets/web.
+    sourceSets {
+        main {
+            assets.srcDirs = ['build/generated/webassets']
+        }
+    }
+
+    aaptOptions {
+        noCompress 'mp3', 'ttf'
+    }
+}
+
+tasks.register('copyWeb', Copy) {
+    from '../../web'
+    into 'build/generated/webassets/web'
+}
+preBuild.dependsOn 'copyWeb'

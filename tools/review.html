@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Aasan Qurani Qaida — Teacher Transcription Review Tool</title>
+  <style>
+    :root {
+      --bg: #1a1a20;
+      --panel: #24242d;
+      --border: #383844;
+      --text: #e2e2ec;
+      --primary: #EF9F27;
+      --green: #1D9E75;
+      --coral: #D85A30;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .header {
+      background: var(--panel);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      border-bottom: 1px solid var(--border);
+      flex: none;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    select, button {
+      background: #32323e;
+      color: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button.primary { background: var(--primary); color: #412402; font-weight: 700; border-color: var(--primary); }
+    .verified-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-left: 20px;
+    }
+    .verified-label input { width: 18px; height: 18px; accent-color: var(--green); }
+
+    .split {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+    }
+
+    /* Left pane: Scanned PDF page */
+    .pane-pdf {
+      flex: 1;
+      border-right: 2px solid var(--border);
+      background: #111115;
+      overflow: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .pane-pdf img {
+      max-width: 100%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      border-radius: 4px;
+      background: #fff;
+    }
+
+    /* Right pane: Transcribed Unicode text */
+    .pane-unicode {
+      flex: 1;
+      background: #FFF6E0;
+      color: #412402;
+      overflow-y: auto;
+      padding: 30px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .ar {
+      font-family: "Noto Naskh Arabic", "Traditional Arabic", "Sakkal Majalla", serif;
+      direction: rtl;
+      font-weight: 400;
+    }
+    .lesson-badge {
+      display: inline-block;
+      background: #EF9F27;
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 16px;
+      align-self: flex-start;
+    }
+    .page-title {
+      font-size: 24px;
+      color: #993C1D;
+      font-weight: 700;
+    }
+    .page-note {
+      font-size: 18px;
+      color: #633806;
+      line-height: 1.5;
+      background: #FAEEDA;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border-left: 5px solid #EF9F27;
+    }
+    .sec-header {
+      font-size: 20px;
+      font-weight: 700;
+      color: #993C1D;
+      border-bottom: 2px solid #EF9F2755;
+      padding-bottom: 4px;
+      margin-top: 10px;
+    }
+    .review-grid {
+      display: grid;
+      gap: 14px;
+      direction: rtl;
+    }
+    .review-tile {
+      background: #fff;
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(65, 36, 2, 0.08);
+      border: 2px solid #FAEEDA;
+      min-height: 80px;
+    }
+    .review-tile .ar {
+      font-size: 54px;
+      line-height: 1.2;
+    }
+    .review-line {
+      background: #fff;
+      border-radius: 16px;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(65, 36, 2, 0.08);
+      border: 2px solid #FAEEDA;
+    }
+    .review-line .ar {
+      font-size: 42px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Qaida Transcription Review</h1>
+    <label>Book Page: <select id="selPage"></select></label>
+    <button id="btnPrev">◀ Previous Page</button>
+    <button id="btnNext">Next Page ▶</button>
+    <label class="verified-label">
+      <input type="checkbox" id="chkVerified">
+      <span>Verified by Teacher</span>
+    </label>
+    <span id="statVerified" style="font-size:13px; color:var(--green); font-weight:700;"></span>
+  </div>
+
+  <div class="split">
+    <!-- Left: Original Scanned Book Page -->
+    <div class="pane-pdf" id="panePdf">
+      <img id="imgScan" src="" alt="Book Scan">
+    </div>
+
+    <!-- Right: Transcribed Unicode Arabic and Roman Urdu text -->
+    <div class="pane-unicode" id="paneUnicode"></div>
+  </div>
+
+  <script src="../web/data/content.js"></script>
+  <script>
+    (function() {
+      const selPage = document.getElementById('selPage');
+      const btnPrev = document.getElementById('btnPrev');
+      const btnNext = document.getElementById('btnNext');
+      const chkVerified = document.getElementById('chkVerified');
+      const statVerified = document.getElementById('statVerified');
+      const imgScan = document.getElementById('imgScan');
+      const paneUnicode = document.getElementById('paneUnicode');
+
+      let verifiedPages = JSON.parse(localStorage.getItem('qaida_verified_transcriptions') || '{}');
+
+      // Populate pages from QAIDA data
+      const pages = (window.QAIDA && window.QAIDA.pages) || [];
+      const pageNumbers = pages.map(p => p.page).sort((a,b) => a - b);
+
+      pageNumbers.forEach(pno => {
+        const opt = document.createElement('option');
+        opt.value = pno;
+        opt.textContent = `Page ${pno} (PDF p.${pno + 5})`;
+        selPage.appendChild(opt);
+      });
+
+      function loadPage(pno) {
+        selPage.value = pno;
+        imgScan.src = `page_images/page_${pno}.png`;
+        imgScan.onerror = function() {
+          imgScan.src = '';
+          imgScan.alt = `Scan image for page ${pno} not rendered yet. Run py tools/generate_page_image.py ${pno}`;
+        };
+
+        const pageData = pages.find(p => p.page === pno);
+        renderUnicode(pageData);
+
+        const isVer = !!verifiedPages[pno];
+        chkVerified.checked = isVer;
+        statVerified.textContent = isVer ? '✓ Page Verified' : '';
+      }
+
+      function renderUnicode(pageData) {
+        paneUnicode.innerHTML = '';
+        if (!pageData) {
+          paneUnicode.innerHTML = '<div>Page transcription not found in content.js</div>';
+          return;
+        }
+
+        pageData.blocks.forEach(block => {
+          if (block.type === 'lesson') {
+            const badge = document.createElement('div');
+            badge.className = 'lesson-badge';
+            badge.textContent = block.pills.join(' · ');
+            paneUnicode.appendChild(badge);
+          } else if (block.type === 'title') {
+            const t = document.createElement('div');
+            t.className = 'page-title';
+            t.textContent = block.text;
+            paneUnicode.appendChild(t);
+          } else if (block.type === 'note') {
+            const n = document.createElement('div');
+            n.className = 'page-note';
+            n.textContent = block.text;
+            paneUnicode.appendChild(n);
+          } else if (block.type === 'section') {
+            const secH = document.createElement('div');
+            secH.className = 'sec-header';
+            secH.textContent = block.heading;
+            paneUnicode.appendChild(secH);
+
+            const isLines = block.kind === 'lines';
+            const grid = document.createElement('div');
+            grid.className = isLines ? 'review-lines' : 'review-grid';
+            if (!isLines) {
+              grid.style.gridTemplateColumns = `repeat(${block.cols || 4}, 1fr)`;
+            }
+
+            (block.items || []).forEach(it => {
+              const el = document.createElement('div');
+              el.className = isLines ? 'review-line' : 'review-tile';
+              el.innerHTML = `<span class="ar">${it.t}</span>`;
+              grid.appendChild(el);
+            });
+            paneUnicode.appendChild(grid);
+          }
+        });
+      }
+
+      chkVerified.addEventListener('change', () => {
+        const cur = parseInt(selPage.value, 10);
+        if (chkVerified.checked) {
+          verifiedPages[cur] = true;
+          statVerified.textContent = '✓ Page Verified';
+        } else {
+          delete verifiedPages[cur];
+          statVerified.textContent = '';
+        }
+        localStorage.setItem('qaida_verified_transcriptions', JSON.stringify(verifiedPages));
+      });
+
+      selPage.addEventListener('change', () => {
+        loadPage(parseInt(selPage.value, 10));
+      });
+
+      btnPrev.addEventListener('click', () => {
+        const cur = parseInt(selPage.value, 10);
+        const idx = pageNumbers.indexOf(cur);
+        if (idx > 0) loadPage(pageNumbers[idx - 1]);
+      });
+
+      btnNext.addEventListener('click', () => {
+        const cur = parseInt(selPage.value, 10);
+        const idx = pageNumbers.indexOf(cur);
+        if (idx < pageNumbers.length - 1) loadPage(pageNumbers[idx + 1]);
+      });
+
+      if (pageNumbers.length > 0) {
+        loadPage(pageNumbers[0]);
+      }
+    })();
+  </script>
+</body>
+</html>

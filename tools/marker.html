@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Qaida Audio Timing & Marker Editor</title>
+  <style>
+    :root {
+      --bg: #1e1e24;
+      --panel: #282830;
+      --border: #3e3e4a;
+      --text: #e6e6ec;
+      --muted: #9a9aa8;
+      --primary: #EF9F27;
+      --accent: #D85A30;
+      --green: #1D9E75;
+      --blue: #4a90e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .header {
+      background: var(--panel);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      flex: none;
+      flex-wrap: wrap;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    select, button, input {
+      background: #363642;
+      color: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      outline: none;
+    }
+    button:hover { background: #444452; }
+    button.active { background: var(--accent); border-color: var(--accent); }
+    button.primary { background: var(--primary); color: #412402; font-weight: 700; border-color: var(--primary); }
+    button.success { background: var(--green); border-color: var(--green); color: #fff; font-weight: 700; }
+    button.action { background: #2b4c7e; border-color: #3b629b; }
+
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    /* Waveform area */
+    .wave-container {
+      background: #16161a;
+      border-bottom: 2px solid var(--border);
+      position: relative;
+      overflow-x: auto;
+      overflow-y: hidden;
+      height: 280px;
+      min-height: 280px;
+      cursor: crosshair;
+    }
+    #waveCanvas {
+      display: block;
+      height: 100%;
+    }
+
+    /* Lower view: split into items list and parts inspector */
+    .lower {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+    }
+    .items-list {
+      flex: 1;
+      overflow-y: auto;
+      border-right: 1px solid var(--border);
+      padding: 12px;
+    }
+    .item-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 12px;
+      background: var(--panel);
+      margin-bottom: 6px;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+    .item-row.selected {
+      border-color: var(--primary);
+      background: #33333e;
+    }
+    .item-idx {
+      font-weight: 700;
+      color: var(--muted);
+      width: 32px;
+    }
+    .item-ar {
+      font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+      font-size: 26px;
+      direction: rtl;
+      flex: 1;
+      color: var(--primary);
+    }
+    .item-time {
+      font-size: 13px;
+      color: var(--muted);
+      font-family: monospace;
+    }
+
+    .parts-inspector {
+      width: 440px;
+      background: var(--panel);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-y: auto;
+      flex: none;
+    }
+    .parts-inspector h3 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--primary);
+    }
+    .part-box {
+      background: #1e1e24;
+      padding: 10px;
+      border-radius: 6px;
+      border-left: 4px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .part-box input {
+      padding: 4px 8px;
+      font-size: 13px;
+    }
+
+    .status-bar {
+      background: #16161a;
+      padding: 6px 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    .status-bar b { color: #fff; }
+    .badge {
+      background: #363642;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .badge.green { background: #134e4a; color: #5eead4; }
+    .badge.orange { background: #7c2d12; color: #fdba74; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 40px;
+      right: 24px;
+      background: #1D9E75;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      pointer-events: none;
+      z-index: 1000;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .toast.error {
+      background: #dc2626;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Qaida Timing Marker</h1>
+    <label>Track: <select id="selTrack"></select></label>
+    <button id="btnPlayPause" class="primary">▶ Play (Space)</button>
+    <button id="btnPlayItem">Play Item</button>
+    <button id="btnLiveMark">Live Tap Mode: OFF</button>
+    <button id="btnAutoSilence" title="Recalculate segment bounds based on silence gaps">⚡ Auto Silence</button>
+    <label>Zoom: <input type="range" id="zoomRange" min="20" max="250" value="70"></label>
+
+    <div style="margin-left: auto; display: flex; gap: 8px; align-items: center;">
+      <input type="file" id="fileImport" accept=".json" style="display: none;">
+      <button id="btnImportJson" class="action" title="Import an edited <key>.json timing file">📂 Import JSON</button>
+      <button id="btnExportJson" class="action" title="Download timing JSON">📥 Export JSON</button>
+      <button id="btnSaveApply" class="success" title="Save directly to content/timings/ and re-slice audio">💾 Save & Apply</button>
+      <button id="btnReset" title="Discard unsaved edits and reload from content/timings file">↺ Reset</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="wave-container" id="waveContainer">
+      <canvas id="waveCanvas"></canvas>
+    </div>
+
+    <div class="lower">
+      <div class="items-list" id="itemsList"></div>
+      <div class="parts-inspector" id="partsInspector">
+        <h3 id="inspectTitle">Item Inspector</h3>
+        <div id="inspectContent">Select an item to view and edit per-letter timing parts.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="status-bar">
+    <span>Time: <b id="statTime">00:00.00</b> / <b id="statDur">00:00.00</b></span>
+    <span>Selected: <b id="statItem">-</b></span>
+    <span id="badgeCount" class="badge">Items: 0</span>
+    <span id="badgeSource" class="badge green">Source: File</span>
+    <span class="badge">Shortcut: Space = Play/Pause or Tap Mark</span>
+    <span class="badge">Drag handles to adjust boundaries</span>
+  </div>
+
+  <div id="toast" class="toast">Action completed</div>
+
+  <!-- Audio Element -->
+  <audio id="audioEl"></audio>
+
+  <!-- Marker data generated by split_audio.py -->
+  <script src="marker_data.js"></script>
+  <script src="../web/js/arabic.js"></script>
+  <script>
+    (function() {
+      'use strict';
+
+      const audio = document.getElementById('audioEl');
+      const canvas = document.getElementById('waveCanvas');
+      const ctx = canvas.getContext('2d');
+      const waveContainer = document.getElementById('waveContainer');
+
+      const selTrack = document.getElementById('selTrack');
+      const btnPlayPause = document.getElementById('btnPlayPause');
+      const btnPlayItem = document.getElementById('btnPlayItem');
+      const btnLiveMark = document.getElementById('btnLiveMark');
+      const btnAutoSilence = document.getElementById('btnAutoSilence');
+      const btnImportJson = document.getElementById('btnImportJson');
+      const btnExportJson = document.getElementById('btnExportJson');
+      const btnSaveApply = document.getElementById('btnSaveApply');
+      const btnReset = document.getElementById('btnReset');
+      const fileImport = document.getElementById('fileImport');
+      const zoomRange = document.getElementById('zoomRange');
+
+      const statTime = document.getElementById('statTime');
+      const statDur = document.getElementById('statDur');
+      const statItem = document.getElementById('statItem');
+      const badgeCount = document.getElementById('badgeCount');
+      const badgeSource = document.getElementById('badgeSource');
+      const itemsList = document.getElementById('itemsList');
+      const inspectTitle = document.getElementById('inspectTitle');
+      const inspectContent = document.getElementById('inspectContent');
+      const toastEl = document.getElementById('toast');
+
+      let currentKey = null;
+      let trackData = null;
+      let segments = [];
+      let partsData = {};
+      let selectedItemIndex = 0;
+      let liveMarkMode = false;
+      let nextMarkItemIndex = 0;
+      let pxPerSec = 70;
+      let draggingHandle = null;
+      let toastTimer = null;
+
+      function showToast(msg, isError) {
+        toastEl.textContent = msg;
+        toastEl.className = 'toast show' + (isError ? ' error' : '');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('show');
+        }, 3000);
+      }
+
+      // Populate tracks
+      const allKeys = Object.keys(window.MARKER || {}).sort((a,b) => {
+        const [a1, a2] = a.split('-').map(Number);
+        const [b1, b2] = b.split('-').map(Number);
+        return a1 !== b1 ? a1 - b1 : a2 - b2;
+      });
+
+      allKeys.forEach(k => {
+        const opt = document.createElement('option');
+        opt.value = k;
+        opt.textContent = `Sabaq ${k} (${window.MARKER[k].file})`;
+        selTrack.appendChild(opt);
+      });
+
+      // Save local draft
+      function saveLocalDraft() {
+        if (!currentKey) return;
+        try {
+          const draft = {
+            key: currentKey,
+            segments: segments,
+            parts: partsData,
+            time: Date.now()
+          };
+          localStorage.setItem('qaida_marker_' + currentKey, JSON.stringify(draft));
+          badgeSource.textContent = 'Source: Local Edits (Unsaved)';
+          badgeSource.className = 'badge orange';
+        } catch (e) {}
+      }
+
+      // Load Track: Tries fresh content/timings/<key>.json first, then localStorage, then marker_data.js
+      async function loadTrack(key, forceFileReload) {
+        currentKey = key;
+        trackData = window.MARKER[key];
+        if (!trackData) return;
+
+        audio.src = `../recordings/${trackData.file}`;
+        selectedItemIndex = 0;
+
+        let loadedSource = 'marker_data.js';
+        let loadedSegments = null;
+        let loadedParts = null;
+
+        // 1. Try to fetch fresh content/timings/<key>.json directly
+        try {
+          const res = await fetch(`../content/timings/${key}.json?t=${Date.now()}`);
+          if (res.ok) {
+            const json = await res.json();
+            if (json && json.segments && json.segments.length > 0) {
+              loadedSegments = json.segments;
+              loadedParts = json.parts || {};
+              loadedSource = 'File (content/timings)';
+            }
+          }
+        } catch (e) {
+          // fetch might fail on file:/// without web server
+        }
+
+        // 2. Check localStorage if not forcing file reload
+        if (!forceFileReload) {
+          try {
+            const raw = localStorage.getItem('qaida_marker_' + key);
+            if (raw) {
+              const draft = JSON.parse(raw);
+              if (draft && draft.segments && draft.segments.length > 0) {
+                loadedSegments = draft.segments;
+                loadedParts = draft.parts || {};
+                loadedSource = 'Local Edits';
+              }
+            }
+          } catch (e) {}
+        }
+
+        // 3. Fallback to marker_data.js
+        if (!loadedSegments) {
+          loadedSegments = JSON.parse(JSON.stringify(trackData.segments || []));
+          loadedParts = {};
+          loadedSource = 'marker_data.js';
+        }
+
+        segments = loadedSegments;
+        partsData = loadedParts;
+
+        // Ensure parts exist for every item
+        const isHijje = key.endsWith('-1') || key.endsWith('-3');
+        trackData.items.forEach((txt, idx) => {
+          if (!partsData[idx]) {
+            const seg = segments[idx] || [0, 2];
+            const dur = Math.max(0.5, seg[1] - seg[0]);
+            partsData[idx] = QaidaArabic.generateDefaultParts(txt, dur, isHijje);
+          }
+        });
+
+        badgeSource.textContent = `Source: ${loadedSource}`;
+        badgeSource.className = 'badge ' + (loadedSource.includes('Local') ? 'orange' : 'green');
+        updateCountBadge();
+
+        statDur.textContent = formatTime(trackData.duration);
+        resizeCanvas();
+        renderItemsList();
+        renderInspector();
+        drawWaveform();
+      }
+
+      function updateCountBadge() {
+        const expected = trackData ? trackData.items.length : 0;
+        const actual = segments.length;
+        badgeCount.textContent = `Items: ${actual}/${expected}`;
+        badgeCount.className = 'badge ' + (actual === expected ? 'green' : 'orange');
+      }
+
+      function formatTime(s) {
+        if (!s || isNaN(s)) return '00:00.00';
+        const mins = Math.floor(s / 60);
+        const secs = Math.floor(s % 60);
+        const cs = Math.floor((s % 1) * 100);
+        return `${String(mins).padStart(2,'0')}:${String(secs).padStart(2,'0')}.${String(cs).padStart(2,'0')}`;
+      }
+
+      function resizeCanvas() {
+        if (!trackData) return;
+        const totalW = Math.max(waveContainer.clientWidth, trackData.duration * pxPerSec);
+        canvas.width = totalW;
+        canvas.height = waveContainer.clientHeight;
+        canvas.style.width = totalW + 'px';
+      }
+
+      function drawWaveform() {
+        if (!trackData) return;
+        const W = canvas.width;
+        const H = canvas.height;
+        ctx.clearRect(0, 0, W, H);
+
+        const peaks = trackData.peaks || [];
+        const peakRate = trackData.peakRate || 25;
+        const midY = H * 0.55;
+        const maxAmp = H * 0.35;
+
+        // Draw segments background
+        segments.forEach((seg, idx) => {
+          const x1 = seg[0] * pxPerSec;
+          const x2 = seg[1] * pxPerSec;
+          const isSel = (idx === selectedItemIndex);
+
+          ctx.fillStyle = isSel ? 'rgba(239, 159, 39, 0.28)' : (idx % 2 === 0 ? 'rgba(255, 255, 255, 0.04)' : 'rgba(255, 255, 255, 0.08)');
+          ctx.fillRect(x1, 0, x2 - x1, H);
+
+          // Boundaries
+          ctx.strokeStyle = isSel ? '#EF9F27' : 'rgba(255,255,255,0.25)';
+          ctx.lineWidth = isSel ? 3 : 1;
+          ctx.beginPath();
+          ctx.moveTo(x1, 0); ctx.lineTo(x1, H);
+          ctx.moveTo(x2, 0); ctx.lineTo(x2, H);
+          ctx.stroke();
+
+          // Handles (circles)
+          ctx.fillStyle = isSel ? '#D85A30' : '#888';
+          ctx.beginPath();
+          ctx.arc(x1, 20, 6, 0, Math.PI * 2);
+          ctx.arc(x2, 20, 6, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Label
+          ctx.font = 'bold 13px system-ui, sans-serif';
+          ctx.fillStyle = isSel ? '#EF9F27' : '#cbd5e1';
+          const label = `[${idx}] ${trackData.items[idx] || ''}`;
+          ctx.fillText(label, x1 + 6, 38);
+
+          // Duration pill
+          const durText = `${(seg[1] - seg[0]).toFixed(2)}s`;
+          ctx.font = '11px monospace';
+          ctx.fillStyle = isSel ? '#ffedd5' : '#94a3b8';
+          ctx.fillText(durText, x1 + 6, 54);
+        });
+
+        // Draw waveform peaks
+        ctx.fillStyle = '#64748b';
+        const numPeaks = peaks.length;
+        for (let i = 0; i < numPeaks; i++) {
+          const t = i / peakRate;
+          const x = t * pxPerSec;
+          const amp = peaks[i] * maxAmp;
+          ctx.fillRect(x, midY - amp, Math.max(1, pxPerSec / peakRate), amp * 2);
+        }
+
+        // Draw time ruler at top
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.12)';
+        ctx.fillRect(0, 0, W, 24);
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '10px monospace';
+        for (let sec = 0; sec <= trackData.duration; sec += 1) {
+          const rx = sec * pxPerSec;
+          ctx.fillRect(rx, 16, 1, 8);
+          if (sec % 5 === 0) {
+            ctx.fillText(`${sec}s`, rx + 3, 14);
+          }
+        }
+
+        // Current playhead
+        const playX = audio.currentTime * pxPerSec;
+        ctx.strokeStyle = '#ef4444';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(playX, 0);
+        ctx.lineTo(playX, H);
+        ctx.stroke();
+
+        ctx.fillStyle = '#ef4444';
+        ctx.beginPath();
+        ctx.moveTo(playX - 6, 0);
+        ctx.lineTo(playX + 6, 0);
+        ctx.lineTo(playX, 10);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      function renderItemsList() {
+        itemsList.innerHTML = '';
+        if (!trackData) return;
+
+        trackData.items.forEach((txt, idx) => {
+          const seg = segments[idx] || [0, 0];
+          const dur = (seg[1] - seg[0]).toFixed(2);
+
+          const row = document.createElement('div');
+          row.className = 'item-row' + (idx === selectedItemIndex ? ' selected' : '');
+          row.innerHTML = `
+            <span class="item-idx">${idx}</span>
+            <span class="item-ar">${txt}</span>
+            <span class="item-time">${seg[0].toFixed(2)}s – ${seg[1].toFixed(2)}s (${dur}s)</span>
+          `;
+
+          row.addEventListener('click', () => {
+            selectedItemIndex = idx;
+            renderItemsList();
+            renderInspector();
+            seekTo(seg[0]);
+            drawWaveform();
+          });
+
+          itemsList.appendChild(row);
+        });
+
+        // Ensure selected row is scrolled into view
+        const selRow = itemsList.children[selectedItemIndex];
+        if (selRow) {
+          selRow.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      }
+
+      function renderInspector() {
+        if (!trackData || selectedItemIndex < 0 || selectedItemIndex >= trackData.items.length) {
+          inspectTitle.textContent = 'Item Inspector';
+          inspectContent.innerHTML = 'Select an item.';
+          return;
+        }
+
+        const txt = trackData.items[selectedItemIndex];
+        const seg = segments[selectedItemIndex] || [0, 2];
+        inspectTitle.textContent = `Item [${selectedItemIndex}]: ${txt}`;
+
+        const parts = partsData[selectedItemIndex] || [];
+        let html = `
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span style="font-size:26px; font-family:'Noto Naskh Arabic', serif;" class="ar">${txt}</span>
+            <span>Duration: ${(seg[1] - seg[0]).toFixed(2)}s</span>
+          </div>
+          <div style="font-weight:700; margin-bottom:8px;">Per-Letter Parts:</div>
+        `;
+
+        parts.forEach((p, pi) => {
+          html += `
+            <div class="part-box">
+              <div style="display:flex; justify-content:space-between;">
+                <b>Part ${pi + 1} (${p.whole ? 'Whole word' : 'Letters: ' + JSON.stringify(p.letters)})</b>
+                <span>${p.start.toFixed(2)}s – ${p.end.toFixed(2)}s</span>
+              </div>
+              <label>Spelling text (say):
+                <input type="text" value="${p.say || ''}" data-pi="${pi}" class="part-say-input" style="width:100%; margin-top:4px;">
+              </label>
+              <div style="display:flex; gap:8px; margin-top:4px;">
+                <button onclick="window.previewPart(${selectedItemIndex}, ${pi})">▶ Preview Part</button>
+              </div>
+            </div>
+          `;
+        });
+
+        inspectContent.innerHTML = html;
+
+        inspectContent.querySelectorAll('.part-say-input').forEach(inp => {
+          inp.addEventListener('input', (e) => {
+            const pi = parseInt(e.target.dataset.pi, 10);
+            if (partsData[selectedItemIndex] && partsData[selectedItemIndex][pi]) {
+              partsData[selectedItemIndex][pi].say = e.target.value;
+              saveLocalDraft();
+            }
+          });
+        });
+      }
+
+      window.previewPart = function(itemIdx, partIdx) {
+        const seg = segments[itemIdx];
+        const parts = partsData[itemIdx];
+        if (!seg || !parts || !parts[partIdx]) return;
+        const p = parts[partIdx];
+        const pStart = seg[0] + p.start;
+        const pEnd = seg[0] + p.end;
+
+        audio.currentTime = pStart;
+        audio.play();
+
+        const checkStop = () => {
+          if (audio.currentTime >= pEnd) {
+            audio.pause();
+            audio.removeEventListener('timeupdate', checkStop);
+          }
+        };
+        audio.addEventListener('timeupdate', checkStop);
+      };
+
+      function seekTo(timeSec) {
+        audio.currentTime = Math.max(0, Math.min(trackData.duration, timeSec));
+        statTime.textContent = formatTime(audio.currentTime);
+        drawWaveform();
+
+        const targetX = audio.currentTime * pxPerSec;
+        if (targetX < waveContainer.scrollLeft + 100 || targetX > waveContainer.scrollLeft + waveContainer.clientWidth - 100) {
+          waveContainer.scrollLeft = targetX - waveContainer.clientWidth / 2;
+        }
+      }
+
+      // Audio event listeners
+      audio.addEventListener('timeupdate', () => {
+        statTime.textContent = formatTime(audio.currentTime);
+        drawWaveform();
+      });
+
+      audio.addEventListener('ended', () => {
+        btnPlayPause.textContent = '▶ Play (Space)';
+      });
+
+      btnPlayPause.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          btnPlayPause.textContent = '❚❚ Pause (Space)';
+        } else {
+          audio.pause();
+          btnPlayPause.textContent = '▶ Play (Space)';
+        }
+      });
+
+      btnPlayItem.addEventListener('click', () => {
+        if (!trackData || !segments[selectedItemIndex]) return;
+        const seg = segments[selectedItemIndex];
+        audio.currentTime = seg[0];
+        audio.play();
+        btnPlayPause.textContent = '❚❚ Pause (Space)';
+
+        const stopAtItemEnd = () => {
+          if (audio.currentTime >= seg[1]) {
+            audio.pause();
+            btnPlayPause.textContent = '▶ Play (Space)';
+            audio.removeEventListener('timeupdate', stopAtItemEnd);
+          }
+        };
+        audio.addEventListener('timeupdate', stopAtItemEnd);
+      });
+
+      // Live mark mode
+      btnLiveMark.addEventListener('click', () => {
+        liveMarkMode = !liveMarkMode;
+        btnLiveMark.classList.toggle('active', liveMarkMode);
+        btnLiveMark.textContent = liveMarkMode ? `Live Tap: ITEM ${nextMarkItemIndex} (Space)` : 'Live Tap Mode: OFF';
+      });
+
+      // Keyboard shortcuts
+      window.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+
+        if (e.code === 'Space') {
+          e.preventDefault();
+          if (liveMarkMode) {
+            const t = Math.round(audio.currentTime * 100) / 100;
+            if (nextMarkItemIndex < segments.length) {
+              if (nextMarkItemIndex > 0) {
+                segments[nextMarkItemIndex - 1][1] = t;
+              }
+              segments[nextMarkItemIndex][0] = t;
+              nextMarkItemIndex++;
+              btnLiveMark.textContent = `Live Tap: ITEM ${nextMarkItemIndex} (Space)`;
+              saveLocalDraft();
+              renderItemsList();
+              drawWaveform();
+            }
+          } else {
+            btnPlayPause.click();
+          }
+        }
+      });
+
+      // Canvas Drag & Seek Interactions
+      canvas.addEventListener('mousedown', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const clickX = e.clientX - rect.left;
+        const clickT = clickX / pxPerSec;
+
+        let foundHandle = null;
+        for (let i = 0; i < segments.length; i++) {
+          const [s, end] = segments[i];
+          if (Math.abs(clickX - s * pxPerSec) < 10) {
+            foundHandle = { itemIndex: i, type: 'start' };
+            selectedItemIndex = i;
+            break;
+          }
+          if (Math.abs(clickX - end * pxPerSec) < 10) {
+            foundHandle = { itemIndex: i, type: 'end' };
+            selectedItemIndex = i;
+            break;
+          }
+        }
+
+        if (foundHandle) {
+          draggingHandle = foundHandle;
+          renderItemsList();
+          renderInspector();
+          drawWaveform();
+        } else {
+          seekTo(clickT);
+        }
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!draggingHandle) return;
+        const rect = canvas.getBoundingClientRect();
+        const curX = e.clientX - rect.left;
+        const curT = Math.max(0, Math.min(trackData.duration, Math.round((curX / pxPerSec) * 100) / 100));
+
+        const seg = segments[draggingHandle.itemIndex];
+        if (draggingHandle.type === 'start') {
+          seg[0] = Math.min(curT, seg[1] - 0.05);
+        } else if (draggingHandle.type === 'end') {
+          seg[1] = Math.max(curT, seg[0] + 0.05);
+        }
+
+        // Keep adjacent segment connected if dragged close
+        saveLocalDraft();
+        renderItemsList();
+        renderInspector();
+        drawWaveform();
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (draggingHandle) {
+          draggingHandle = null;
+          saveLocalDraft();
+        }
+      });
+
+      // Zoom
+      zoomRange.addEventListener('input', () => {
+        pxPerSec = parseInt(zoomRange.value, 10);
+        resizeCanvas();
+        drawWaveform();
+      });
+
+      // Mouse wheel zoom over waveform
+      waveContainer.addEventListener('wheel', (e) => {
+        if (e.ctrlKey || e.metaKey) {
+          e.preventDefault();
+          pxPerSec = Math.max(20, Math.min(300, pxPerSec - Math.sign(e.deltaY) * 10));
+          zoomRange.value = pxPerSec;
+          resizeCanvas();
+          drawWaveform();
+        }
+      }, { passive: false });
+
+      // Track selection
+      selTrack.addEventListener('change', () => {
+        loadTrack(selTrack.value);
+      });
+
+      // Import JSON
+      btnImportJson.addEventListener('click', () => {
+        fileImport.value = '';
+        fileImport.click();
+      });
+
+      fileImport.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (evt) => {
+          try {
+            const data = JSON.parse(evt.target.result);
+            if (!data.segments || !Array.isArray(data.segments)) {
+              alert('Invalid timing JSON: "segments" array is missing.');
+              return;
+            }
+            segments = data.segments;
+            if (data.parts) {
+              partsData = data.parts;
+            }
+            saveLocalDraft();
+            badgeSource.textContent = `Source: Imported (${file.name})`;
+            badgeSource.className = 'badge green';
+            updateCountBadge();
+            renderItemsList();
+            renderInspector();
+            drawWaveform();
+            showToast(`✓ Imported ${segments.length} segments from ${file.name}`);
+          } catch (err) {
+            alert('Error parsing JSON file: ' + err.message);
+          }
+        };
+        reader.readAsText(file, 'utf-8');
+      });
+
+      // Drag and drop JSON file onto window
+      window.addEventListener('dragover', (e) => e.preventDefault());
+      window.addEventListener('drop', (e) => {
+        e.preventDefault();
+        const file = e.dataTransfer.files[0];
+        if (file && file.name.endsWith('.json')) {
+          const reader = new FileReader();
+          reader.onload = (evt) => {
+            try {
+              const data = JSON.parse(evt.target.result);
+              if (data.segments) {
+                segments = data.segments;
+                if (data.parts) partsData = data.parts;
+                saveLocalDraft();
+                badgeSource.textContent = `Source: Dropped (${file.name})`;
+                badgeSource.className = 'badge green';
+                updateCountBadge();
+                renderItemsList();
+                renderInspector();
+                drawWaveform();
+                showToast(`✓ Loaded ${segments.length} segments from ${file.name}`);
+              }
+            } catch (err) {
+              showToast('Error parsing dropped JSON: ' + err.message, true);
+            }
+          };
+          reader.readAsText(file, 'utf-8');
+        }
+      });
+
+      // Export JSON (Download)
+      btnExportJson.addEventListener('click', () => {
+        const out = {
+          key: currentKey,
+          auto: false,
+          segments: segments,
+          parts: partsData
+        };
+        const blob = new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${currentKey}.json`;
+        a.click();
+        showToast(`Downloaded ${currentKey}.json`);
+      });
+
+      // Direct Save & Apply
+      btnSaveApply.addEventListener('click', async () => {
+        const out = {
+          key: currentKey,
+          auto: false,
+          segments: segments,
+          parts: partsData
+        };
+
+        // Try local server endpoint first
+        try {
+          btnSaveApply.disabled = true;
+          btnSaveApply.textContent = '⏳ Saving & Slicing...';
+          const res = await fetch('/api/save-timings', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(out)
+          });
+          if (res.ok) {
+            const resp = await res.json();
+            localStorage.removeItem('qaida_marker_' + currentKey);
+            badgeSource.textContent = 'Source: File (Saved & Sliced)';
+            badgeSource.className = 'badge green';
+            showToast(`✓ ${resp.message}`);
+            btnSaveApply.disabled = false;
+            btnSaveApply.textContent = '💾 Save & Apply';
+            return;
+          }
+        } catch (e) {
+          // Server not running, fallback to File System Access API or download
+        }
+
+        btnSaveApply.disabled = false;
+        btnSaveApply.textContent = '💾 Save & Apply';
+
+        // Fallback 1: File System Access API
+        if (window.showSaveFilePicker) {
+          try {
+            const handle = await window.showSaveFilePicker({
+              suggestedName: `${currentKey}.json`,
+              types: [{ description: 'JSON Files', accept: { 'application/json': ['.json'] } }]
+            });
+            const writable = await handle.createWritable();
+            await writable.write(JSON.stringify(out, null, 2));
+            await writable.close();
+            localStorage.removeItem('qaida_marker_' + currentKey);
+            badgeSource.textContent = 'Source: Saved File';
+            badgeSource.className = 'badge green';
+            showToast(`✓ Saved to ${handle.name}! Now run: py tools/split_audio.py --track ${currentKey}`);
+            return;
+          } catch (e) {
+            if (e.name === 'AbortError') return;
+          }
+        }
+
+        // Fallback 2: Download file
+        btnExportJson.click();
+        showToast(`Downloaded ${currentKey}.json. Replace in content/timings/ and run: py tools/split_audio.py --track ${currentKey}`);
+      });
+
+      // Reset
+      btnReset.addEventListener('click', () => {
+        if (confirm(`Discard unsaved edits for Sabaq ${currentKey} and reload from content/timings/${currentKey}.json?`)) {
+          localStorage.removeItem('qaida_marker_' + currentKey);
+          loadTrack(currentKey, true);
+          showToast(`Reloaded Sabaq ${currentKey} from file`);
+        }
+      });
+
+      // Auto Silence
+      btnAutoSilence.addEventListener('click', () => {
+        if (!trackData) return;
+        const expectedCount = trackData.items.length;
+        if (!confirm(`Auto-detect ${expectedCount} segments using silence gaps for Sabaq ${currentKey}?`)) return;
+
+        const peaks = trackData.peaks || [];
+        const peakRate = trackData.peakRate || 25;
+        const dur = trackData.duration;
+
+        // Simple threshold split
+        const hop = 1 / peakRate;
+        const voiced = peaks.map(p => p > 0.22);
+        const gaps = [];
+        let i = 0;
+        while (i < voiced.length) {
+          if (!voiced[i]) {
+            let j = i;
+            while (j < voiced.length && !voiced[j]) j++;
+            gaps.push([j - i, i, j]);
+            i = j;
+          } else {
+            i++;
+          }
+        }
+
+        const cuts = gaps.sort((a,b) => b[0] - a[0]).slice(0, Math.max(0, expectedCount - 1)).sort((a,b) => a[1] - b[1]);
+        const bounds = [0];
+        cuts.forEach(g => {
+          const midT = ((g[1] + g[2]) / 2) * hop;
+          bounds.push(midT);
+        });
+        bounds.push(dur);
+
+        const newSegs = [];
+        for (let k = 0; k < bounds.length - 1; k++) {
+          newSegs.push([Math.round(bounds[k] * 100) / 100, Math.round(bounds[k+1] * 100) / 100]);
+        }
+
+        segments = newSegs;
+        saveLocalDraft();
+        updateCountBadge();
+        renderItemsList();
+        renderInspector();
+        drawWaveform();
+        showToast(`⚡ Generated ${newSegs.length} auto-silence segments`);
+      });
+
+      // Initial load
+      if (allKeys.length > 0) {
+        loadTrack(allKeys[0]);
+      }
+
+    })();
+  </script>
+</body>
+</html>

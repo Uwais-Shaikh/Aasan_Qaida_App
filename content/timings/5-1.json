@@ -1,0 +1,428 @@
+{
+ "key": "5-1",
+ "auto": false,
+ "segments": [
+  [
+   0.35,
+   27.67
+  ],
+  [
+   29.25,
+   34.26
+  ],
+  [
+   36.66,
+   41.27
+  ],
+  [
+   42.26,
+   47.17
+  ],
+  [
+   48.13,
+   52.7
+  ],
+  [
+   53.68,
+   58.39
+  ],
+  [
+   59.43,
+   60.32
+  ],
+  [
+   61.3,
+   64.55
+  ],
+  [
+   65.64,
+   68.59
+  ],
+  [
+   69.51,
+   92.01
+  ],
+  [
+   92.98,
+   95.58
+  ],
+  [
+   96.5,
+   99.62
+  ],
+  [
+   100.57,
+   101.49
+  ],
+  [
+   102.46,
+   103.78
+  ],
+  [
+   104.81,
+   105.88
+  ],
+  [
+   106.87,
+   113.86
+  ],
+  [
+   114.84,
+   127.84
+  ],
+  [
+   128.77,
+   135.45
+  ],
+  [
+   137.09,
+   138.01
+  ],
+  [
+   139.06,
+   153.39
+  ],
+  [
+   154.35,
+   155.16
+  ],
+  [
+   156.07,
+   157.42
+  ],
+  [
+   158.4,
+   159.34
+  ],
+  [
+   160.31,
+   166.78
+  ],
+  [
+   168.03,
+   175.07
+  ],
+  [
+   176.0,
+   184.62
+  ],
+  [
+   185.58,
+   186.91
+  ],
+  [
+   187.85,
+   199.97
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 27.32,
+    "say": "alif khada zabar aa",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 5.01,
+    "say": "be khada zabar baa",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.61,
+    "say": "te khada zabar taa",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.91,
+    "say": "se khada zabar saa",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.57,
+    "say": "jeem khada zabar jaa",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 4.71,
+    "say": "haa khada zabar haa",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.89,
+    "say": "khaa khada zabar khaa",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.25,
+    "say": "daal khada zabar daa",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.95,
+    "say": "zaal khada zabar zaa",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 22.5,
+    "say": "re khada zabar raa",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.6,
+    "say": "ze khada zabar zaa",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.12,
+    "say": "seen khada zabar saa",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.92,
+    "say": "sheen khada zabar shaa",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.32,
+    "say": "suaad khada zabar saa",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.07,
+    "say": "zuaad khada zabar zaa",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.99,
+    "say": "toe khada zabar taa",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 13.0,
+    "say": "zoe khada zabar zaa",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.68,
+    "say": "ain khada zabar aaa",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.92,
+    "say": "ghain khada zabar ghaa",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 14.33,
+    "say": "fe khada zabar faa",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.81,
+    "say": "qaaf khada zabar qaa",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.35,
+    "say": "kaaf khada zabar kaa",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.94,
+    "say": "laam khada zabar laa",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.47,
+    "say": "meem khada zabar maa",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 7.04,
+    "say": "noon khada zabar naa",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 8.62,
+    "say": "waao khada zabar waa",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.33,
+    "say": "haa khada zabar haa",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 12.12,
+    "say": "ی khada zabar",
+    "whole": true
+   }
+  ]
+ }
+}

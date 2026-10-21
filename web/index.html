@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ur" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#EF9F27">
+  <title>Aasan Qurani Qaida — Android TV</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app">
+    <!-- ================= 1. HOME SCREEN ================= -->
+    <div id="screenHome" class="screen active">
+      <div class="bar">
+        <span class="logo">Aasan Qurani Qaida</span>
+        <span class="logo-ar ar">آسان قرآنی قاعدہ</span>
+      </div>
+      <div class="home">
+        <div class="hello">Assalamu alaikum! Aaj kaunsa sabaq padhenge?</div>
+        <div class="cards" id="homeCards"></div>
+      </div>
+    </div>
+
+    <!-- ================= 2. LESSON SCREEN ================= -->
+    <div id="screenLesson" class="screen">
+      <div class="bar">
+        <button class="btn" id="btnBack">&#8592; Wapas</button>
+        <span class="title" id="lessonTitle">Sabaq</span>
+        <div class="seg" id="segMode">
+          <button class="btn on" id="btnModeHijje">Hijje</button>
+          <button class="btn inactive" id="btnModeRawan">Rawaan</button>
+        </div>
+        <button class="btn go" id="btnPlayPage">&#9654; Poora page</button>
+        <button class="btn" id="btnLoop">&#8635; Loop: off</button>
+        <button class="btn" id="btnSpeed">Raftaar 1x</button>
+      </div>
+
+      <div class="body">
+        <div class="side">
+          <h3 id="sideHeading">Hidayat</h3>
+          <div class="side-notes" id="sideNotes"></div>
+          <div class="now">
+            <div class="prompt-text">Abhi padh rahe hain</div>
+            <div class="big ar hw" id="bigW"><span class="L" style="color:#c9b89a">...</span></div>
+            <div class="say" id="nowSay">Harf chunein</div>
+            <div class="steps" id="stepsContainer"></div>
+          </div>
+        </div>
+
+        <div class="sheet" id="lessonSheet"></div>
+      </div>
+
+      <div class="foot">
+        <span id="footText">Page 1 / 75</span>
+        <div class="prog"><i id="footProg" style="width: 2%"></i></div>
+        <div class="foot-nav">
+          <button class="btn" id="btnPrevPage">&#9664; Pichla</button>
+          <button class="btn" id="btnNextPage">Agla &#9654;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast">Is sabaq ki audio jald aa rahi hai, In shaa Allah</div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="data/content.js"></script>
+  <script src="data/audio.js"></script>
+  <script src="data/timings.js"></script>
+  <script src="js/arabic.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

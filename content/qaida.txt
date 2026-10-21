@@ -1,0 +1,1072 @@
+# Aasan Qurani Qaida — Idara Islahul Muslimeen, Ahmedabad
+# Content transcribed from "Qaeda Inner Pages.pdf". Book page N = PDF page N+5.
+# Syntax: see tools/build_content.py
+
+@page 1
+@lesson Sabaq 1/1 · Mufradaat
+@title Nuqton ki pehchaan
+@note Ek nuqta (•), do nuqte (••), teen nuqte (∴). Kuch huroof ke nuqte upar hote hain, kuch ke neeche.
+@section Bismillah {kind=lines size=l}
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+@section Huroof-e-Tahajji {cols=4 size=xl rawan=1-1}
+ا ب ت ث
+ج ح خ
+د ذ ر ز
+س ش ص ض
+ط ظ ع غ
+ف ق ك ل
+م ن و ه
+ء ى
+
+@page 2
+@lesson Sabaq 1/2 · Nuqton ke zariye huroof ki pehchaan
+@section Neeche ek nuqte wale huroof (2) {cols=2 size=xl rawan=1-2}
+ب ج
+@section Upar do nuqte wale huroof (2) {cols=2 size=xl rawan=1-2}
+ت ق
+@section Upar teen nuqte wale huroof (2) {cols=2 size=xl rawan=1-2}
+ث ش
+@section Upar ek nuqte wale huroof (8) {cols=8 size=xl rawan=1-2}
+خ ذ ز ض ظ غ ف ن
+@section Neeche do nuqte wala harf (1) {cols=1 size=xl rawan=1-2}
+ي
+@section Bagair nuqte wale huroof (14) {cols=8 size=xl rawan=1-2}
+ا ح د ر س ص ط ع
+ك ل م و ه ء
+
+@page 3
+@lesson Sabaq 1/3 · Mufradaat ki mashq
+@note Alag alag huroof ko "mufradaat" kehte hain. In huroof ki achchhi tarah pehchaan karwa kar saheeh makhaarij ke saath adaa karwaana chahiye.
+@section Mufradaat {cols=4 size=xl rawan=1-3}
+ل ب ع ه
+ج ر ث س
+ش ذ ك ن
+ت ق ح ف
+ط غ و ص
+ض ى ظ ء
+ز ع ے د
+خ ج ا م
+
+@page 4
+@lesson Sabaq 1/4 · Murakkabaat
+@title Murakkabaat
+@note Mile hue huroof ko "murakkabaat" kehte hain.
+@note Takhti ke 29 huroof mein se ye 9 huroof likhne mein kabhi aadhe nahin hote: د ذ ر ز ط ظ ء و ه. Isliye murakkabaat mein inki mustaqil pehchaan karaane ki zaroorat nahin hai. Baaqi huroof ka sabaq in majmoo'on ke aitibaar se padhaaen.
+@section Huroof ke majmoo'e {cols=8 size=l}
+ا ب ت ث ن ی
+ج ح خ
+س ش
+ص ض
+ل
+ك م
+ف ق
+ع غ
+@title Huroof ki shaklen (Ibtidaai, Darmiyaani, Aakhiri)
+@section Huroof ki shaklen {cols=4 size=xl}
+ب | ببب
+ت | تتت
+ث | ثثث
+ن | ننن
+ی | ییی
+ج | ججج
+ح | ححح
+خ | خخخ
+س | سسس
+ش | ششش
+ص | صصص
+ض | ضضض
+ع | ععع
+غ | غغغ
+ف | ففف
+ق | ققق
+ك | ككك
+م | ممم
+ل | للل
+ا | لا
+
+@page 5
+@lesson Sabaq 2/1 · Murakkabaat
+@title Murakkabaat yaani mile hue huroof ki mashq
+@note Do ya zyada huroof milkar aate hain to unhe murakkabaat kehte hain. Harf ki shakal badalti hai magar nuqte aur shoshe wahi rehte hain.
+@section Murakkabaat ki takhti {cols=5 size=xl rawan=2-1}
+ل | لا لا | للب | بل | للل
+ب | با | لبا | لب | ببب
+ت | تا | بتا | لت | تتت
+ث | ثا | لثت | لث | ثثث
+ن | نا | بنل | ثن | ننن
+ی | یا | نیل | بی | ییی
+ج | جد | بجد | تج | ججج
+ح | حذ | تحد | تح | ححح
+خ | خذ | بخذ | تخ | خخخ
+س | سر | لسن | نس | سسس
+ش | شب | بشر | تش | ششش
+
+@page 6
+@lesson Sabaq 2/2 · Murakkabaat
+@section Murakkabaat ki takhti {cols=5 size=xl rawan=2-2}
+ص | صن | نصد | تص | صصص
+ض | ضر | ثضل | لض | ضضض
+ط | طج | لطب | لط | ططط
+ظ | ظث | بظا | لظ | ظظظ
+ع | عل | بعد | لع | ععع
+غ | غر | تغذ | لغ | غغغ
+ف | فعل | لفع | تف | ففف
+ق | قفل | لقف | بق | ققق
+ك | كج | جكو | فك | ككك
+م | مو | لمس | لم | ممم
+ه | هل | لهل | له | ههه
+
+@page 7
+@lesson Sabaq 2/3 · Murakkabaat
+@section Murakkabaat {cols=4 size=l rawan=2-3}
+تف | وهن | حرم | كرم
+كتب | جعل | عسل | نظر
+بسم | عدل | سمع | صبر
+فهم | هذا | لمع | سلم
+بزق | لحد | اكل | بقى
+سمك | طهارت | نكث | فرق
+كمثل | بغضب | للبث | ظلمك
+فبهت | حطبة | فطبع | باسطون
+@title Hamza ki mukhtalif shaklen
+@note Hamza kabhi apni shakal mein aata hai, kabhi alif ki shakal mein, kabhi waw ki shakal mein aur kabhi ya ki shakal mein.
+@section Hamza {cols=4 size=xl rawan=2-3}
+ء | أ | ؤ | ئ
+أذن | سأل | قرأ | يؤمن
+يؤتون | قرئ | سيئ
+
+@page 8
+@lesson Mashq 1 · Huroof-e-Murakkabaat ki Mashq
+@title Mashq No. 1
+@note Niche di gayi aayaton mein mile hue huroof ki pehchaan karke padhen.
+@section Mashq 1 {kind=lines size=l}
+لقد يسرنا القران للذكر فهل من مدكر
+انهم مرتقبون فسبح باسم ربك العظيم
+ايت الله سبحن ربك رب العزة عما يصفون
+هو الفوز العظيم نحن نزلنا الذكر فانه
+ام لم يعرفوا رسولهم فهم له منكرون
+قتلهم انا يؤفكون ويل لكل افاك اثيم
+فذرهم فى غمرتهم حتى حين ملقيكم
+هذا ما وعد الرحمن و صدق المرسلون
+فاذا هم من الاجداث الى ربهم ينسلون
+ثم يطمع ان ازيد كلا انه كان لايتنا عنيدا
+اعطينك انطلقوا الى ما كنتم به تكذبون
+
+@page 10
+@lesson Mashq 2 · Imtihaan
+@title Mashq No. 2
+@section Huroof ki pehchaan {cols=8 size=xl}
+ش | ت | ف | خ | ط | غ | ق | د
+ذ | ح | غ | س | ق | ج | ث | ف
+@section Misaalen {cols=5 size=l}
+بعد | تضل | تغذ | ظلمك | للبث
+فبهت | باسطون | سيئ | يؤمن | يؤتون
+@section Aayaat {kind=lines size=l}
+فاذا هم من الاجداث الى ربهم ينسلون
+هو الفوز العظيم نحن نزلنا الذكر فانه
+ايت الله سبحن ربك رب العزة عما يصفون
+
+@page 11
+@lesson Sabaq 3/1 Hijje | Sabaq 3/2 Rawaan
+@title Harakaat
+@note Alif hamesha khaali hota hai; jab is par harakat ho to woh hamza hai.
+@note Zabar ( ـَ ), zer ( ـِ ), pesh ( ـُ ) ko "harakaat" kehte hain.
+@note Jis harf par zabar, zer ya pesh ho usko "mutaharrik" kehte hain.
+@title Zabar ( ـَ )
+@note Zabar wale harf ko jaldi padhen, zara bhi na kheenchen. Jaise بَ ko "ba" padhen, "baa" nahin.
+@section Zabar ki takhti {cols=6 size=xl hijje=3-1 rawan=3-2}
+اَ بَ تَ ثَ جَ حَ
+خَ دَ ذَ رَ زَ سَ
+شَ صَ ضَ طَ ظَ عَ
+غَ فَ قَ كَ لَ مَ
+نَ وَ هَ ءَ ىَ
+@lesson Sabaq 3/3 Hijje | Sabaq 3/4 Rawaan
+@section Zabar ki misaalen {cols=4 size=l hijje=3-3 rawan=3-4}
+وَرَدَ بَدَءَ لَمَعَ حَضَرَ
+فَطَرَ طَلَعَ حَكَمَ كَتَبَ
+
+@page 12
+@section Zabar ki misaalen {cols=4 size=l hijje=3-3 rawan=3-4}
+عَرَفَ بَصَرَ عَرَضَ عَزَمَ
+بَلَدَ نَصَرَ مَعَكَ نَكَثَ
+صَلَحَ جَعَلَ ضَرَبَ ذَهَبَ
+كَسَبَ فَتَحَ كَفَرَ ظَلَمَ
+عَبَسَ نَظَرَ غَرَقَ عَشَرَ
+حَسَدَ اَمَرَ بَلَغَ صَدَقَ
+جَمَعَ فَعَلَ غَفَرَ
+@section Imtihaan {cols=4 size=l hijje=3-3 rawan=3-4}
+حَضَرَ كَتَبَ وَنَفَخَ وَذَكَرَ
+وَقَتَلَ وَدَعَكَ ظَلَمَكَ فَجَمَعَ
+فَخَلَفَ فَوَجَدَ وَمَنَعَ فَحَشَرَ
+فَخَرَجَ فَمَكَثَ وَوَضَعَ لَخَسَفَ
+
+@page 13
+@lesson Sabaq 3/5 Hijje | Sabaq 3/6 Rawaan
+@title Zer ( ـِ )
+@note Zer wale harf ko jaldi padhen, zara bhi na kheenchen, ma'roof padhen majhool aawaaz se bachen. Zer ki aawaaz neeche ko jaati hai.
+@section Zer ki takhti {cols=5 size=xl hijje=3-5 rawan=3-6}
+اِ بِّ تِ ثِ جِ
+حِ خِ دِ ذِ رِ
+زِ سِ شِ صِ ضِ
+طِ ظِ عِ غِ فِ
+قِ كِ لِ مِ نِ
+وِ هِ ءِ يِ
+
+@page 14
+@lesson Sabaq 3/7 Hijje | Sabaq 3/8 Rawaan
+@title Zer ki misaalen
+@section Zer ki misaalen {cols=4 size=l hijje=3-7 rawan=3-8}
+وَقِ لِمَ وَلِيَ فَهِيَ
+عَلِمَ رَضِيَ كَذِبَ نَكِرَ
+نَسِيَ رَحِمَ اِرَمِ اِبِلِ
+مَلِكِ رَدِفَ قِبَلَ غَضِبَ
+خَشِيَ بَخِلَ سَمِعَ عَهْدِ
+خَسِرَ كَرِهَ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=3-7 rawan=3-8}
+بِغَضَبٍ فَطَفِقَ فَصَعِقَ لَنَفِدَ
+لَلَبِثَ وَرِجْلِكَ وَعَمِلَ سَخِطَ
+كَمَثَلِ بِيَدِكَ شَجَرَةٍ غَشِيَ
+شَهِدَ خَطِفَ سَقِمَ بَعِدَ
+
+@page 15
+@lesson Sabaq 3/9 Hijje | Sabaq 3/10 Rawaan
+@title Pesh ( ـُ )
+@note Pesh wale harf ko jaldi padhen, zara bhi na kheenchen, ma'roof padhen majhool aawaaz se bachen. Pesh ki aawaaz aage ko jaati hai aur hont gol hote hain.
+@section Pesh ki takhti {cols=5 size=xl hijje=3-9 rawan=3-10}
+اُ بُ تُ ثُ جُ
+حُ خُ دُ ذُ رُ
+زُ سُ شُ صُ ضُ
+طُ ظُ عُ غُ فُ
+قُ كُ لُ مُ نُ
+وُ هُ ءُ يُ
+
+@page 16
+@lesson Sabaq 3/11 Hijje | Sabaq 3/12 Rawaan
+@title Pesh ki misaalen
+@section Pesh ki misaalen {cols=4 size=l hijje=3-11 rawan=3-12}
+هُوَ اَبُ عُقَدَ رُسُلُ
+سُدُسُ قُتِلَ فَهُوَ تَجِدُ
+صُحُفُ جُعِلَ ضُعُفَ تَزِرُ
+نُذُرُ قُدِرَ حَسُنَ نَرِثُ
+عُمُرُ فُعِلَ كَبُرَ يَهَبُ
+كُتُبُ ذُكِرَ لَهُوَ حَصَبُ
+جُرُزَ عُرِضَ سُبُلَ مَثَلُ
+قُضِيَ عُلِمَ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=3-11 rawan=3-12}
+وَحَسُنَ عَضُدَكَ وَنُرِىَ فَطُبِعَ
+وَيَرِثُ فَعُلِمَ حُطَمَةِ وَوُضِعَ
+لَنُبِذَ فَبُهِتَ وَنُفِخَ لَقُضِىَ
+
+@page 18
+@lesson Sabaq 4/1 Hijje | Sabaq 4/2 Rawaan
+@title Huroof-e-Maddah
+@note Huroof-e-maddah teen hain: (1) Alif Maddah, (2) Waw Maddah, (3) Ya Maddah. Huroof-e-maddah ko ek alif ke barabar kheench kar padhen.
+@title Alif Maddah
+@note Alif se pehle zabar ho to alif maddah hoga. Alif maddah ko ek alif ke barabar kheench kar padhen.
+@section Alif Maddah ki takhti {cols=5 size=xl hijje=4-1 rawan=4-2}
+ءَا بَا تَا ثَا جَا
+حَا خَا دَا ذَا رَا
+زَا سَا شَا صَا ضَا
+طَا ظَا عَا غَا فَا
+قَا كَا لَا مَا نَا
+وَا هَا يَا
+
+@page 19
+@lesson Sabaq 4/3 Hijje | Sabaq 4/4 Rawaan
+@title Alif Maddah ki misaalen
+@section Alif Maddah ki misaalen {cols=5 size=l hijje=4-3 rawan=4-4}
+اِذَا مَتَا مَاتَ بِمَا بَلَا
+كَمَا عَفَا قَابَ سَنَا كَانَ
+قَالَ زَاغَ فَازَ لَنَا خَافَ
+كَادَ شَفَا لَهَا وَمَا ذَاتَ
+تَابَ سَارَ يَدَا حَرَامَ جِدَالَ
+مِهَادُ عِبَادُ طَعَامُ صِيَامُ يَخَافُ
+فَتَابَ غَمَامَ يُحَاسَبُ شَانِئَكَ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=4-3 rawan=4-4}
+تَعَالَ جُنَاحُ قَاتَلَ شَارِبَ
+اَرَادَ كَانَتَا عِبَادِنَا رَفَعَهَا
+تَكَادُ رَحِمَنَا اَنَامٍ وَضَعَهَا
+بِلَادِ فَسَادَ عَذَابِهَا اَصَابَكَ
+
+@page 20
+@lesson Sabaq 4/5 Hijje | Sabaq 4/6 Rawaan
+@title Waw Maddah
+@note Waw saakin se pehle pesh ho to waw maddah hoga. Waw maddah ko ek alif ke barabar kheench kar padhen. Ma'roof padhen majhool aawaaz se bachen.
+@section Waw Maddah ki takhti {cols=5 size=xl hijje=4-5 rawan=4-6}
+اُوْ بُوْ تُوْ ثُوْ جُوْ
+حُوْ خُوْ دُوْ ذُوْ رُوْ
+زُوْ سُوْ شُوْ صُوْ ضُوْ
+طُوْ ظُوْ عُوْ غُوْ فُوْ
+قُوْ كُوْ لُوْ مُوْ نُوْ
+وُّوْ هُوْ يُوْ
+@lesson Sabaq 4/7 Hijje | Sabaq 4/8 Rawaan
+@title Waw Maddah ki misaalen
+@section Waw Maddah ki misaalen {cols=4 size=l hijje=4-7 rawan=4-8}
+طُوْرِ دُوْنِ يُوْقَ حُوْتَ
+زُوْرٍ نُشُوْرُ اُوْفِ جُوْعٍ
+
+@page 21
+@section Waw Maddah ki misaalen {cols=4 size=l hijje=4-7 rawan=4-8}
+اَتُوْبُ رَسُوْلُ وَقُوْدُ تَقُوْلُوْنَ
+اَخُوْا هَدُوْا خُذُوْا دُعُوْا
+نَسُوْا عِظُوْا ذَرُوْا رَضُوْا
+لَقُوْا قَفُوْا كُلُوْا نُهُوْا
+عَمُوْا لَذُوْا جَمَعُوْا مَجُوْسَ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=4-7 rawan=4-8}
+يُوْسُفُ يُوْنُસُ يَقُوْلُ يَقُوْمُ
+تَكُوْنُ ثَمُوْદُ صُدُوْرُ قُرُوْنٍ
+سَمِعُوْا يَصْلُوْنَ يُوْعُوْنَ فَذُوْقُوْا
+سَبَقُوْنَا كَافِرُوْنَ بَاسِطُوْنَ دَاخِرُوْنَ
+رَاجِعُوْنَ قَارُوْنُ هَارُوْنُ نُوْرُ
+سُوْقٍ رُوْمُ صُوْرِ
+
+@page 22
+@lesson Sabaq 4/9 Hijje | Sabaq 4/10 Rawaan
+@title Ya Maddah
+@note Ya saakin se pehle zer ho to ya maddah hoga. Ya maddah ko ek alif ke barabar kheench kar padhen. Ma'roof padhen majhool aawaaz se bachen.
+@section Ya Maddah ki takhti {cols=5 size=xl hijje=4-9 rawan=4-10}
+اِيْ بِيْ تِيْ ثِيْ جِيْ
+حِيْ خِيْ دِيْ ذِيْ رِيْ
+زِيْ سِيْ شِيْ صِيْ ضِيْ
+طِيْ ظِيْ عِيْ غِيْ فِيْ
+قِيْ كِيْ لِيْ مِيْ نِيْ
+وِيْ هِيْ يِيْ
+@lesson Sabaq 4/11 Hijje | Sabaq 4/12 Rawaan
+@title Ya Maddah ki misaalen
+@section Ya Maddah ki misaalen {cols=4 size=l hijje=4-11 rawan=4-12}
+فِيْهِ قِيْلَ حِيْنَ دِيْنَ
+حِيْلَ سِيْقَ غِيْضَ عِيْرُ
+
+@page 23
+@section Ya Maddah ki misaalen {cols=4 size=l hijje=4-11 rawan=4-12}
+رِيْحُ تِيْنَ جِيْدَ فِيْمَا
+لَفِيْ اَبِيْ اَخِيْ كُلِيْ
+بَنِيْ نُرِيْ اَرِنِيْ لَذِيْ
+بِرُسُلِيْ فَطَرَنِيْ عَمَلِيْ وَرَزَقَنِيْ
+خَلَقَنِيْ سَتَجِدُنِيْ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=4-11 rawan=4-12}
+يُمِيْتُ يَطِيْرُ تُثِيْرُ اُجِيْبُ
+اُنِيْبُ بَنِيْنَ سَبِيْلَ عَزِيْزُ
+يُرِيْدُ شَدِيْدُ طِيْنَ تَمَاثِيْلُ
+اَخِيْهِ حَافِظِيْنَ يُوَارِيْ رَازِقِيْنَ
+مَقَادِيْرُ عَذَابِيْ عِبَادِيْ يُنَادِيْ
+كِتَابِيْ مَفَاتِيْحُ بَنِيْهِ يَزِيْدُ
+
+@page 24
+@lesson Sabaq 4/13 Hijje | Sabaq 4/14 Rawaan
+@title Huroof-e-Maddah ki Umoomi Mashq
+@section Huroof-e-Maddah ki mashq {cols=4 size=l hijje=4-13 rawan=4-14}
+لِحَيَاتِيْ صَلَاتِيْ تَمِيْلُوْا كِتَابِيْ
+يُوْحٰى اِيْتُوْنِيْ اَرُوْنِيْ كَاتِبِيْنَ
+يَكِيْدُوْنَ | يُوْحٰى | فِيْ جِيْدِهَا | شِقَاقٍ
+اَسَاطِيْرُ هَمَاتِيْ وَاُوْذُوْا وَلُوْمُوْا
+اُوْتُوْا نُوْمُوْا مُوْتُوْا يُوْعُوْنَ
+يَقُوْلُوْنَ يَصُوْمُوْنَ لِيَكُوْنُوْا
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=4-13 rawan=4-14}
+لِيَكُوْنُوْا يَقُوْلُوْنَ يَصُوْمُوْنَ تَزِيْدُوْنَنِيْ
+اَبَابِيْلَ بِرَسُوْلِيْ شَيَاطِيْنَ مُنَافِقِيْنَ
+نَسِيْنَا قَوَارِيْرَ مَسَاكِيْنَ مَوَاقِيْتُ
+
+@page 25
+@lesson Sabaq 5/1 Hijje | Sabaq 5/2 Rawaan
+@title Harakaat-e-Maddah
+@note Harakaat-e-maddah teen hain: Khada Zabar, Khadi Zer, Ulta Pesh ko harakaat-e-maddah kehte hain.
+@title Khada Zabar
+@note Khada Zabar alif maddah ke barabar hota hai. Khada Zabar ko ek alif ke barabar kheench kar padhen.
+@section Khada Zabar ki takhti {cols=5 size=xl hijje=5-1 rawan=5-2}
+اٰ بٰ تٰ ثٰ جٰ
+حٰ خٰ دٰ ذٰ رٰ
+زٰ سٰ شٰ صٰ ضٰ
+طٰ ظٰ عٰ غٰ فٰ
+قٰ كٰ لٰ مٰ نٰ
+وٰ هٰ یٰ
+
+@page 26
+@lesson Sabaq 5/3 Hijje | Sabaq 5/4 Rawaan
+@title Khada Zabar ki misaalen
+@section Khada Zabar ki misaalen {cols=4 size=l hijje=5-3 rawan=5-4}
+هٰذَا اٰمَنَ اٰثَرَ ذٰلِكَ
+اٰدَمُ يُنُوْحُ قٰنِتِيْنَ جَهَدُوْا
+اٰمَنُوْا اٰتٰكَ يَدَهٗ رَاٰهُ
+اِلٰهَ مَسٰجِدَ صَلٰوةُ طَغٰى
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=5-3 rawan=5-4}
+صٰلِحٰتِ تَلٰهَا كُتُبُ اٰيٰتِنَا
+يُنَارُ بَنٰهَا ثَمٰنِيَةَ يُضْعِفُ
+قٰدِرِيْنَ سٰلِمُوْنَ رَاٰهَا هٰهُنَا
+صٰدِقِيْنَ اٰثِمِيْنَ يُصْلِحُ خٰلِدُوْنَ
+يَقُوْمُوْنَ حٰسِبِيْنَ
+
+@page 27
+@lesson Sabaq 5/5 Hijje | Sabaq 5/6 Rawaan
+@title Khadi Zer
+@note Khadi Zer ya maddah ke barabar hoti hai. Khadi Zer ko ek alif ke barabar kheench kar padhen.
+@section Khadi Zer ki takhti {cols=5 size=xl hijje=5-5 rawan=5-6}
+اٖ بٖ تٖ ثٖ جٖ
+حٖ خٖ دٖ ذٖ رٖ
+زٖ سٖ شٖ صٖ ضٖ
+طٖ ظٖ عٖ غٖ فٖ
+قٖ كٖ لٖ مٖ نٖ
+وٖ هٖ یٖ
+
+@page 28
+@lesson Sabaq 5/7 Hijje | Sabaq 5/8 Rawaan
+@title Khadi Zer ki misaalen
+@section Khadi Zer ki misaalen {cols=4 size=l hijje=5-7 rawan=5-8}
+بِكِتَابِهٖ بِيَمِيْنِهٖ ثَمَرِهٖ دُوْنِهٖ
+بِيَدِهٖ اِلٰفِ بِهٖ عِبَادِهٖ
+رُسُلِهٖ نُوْرِهٖ وَقِيْلِهٖ هٰذِهٖ
+طَعَامِهٖ جُنُوْદِهٖ فِيْهِ بِكَلِمَاتِهٖ
+بِاٰيَاتِهٖ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=5-7 rawan=5-8}
+صَاحِبَتِهٖ شِمَالِهٖ سَبِيْلِهٖ نِعَاجِهٖ
+مِيْثَاقِهٖ بَصَرِهٖ سُوْقِهٖ ظُهُوْرِهٖ
+شِيْعَتِهٖ بِجَانِبِهٖ عَمَلِهٖ
+
+@page 29
+@lesson Sabaq 5/9 Hijje | Sabaq 5/10 Rawaan
+@title Ulta Pesh
+@note Ulta Pesh waw maddah ke barabar hota hai. Ulta Pesh ko ek alif ke barabar kheench kar padhen.
+@section Ulta Pesh ki takhti {cols=5 size=xl hijje=5-9 rawan=5-10}
+اٗ بٗ تٗ ثٗ جٗ
+حٗ خٗ دٗ ذٗ رٗ
+زٗ سٗ شٗ صٗ ضٗ
+طٗ ظٗ عٗ غٗ فٗ
+قٗ كٗ لٗ مٗ نٗ
+وٗ هٗ یٗ
+
+@page 30
+@lesson Sabaq 5/11 Hijje | Sabaq 5/12 Rawaan
+@title Ulta Pesh ki misaalen
+@section Ulta Pesh ki misaalen {cols=4 size=l hijje=5-11 rawan=5-12}
+لَهٗ دَاوٗدَ يَرَهٗ غَاوٗنَ
+خَلَقَهٗ سَمِعَهٗ وُرِيَ اَمْرَهٗ
+رَسُوْلُهٗ تِلَاوَتُهٗ اٰيَاتُهٗ قَرِيْنُهٗ
+وَرِثَهٗ جَعَلَهٗ جُنُوْدُهٗ كِتَابَهٗ
+مَالَهٗ اَمَتَهٗ مَعَهٗ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=5-11 rawan=5-12}
+يُحَاوِرُهٗ تَنَالُهٗ خَتْمُهٗ سَنَسِمُهٗ
+مِزَاجُهٗ جَاوَزَهٗ وَلَدُهٗ تَدْرَكَهٗ
+فَيُضَاعِفَهٗ رَسُوْلُهٗ فَأَقَامَهٗ نَادِيَهٗ
+
+@page 31
+@lesson Sabaq 6/1 Hijje | Sabaq 6/2 Rawaan
+@title Waw-e-Leen
+@note Huroof-e-Leen do hain (1) Waw-e-Leen (2) Ya-e-Leen. Waw saakin (وْ) se pehle zabar ho to Waw-e-Leen hoga. Waw-e-Leen ko narm aawaaz ke saath jaldi padhen. Ma'roof padhen, majhool aawaaz se bachen.
+@section Waw-e-Leen ki takhti {cols=5 size=xl hijje=6-1 rawan=6-2}
+اَوْ بَوْ تَوْ ثَوْ جَوْ
+حَوْ خَوْ دَوْ ذَوْ رَوْ
+زَوْ سَوْ شَوْ صَوْ ضَوْ
+طَوْ ظَوْ عَوْ غَوْ فَوْ
+قَوْ كَوْ لَوْ مَوْ نَوْ
+وَوْ هَوْ يَوْ
+
+@page 32
+@lesson Sabaq 6/3 Hijje | Sabaq 6/4 Rawaan
+@title Waw-e-Leen ki misaalen
+@section Waw-e-Leen ki misaalen {cols=4 size=l hijje=6-3 rawan=6-4}
+سَوْفَ يَوْمَ خَوْفٌ قَوْمٌ
+مَوْجٌ صَوْتٍ حَوْلَ طَوْلٍ
+زَوْجَ فَوْقَ جَوْفٍ سَوْطَ
+غَدَوْا تَرَوُا اَبَوْا عَتَوْا
+مَشَوْا عَصَوْا شَرَوْهُ يُقَوْمِ
+كَوْثَرَ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=6-3 rawan=6-4}
+دَعَوْتُ نَجَوْتَ عَصَوْنِيْ قَوْمَكَ
+يَرَوْنَ مَوْءٗدَةُ نَوْمَ اَتَوْا
+رَعَوْهَا فَوْقَهَا تَوَاصَوْا رَاَوْكَ
+
+@page 33
+@lesson Sabaq 6/5 Hijje | Sabaq 6/6 Rawaan
+@title Ya-e-Leen
+@note Ya saakin (يْ) se pehle zabar ho to Ya-e-Leen hogi. Ya-e-Leen ko narm aawaaz ke saath jaldi padhen. Ma'roof padhen, majhool aawaaz se bachen.
+@section Ya-e-Leen ki takhti {cols=5 size=xl hijje=6-5 rawan=6-6}
+اَيْ بَيْ تَيْ ثَيْ جَيْ
+حَيْ خَيْ دَيْ ذَيْ رَيْ
+زَيْ سَيْ شَيْ صَيْ ضَيْ
+طَيْ ظَيْ عَيْ غَيْ فَيْ
+قَيْ كَيْ لَيْ مَيْ نَيْ
+وَيْ هَيْ يَيْ
+
+@page 34
+@lesson Sabaq 6/7 Hijje | Sabaq 6/8 Rawaan
+@title Ya-e-Leen ki misaalen
+@section Ya-e-Leen ki misaalen {cols=4 size=l hijje=6-7 rawan=6-8}
+غَيْرِ زَيْتٌ اَيْنَ رَيْبَ
+كَيْفَ بَيْعٌ صَيْدُ سَيْلَ
+لَيْسَ هَيْهَاتَ حَيْثُ خَيْطٌ
+ضَيْفٍ غَيْبَ بَيْنَ اَرَئَيْتَ
+بَكَيْنَ شَفَتَيْنِ عَيْنَيْنِ اَبَوَيْهِ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=6-7 rawan=6-8}
+مَيْسَرَ فَهَدَيْنَا مَلَكَيْنِ اَوْحَيْنَا
+اِلٰهَيْنِ رَجُلَيْنِ خُيِّرَتِ سُلَيْمٰنَ
+بِاَيْدِيْ لَدَيْنَا سَقَيْتَ قَضَيْتُ
+
+@page 35
+@lesson Hissa Awwal ki Umoomi Mashq No. 4
+@title Hissa Awwal ki Umoomi Mashq
+@section Test {cols=7 size=l}
+بَ بٰ بَا بِ بٖ بِيْ بَيْ
+بُ بُٗ بُوْ بَوْ جِ جِيْ جَيْ
+@section Mashq {cols=3 size=l}
+خَلَقَ | اِذَا وَقَبَ | وَاِذَا قُرِئَ
+وَكَوَاعِبَ | فِيْ جِيْدِهَا | يَقُوْلُ
+فَعَقَرُوْهَا | لَا يَمُوْتُ فِيْهَا | مَارِبُ
+يَوْمَ يَرَوْنَهَا | وَصَاحِبَتِهٖ | ذٰلِكَ
+فَقَالَ | حَافِظِيْنَ | وَاُوْتِيَ كِتٰبَهٗ
+كَيْفَ فَعَلَ | وَلِيَ دِيْنِ | اَوْحٰى لَهَا
+بِمَا يُوْعُوْنَ | وَطُوْرِ سِيْنِيْنَ
+
+@page 38
+@lesson Sabaq 7/1 Hijje | Sabaq 7/2 Rawaan
+@title Tanween - Do Zabar
+@note Do Zabar, Do Zer, Do Pesh ko Tanween kehte hain. Tanween ki aawaaz naak me jaati hai. Jis harf par do zabar hon us harf ke saath alif likha jaata hai magar padha nahin jaata.
+@section Do Zabar ki takhti {cols=5 size=xl hijje=7-1 rawan=7-2}
+اً بًا تًا ثًا جًا
+حًا خًا دًا ذًا رًا
+زًا سًا شًا صًا ضًا
+طًا ظًا عًا غًا فًا
+قًا كًا لًا مًا نًا
+وًا هًا يًا
+
+@page 39
+@lesson Sabaq 7/3 Hijje | Sabaq 7/4 Rawaan
+@title Do Zabar ki Tanween ki Misaalen
+@section Do Zabar ki Misaalen {cols=5 size=l hijje=7-3 rawan=7-4}
+اِذًا كَذِبًا مَرَضًا مَثَلًا ثَمَنًا
+اَبَدًا رَغَدًا بَلَدًا مَلَكًا هُزُوًا
+حَسَنًا حَرَثًا سَعَةً عِوَجًا كُفُوًا
+جَنَفًا فِئَةً عَجَبًا عَدَدًا سَبَبًا
+هُزُوًا نُزُلًا حِوَلًا وَسَطًا دَرَكًا
+حَسَدًا نَكِدًا عِجَبًا فَرَشًا حَسَنَةً
+قِرَدَةً مُتَشَابِهًا جَسَدًا
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=7-3 rawan=7-4}
+مَرَحًا حِجَابًا نُفُوْرًا سَبِيْلًا
+عِظَامًا حِجَارَةً زَبُوْرًا خَلِيْلًا
+مَوْعِدًا مِهٰدًا مَـَٔابًا كَفُوْرًا
+
+@page 40
+@lesson Sabaq 7/5 Hijje | Sabaq 7/6 Rawaan
+@title Do Zer ki Tanween
+@note Do Zer ki Tanween ki Takhti.
+@section Do Zer ki Takhti {cols=5 size=xl hijje=7-5 rawan=7-6}
+اٍ بٍ تٍ ثٍ جٍ
+حٍ خٍ دٍ ذٍ رٍ
+زٍ سٍ شٍ صٍ ضٍ
+طٍ ظٍ عٍ غٍ فٍ
+قٍ كٍ لٍ مٍ نٍ
+وٍ هٍ يٍ
+
+@page 41
+@lesson Sabaq 7/7 Hijje | Sabaq 7/8 Rawaan
+@title Do Zer ki Tanween ki Misaalen
+@section Do Zer ki Misaalen {cols=4 size=l hijje=7-7 rawan=7-8}
+عَدَدٍ كُتُبٍ حَدَبٍ سَفَرٍ
+لِغَدٍ جَبَلٍ مَرَضٍ بَشَرٍ
+مَسَدٍ خَلَقٍ ذَهَبٍ سَنَةٍ
+قَبَسٍ عِوَجٍ شُعَبٍ حَرَجٍ
+بَلَدٍ اَحَدٍ اُمَمٍ اَجَلٍ
+نَخِرٍ فُرُشٍ ذُكُرٍ نُصُبٍ
+ثَمَرَةٍ بِغَضَبٍ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=7-7 rawan=7-8}
+حِسَابٍ صِرَاطٍ غَاسِقٍ ثَمَرٰتٍ
+جُوْعٍ خَوْفٍ ظِلَلٍ عِيْشَةٍ
+كَشَجَرَةٍ خَبِيْثَةٍ حَاسِدٍ بَحِيْرَةٍ
+
+@page 42
+@lesson Sabaq 7/9 Hijje | Sabaq 7/10 Rawaan
+@title Do Pesh ki Tanween
+@note Do Pesh ki Tanween ki Takhti.
+@section Do Pesh ki Takhti {cols=5 size=xl hijje=7-9 rawan=7-10}
+اٌ بٌ تٌ ثٌ جٌ
+حٌ خٌ دٌ ذٌ رٌ
+زٌ سٌ شٌ صٌ ضٌ
+طٌ ظٌ عٌ غٌ فٌ
+قٌ كٌ لٌ مٌ نٌ
+وٌ هٌ يٌ
+@lesson Sabaq 7/11 Hijje | Sabaq 7/12 Rawaan
+@title Do Pesh ki Tanween ki Misaalen
+@section Do Pesh ki Misaalen {cols=4 size=l hijje=7-11 rawan=7-12}
+اَبٌ اَخٌ مَرَضٌ قَدَرٌ
+اَمَةٌ سَنَةٌ كَلِمٌ رَحِمٌ
+
+@page 43
+@lesson Sabaq 7/11 Hijje | Sabaq 7/12 Rawaan
+@title Do Pesh ki Tanween ki Misaalen
+@section Do Pesh ki Misaalen {cols=4 size=l hijje=7-11 rawan=7-12}
+عَشْرٌ دَرَجٌ رَجُلٌ سُرُرٌ
+رُسُلٌ طُرُقٌ بَشَرٌ نَصَبٌ
+اُذُنٌ سَكَنٌ حَرَجٌ جُدَدٌ
+وَلَدٌ مَدَدٌ قَلَمٌ لَعِبٌ
+ثُلُثٌ خُمُسٌ وَعْدٌ اَحَدٌ
+مَطَرٌ نَفَرٌ نَفْخٌ عَرَضٌ
+غُرَفٌ مَثَلٌ لُبَدٌ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=7-11 rawan=7-12}
+غَفُوْرٌ شَهِيْدٌ حَافِظٌ لَقَادِرٌ
+طَعَامٌ اٰلِهَةٌ حَامِيَةٌ سَلٰمٌ
+اُنَاسٌ مُبَارَكٌ وَازِرَةٌ هَاوِيَةٌ
+
+@page 44
+@lesson Sabaq 8/1 Hijje | Sabaq 8/2 Rawaan
+@title Sukoon (Jazm) ka bayaan
+@note Jazm wale harf ko Saakin kehte hain. Jis harf par jazm ho usko pehle wale harf se milakar aawaaz band karke jaldi padhen.
+@section Sukoon ki Takhti {cols=4 size=xl hijje=8-1 rawan=8-2}
+قُلْ هُمْ مِنْ تُبْ
+اَمْ مَنْ هَلْ خُذْ
+دَعْ اِمْ اَنْ عَنْ
+لَوْ لَنْ لَمْ كَمْ
+اِنْ قَدْ قُمْ كُنْ
+@lesson Sabaq 8/3 Hijje | Sabaq 8/4 Rawaan
+@title Jazm ki Misaalen
+@section Jazm ki Misaalen {cols=4 size=l hijje=8-3 rawan=8-4}
+عَنْهُ تَحْتَ اِبْنٌ سِدْرَ
+عَنْكَ فَضْلُ قَبْلَ عِهْنٍ
+
+@page 45
+@lesson Sabaq 8/3 Hijje | Sabaq 8/4 Rawaan
+@title Jazm ki Misaalen
+@section Jazm ki Misaalen {cols=4 size=l hijje=8-3 rawan=8-4}
+اَسْرِ فَاتِ عِنْدَ تِلْكَ
+اَرْضٍ سَبْعَ بَعْدُ اَلْفِ
+فَقْرَ كُنْتُ بَيْنَ لَسْتَ
+يَوْمَ دُوْنِ رَيْبَ خَيْرُ
+فُلْكَ قَوْلُ مَوْجٌ غَيْبُ
+اَمْرُ ذِكْرُ
+@lesson Sabaq 8/5 Hijje | Sabaq 8/6 Rawaan
+@title Jazm ki Misaalen
+@section Jazm ki Mazeed Misaalen {cols=4 size=l hijje=8-5 rawan=8-6}
+يَفْعَلُ يُسْمِنُ اَسْفَلَ يَعْلَمُ
+اَخْلَدَ اَحْسَنَ بُعْثِرَ مَرْيَمَ
+مُنْذِرُ يَشْفَعُ يَحْسَبُ ثَقُلَتْ
+مَغْرِبِ تَعْلَمُ مَشْرِقِ يَنْتَهِ
+تُطِعْهُ اَنْعَمْتَ يَكْفُرُ بِحَمْدِ
+
+@page 46
+@lesson Sabaq 8/5 Hijje | Sabaq 8/6 Rawaan
+@title Jazm ki Misaalen
+@section Jazm ki Mazeed Misaalen {cols=4 size=l hijje=8-5 rawan=8-6}
+لَبِسْتَ يَصْدُرُ بُعْثِرَتْ
+لَسْتُمْ تُخْرِجُ حِكْمَةُ نَعْبُدُ
+قَبْلِكَ اِلَيْهِ عَنْهُمْ عَصَوْكَ
+اَلْقٰى يُدْخِلْ خَلْفَهُمْ فَتَبْهَتُهُمْ
+@lesson Sabaq 8/7 Hijje | Sabaq 8/8 Rawaan
+@title Hamzah Saakinah
+@note Hamzah Saakinah ke padhne me jhatka hota hai. Hamzah kabhi alif ki shakl me, kabhi waw ki shakl me aur kabhi ya ki shakl me hota hai.
+@section Hamzah Saakinah ki Misaalen {cols=4 size=l hijje=8-7 rawan=8-8}
+مَأْكُوْلٍ مُؤْصَدَةٌ وَيُؤْتَ يُؤْتٰى
+فَتَأْتُوْنَ تَأْتِيْهِمْ يَأْبَ تَأْخُذُهُ
+كَأْسًا وَأْمُرْ بِأْسٍ رَأٰى
+تَأْمُرُ قَرَأْتَ بِئْسَمَا فَأْتِ
+كَذَأْبِ تَأْتِ يَأْتِيْ اِقْرَأْ
+يَأْكُلُوْنَ جِئْتُمْ يَأْمُرُوْنَ اَخْطَأْنَا
+
+@page 47
+@lesson Sabaq 9/1 Hijje | Sabaq 9/2 Rawaan
+@title Qalqala
+@note Huroof-e-Qalqala paanch hain: "ق ط ب ج د" jinka majmooa "قُطْبُ جَدٍّ" (Qutbu Jaddin) hai. Jab in par jazm ho to inko padhte waqt inke makhraj se aawaaz takkar kha kar alag ho jaayegi. (Qalqale ki buniyaad jazm hai.)
+@section Qalqala ki Misaalen {cols=5 size=l hijje=9-1 rawan=9-2}
+ذُقْ اَطْعَمَ سَبْعًا وَجْهِ وَقَدْ
+مَقْتًا خَلَقَ فَلَقِ خَلَقْنَا شَقَقْنَا
+بَطْشَ نُطْفَةٍ تَطْغَوْا يُطْعِمُ وَسَطْنَ
+سَبْحًا صَبَبْنَا اِذْهَبْ اَبْوَابًا حَبْلُ
+فَجْرِ نَجْعَلْ تَجْهَرْ اَجْرَمُوْا
+عُقَدُ حَسَدَ صَمَدُ يُوْلَدْ يُدْرِيْكَ
+
+@page 48
+@lesson Sabaq 10/1 Hijje | Sabaq 10/2 Rawaan
+@title Tashdeed
+@note Jis harf par tashdeed ho usko do martabah padhte hain. Ek martabah pehle wale harf se milakar aur doosri martabah khud usi harf ko jaise: اَبْ + بَ = اَبَّ. Tashdeed ki aawaaz me ek qism ki sakhti hogi. Tashdeed wale harf ko Mushaddad kehte hain.
+@section Tashdeed ki Takhti {cols=2 size=l hijje=10-1 rawan=10-2}
+رَبِّ | حَجَّ
+كُلُّ | صَلِّ
+مَنَّ | مَدَّ
+شَرٍّ | غُلٍّ
+ضَلَّ | غَمٍّ
+مَسَّ | كَفَّ
+حُبًّا | جَلُّ
+فَكُّ | جُبٍّ
+
+@page 49
+@lesson Sabaq 10/3 Hijje | Sabaq 10/4 Rawaan
+@title Tashdeed ki Misaalen
+@section Tashdeed ki Misaalen {cols=5 size=l hijje=10-3 rawan=10-4}
+دَكًّا صَفًّا حَتّٰى خَرَّ حَقًّا
+شَرٌّ لِلّٰهِ حُصِّلَ عَلَّمَ سَبَّحَ
+قُوَّةٍ دُكَّتِ وَتَبَّ فَصِّلْ يُدَعُّ
+لِكُلٍّ لِحُبِّ فَصَبَّ تَتَنَزَّلُ تُحَدِّثُ
+وَدَّعَكَ وَنَعَّمَهُ يَسَّرَهُ عِلِّيِّيْنَ
+@title Imtihaan
+@section Imtihaan {cols=4 size=l hijje=10-3 rawan=10-4}
+لَيَمَسَّنَّ ذُرِّيَّةً زَيَّنَّهَا مَكَّنَّا
+قُدَّتْ غَرَّتْ صَكَّتْ حُدِّثُ
+سُهِّلَ اِيَّاكَ نُفِّثَتِ سِجِّيْلٍ
+تَوَّابًا مُصَلِّيْنَ وَلَّوْا كَفّٰى
+حَيُّوْا لَوَّوْا يَتَوَلَّوْنَ
+
+@page 50
+@lesson Sabaq 10/5 Hijje | Sabaq 10/6 Rawaan
+@title Noon Mushaddad
+@note Noon (ن) aur Meem (م) par tashdeed ho to Gunnah hoga jaise: جَنَّ ثُمَّ. Naak me thodi der aawaaz rokne ko Gunnah kehte hain. Gunnah ki miqdaar ek alif ke barabar hoti hai.
+@section Noon Mushaddad {cols=5 size=l hijje=10-5 rawan=10-6}
+جَنَّ ظَنَّ مَنَّ كُنَّا اِنِّيْ
+عَنِّيْ ظَنُّوْا يَمُنُّ تُكِنُّ يَظُنُّ
+@lesson Sabaq 10/7 Hijje | Sabaq 10/8 Rawaan
+@title Meem Mushaddad
+@section Meem Mushaddad {cols=5 size=l hijje=10-7 rawan=10-8}
+ثُمَّ عَمَّ هَمَّ لَمَّا مِمَّا
+يُتِمُّ دَمَّرَ اَصَمَّ هَلُمَّ اَتَمَّ
+@lesson Sabaq 10/9 Rawaan
+@title Idghaam-e-Taam
+@section Idghaam-e-Taam {cols=4 size=l rawan=10-9}
+كِدْتُّ | اَرَدْتُّ | وَجَدْتُّهَا | قُلْ رَّبِّ
+نَّخْلُقْكُّمْ | اِذْ ظَّلَمُوْا | رَاوَدْتُّهُ | بَلْ رَّفَعَهُ
+قَدْ تَّبَيَّنَ | اِذْ ذَّهَبَ | قَدْ دَّخَلُوْا
+
+@page 51
+@lesson Noon Saakin aur Tanween ka Bayaan
+@title Noon Saakin aur Tanween ka Farq
+@note Jis noon par jazm (sukoon) ho usko Noon Saakin kehte hain. Noon Saakin aur Tanween ki aawaaz ek jaisi hoti hai, sirf likhne me farq hai jaise: بًا بَنْ.
+@section Muqabalah {cols=3 size=l}
+تًا تَنْ | تٍ تِنْ | تٌ تُنْ
+ثًا ثَنْ | ثٍ ثِنْ | ثٌ ثُنْ
+جًا جَنْ | جٍ جِنْ | جٌ جُنْ
+دًا دَنْ | دٍ دِنْ | دٌ دُنْ
+@section Misaalen {cols=2 size=l}
+عَادًا | كُنْتُ
+عَامٍ | فَمَنْ
+مَرَضٌ | عِنْدَ
+غِشَاوَةٌ | مِنْهُ
+
+@page 52
+@lesson Sabaq 11/1 Hijje | Sabaq 11/2 Rawaan
+@title Noon Saakin aur Tanween ka Izhaar
+@note Noon Saakin ya Tanween ke baad Huroof-e-Halqi ke (6) huroof "ء ه ع ح غ خ" me se koi harf aaye to noon saakin ya tanween ki aawaaz ko zaahir karke baghair gunnah ke padhenge.
+@title Noon Saakin ke saath Izhaar ki Misaalen
+@section Izhaar Misaalen {cols=3 size=l hijje=11-1 rawan=11-2}
+عَنْ اَمْرِيْ | وَمَنْ هَدَمَهَا | مِنْ عَلَقٍ
+وَمَنْ حَوْلَهٗ | مِنْ غِلٍّ | مِنْ خَيْرٍ
+لِمَنْ خَشِيَ | مَنْ اُوْتِيَ | مَنْ خَافَ
+مِنْ اَيِّ | مِنْ اَخِيْهِ | وَلِاَنْعَامِكُمْ
+مَنْ اَذِنَ | مَنْ خَفَّتْ | مِنْ اَلْفِ
+مِنْ هَادٍ | مِنْ خَوْفٍ | يَنْهٰى
+
+@page 53
+@lesson Sabaq 11/3 Hijje | Sabaq 11/4 Rawaan
+@title Tanween ke saath Izhaar ki Misaal
+@section Tanween Izhaar {cols=2 size=l hijje=11-3 rawan=11-4}
+وَلَيَالٍ عَشْرٍ | عَبْدًا اِذَا
+رِزْقًا حَسَنًا | قَوْمٍ هَادٍ
+قُرْاٰنًا عَرَبِيًّا | كَاذِبَةٍ خَاطِئَةٍ
+نَارٌ حَامِيَةٌ | غَنِيٌّ حَمِيْدٌ
+حَاسِدٍ اِذَا | غَاسِقٍ اِذَا
+كَرَّةٌ خَاسِرَةٌ | لِيَوْمٍ عَظِيْمٍ
+شَيْءٍ خَلَقَهٗ | كُفُوًا اَحَدٌ
+سَلَامٌ هِيَ | كِتَابٌ حَكِيْمٌ
+ذَرَّةٍ خَيْرًا
+
+@page 54
+@lesson Sabaq 12/1 Hijje | Sabaq 12/2 Rawaan
+@title Noon Saakin aur Tanween ka Ikhfa
+@note Noon Saakin ya Tanween ke baad Huroof-e-Ikhfa ke 15 huroof "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك" me se koi bhi harf aaye to noon saakin aur tanween ki aawaaz ko naak me ek alif ke barabar chhupa kar padhenge.
+@title Noon Saakin ke saath Ikhfa ki Misaal
+@section Noon Saakin Ikhfa {cols=2 size=l hijje=12-1 rawan=12-2}
+مَنْ تَابَ | مِنْ ثَمَرَةٍ
+مَنْ دَخَلَهٗ | مِنْ ذِكْرٍ
+مَنْ زَكّٰهَا | مِنْ سَبِيْلٍ
+عَنْ شَيْءٍ | مَنْ صَبَرَ
+مِنْ ضَرِيْعٍ | مِنْ طِيْنٍ
+مِنْ ظَهِيْرٍ
+
+@page 55
+@lesson Sabaq 12/3 Hijje | Sabaq 12/4 Rawaan
+@title Tanween ke saath Ikhfa ki Misaal
+@section Tanween Ikhfa {cols=2 size=l hijje=12-3 rawan=12-4}
+شَجَرَةً تَخْرُجُ | ظَلُوْمًا جَهُوْلًا
+بَخْسٍ دَرَاهِمَ | قَرِيْبًا ذَاقُوْا
+صَعِيْدًا زَلَقًا | قَوْلًا سَدِيْدًا
+غِلَاظٌ شِدَادٌ | قَوْمًا صَالِحِيْنَ
+قُوَّةً ضُعْفًا | لَيْلًا طَوِيْلًا
+ظِلًّا ظَلِيْلًا | شِدَادًا فَجَاسُوْا
+ثَمَنًا قَلِيْلًا | خَطَأً كَبِيْرًا
+
+@page 56
+@lesson Sabaq 13/1 Hijje | Sabaq 13/2 Rawaan
+@title Noon Saakin aur Tanween ka Idghaam
+@note Noon Saakin ya Tanween ke baad Huroof-e-Idghaam ke chhe (6) huroof "ي ر م ل و ن" (Yarmaloon) me se koi harf aaye to Idghaam hoga.
+@title Idghaam Ma'al Gunnah
+@note Noon Saakin ya Tanween ke baad "ي و م ن" (Yanmoo) me se koi harf aaye to Idghaam gunnah ke saath hoga.
+@section Idghaam Ma'al Gunnah {cols=2 size=l hijje=13-1 rawan=13-2}
+مِنْ مُّدَّكِرٍ | مِنْ نُّطْفَةٍ
+عَامِلَةٌ نَّاصِبَةٌ | مِنْ مَّسَدٍ
+وَيْلٌ يَّوْمَئِذٍ | مِنْ مَّطَرٍ
+حَبًّا وَّنَبَاتًا | لَنْ يَّقْدِرَ
+فَمَنْ نَّكَثَ | بَرْدًا وَّلَا شَرَابًا
+مِنْ وَّرَائِهِمْ | فَلَنْ نَّزِيْدَكُمْ
+
+@page 57
+@lesson Sabaq 13/3 Hijje | Sabaq 13/4 Rawaan
+@title Idghaam bilaa Gunnah
+@note Noon Saakin aur Tanween ke baad "ل ر" me se koi harf aaye to Idghaam bilaa gunnah hoga. Note: In chaar jagah "بُنْيَانٌ صِنْوَانٌ قِنْوَانٌ دُنْيَا" Idghaam nahin hoga balke Izhaar hoga.
+@section Idghaam bilaa Gunnah {cols=2 size=l hijje=13-3 rawan=13-4}
+اِلَّا مَنْ رَّحِمَ | اَنْ لَّنْ
+اَشْتَاتًا لِّيُرَوْا | لَعِبْرَةً لِّمَنْ
+يَكُنْ لَّهٗ | وَيْلٌ لِّكُلِّ
+لَئِنْ لَّمْ | مَتَاعًا لَّكُمْ
+هُمَزَةٍ لُّمَزَةٍ | كُلٌّ لَّهٗ
+مِنْ لَّدُنْهُ | مِنْ لَّبَنٍ
+
+@page 58
+@lesson Sabaq 14/1 Hijje | Sabaq 14/2 Rawaan
+@title Iqlaab
+@note Noon Saakin ya Tanween ke baad "ب" aaye to noon saakin ya tanween ki aawaaz ko meem ki aawaaz se badal kar gunnah aur ikhfa ke saath padhenge.
+@section Iqlaab {cols=2 size=l hijje=14-1 rawan=14-2}
+اِذِ انْۢبَعَثَ | بِذَنْۢبِهِمْ
+مَنْۢ بَخِلَ | مِنْۢ بَيْنِ
+مِنْۢ بَعْدِ | بِاَيِّ ذَنْۢبٍ
+مِنْۢ بَاْسِكُمْ | مَنْۢ بِيَدِهٖ
+مِنْۢ بَنِيْ | لَيُنْۢبَذَنَّ
+اَنْۢبَتَتْ | سُنْۢبُلَةٍ
+حِلٌّۢ بِهٰذَا | عَمَلًاۢ بِمَا
+عَلِيْمٌۢ بِهٖ | كِرَامٍۢ بَرَرَةٍ
+بُشْرًاۢ بَيْنَ | خَبِيْرٌۢ بِمَا
+لَنَسْفَعًاۢ بِالنَّاصِيَةِ | رَسُوْلٌۢ بِمَا
+سَمِيْعًاۢ بَصِيْرًا
+
+@page 59
+@lesson Sabaq 15/1 Hijje | Sabaq 15/2 Rawaan
+@title Meem Saakin ke teen qaide
+@note Meem Saakin ke teen qaide hain: Idghaam-e-Shafawi, Ikhfa-e-Shafawi, Izhaar-e-Shafawi.
+@title Idghaam-e-Shafawi
+@note Meem saakin ke baad "meem" aaye to pehli meem ko doosri meem se milakar gunnah ke saath padhenge.
+@section Idghaam-e-Shafawi {cols=2 size=l hijje=15-1 rawan=15-2}
+مِنْهُمْ مَّعَكَ | يَلُوْنَكُمْ مِّنْ
+بِظُلْمِهِمْ مَّا | اَطْعَمَهُمْ مِّنْ
+وَاٰمَنَهُمْ مِّنْ | اِنَّهُمْ مَّبْعُوْثُوْنَ
+اَمْ مَّنْ يَّكُوْنُ | قُلُوْبِهِمْ مَّا
+
+@page 60
+@lesson Sabaq 15/3 Hijje | Sabaq 15/4 Rawaan
+@title Ikhfa-e-Shafawi
+@note Meem Saakin ke baad "baa" aaye to meem saakin ko gunnah aur ikhfa ke saath padhenge.
+@section Ikhfa-e-Shafawi {cols=2 size=l hijje=15-3 rawan=15-4}
+رَبُّهُمْ بِهِمْ | بَعْضُكُمْ بَعْضًا
+كُنْتُمْ بِهٖ | هُمْ بِرَبِّهِمْ
+تَرْمِيْهِمْ بِحِجَارَةٍ | يَعْتَصِمْ بِاللّٰهِ
+صَبَّحَهُمْ بُكْرَةً | فَاُنَبِّئُكُمْ بِمَا
+@lesson Sabaq 15/5 Hijje | Sabaq 15/6 Rawaan
+@title Izhaar-e-Shafawi
+@note Meem saakin ke baad "baa" aur "meem" ke ilaawah koi aur harf aaye to meem saakin ko zaahir karke baghair gunnah ke jaldi padhenge.
+@section Izhaar-e-Shafawi {cols=2 size=l hijje=15-5 rawan=15-6}
+لَمْ يَلِدْ | وَلَمْ يُوْلَدْ
+اَنْتُمْ عٰبِدُوْنَ | لَكُمْ دِيْنُكُمْ
+اَلَمْ يَعْلَمْ | اَلَمْ يَجِدْكَ
+اِلٰهُكُمْ لَوَاحِدٌ | لَمْ يَتُوْبُوْا
+اَلَمْ نَشْرَحْ
+
+@page 62
+@lesson Sabaq 16/1 Hijje | Sabaq 16/2 Rawaan
+@title Huroof-e-Qamari
+@note Huroof-e-Qamari 14 hain: "ا ب ج ح خ ع غ ف ق ك م و ه ي". Alif Laam (ال) ke baad huroof-e-qamari me se koi harf aaye to laam ko har jagah zaahir karke padhenge, alif nahin padhenge. Laam par jazm ho to Alif Laam Qamari ki alaamat hai.
+@section Huroof-e-Qamari {cols=2 size=l hijje=16-1 rawan=16-2}
+وَالْاَنْفُسِ | وَالْحَمْدُ لِلّٰهِ
+وَالْغَنِيْمَةِ | يَوْمَ الْقِيٰمَةِ
+عَلَى الْكَافِرِيْنَ | مِنَ الْجِنِّ
+وَالْفُرْقَانُ | وَالْوَاحِدُ
+اِذِ الْقُلُوْبُ | فِي الْخِصَامِ
+وَالْهُدٰى | وَهُوَ الْعَلِيُّ
+
+@page 63
+@lesson Sabaq 17/1 Hijje | Sabaq 17/2 Rawaan
+@title Huroof-e-Shamsi
+@note Huroof-e-Shamsi 14 hain: "ت ث د ذ ر ز س ش ص ض ط ظ ل ن". Alif Laam (ال) ke baad huroof-e-shamsi me se koi harf aaye to laam nahin padhenge balke uske baad tashdeed wale harf se milakar padhenge.
+@section Huroof-e-Shamsi {cols=2 size=l hijje=17-1 rawan=17-2}
+قَابِلِ التَّوْبَةِ | بِالصِّدْقِ
+غَافِرِ الذَّنْۢبِ | وَالسَّلَامُ
+اِلَى النَّارِ | وَالشَّفَاعَةُ
+وَالطَّاغُوْتِ | سَبِيْلَ الرَّشَادِ
+عَلَى الَّيْلِ | عِلْمُ السَّاعَةِ
+وَلَا الضَّالِّيْنَ | وَالنَّجْمُ الثَّاقِبُ
+
+@page 64
+@lesson Sabaq 18/1 Hijje | Sabaq 18/2 Rawaan
+@title Raa (ر) ke Qaide - Raa ke Pur hone ki haalat
+@note Raa par zabar, pesh, do zabar, do pesh, ya khada zabar ho to pur hogi. Raa saakin se pehle zabar ya pesh ho to pur hogi.
+@section Raa Pur {cols=4 size=l hijje=18-1 rawan=18-2}
+زَجْرَةً بُكْرَةً اِغْتَرَفَ ذِرَاعَيّ
+وَيُكَفِّرُ يُدَبِّرُ مَعْرُوْفٍ مِرَارًا
+يُسْرًا فُجَّارًا مَسْرُوْرًا بَحْرٌ
+خَيْرٌ نَارٌ فَخُوْرٌ يَرٰى
+تُرْبٰى ذِكْرٰهَا مَرْحَمَةٍ تَرْمِيْهِمْ
+مَرْفُوْعَةٍ بُرْهَانٌ تُرْجَعُ اُرْكُضْ
+اُرْسِلَ
+
+@page 65
+@lesson Sabaq 18/1 Hijje | Sabaq 18/2 Rawaan
+@title Tashdeed wali Raa Pur
+@section Tashdeed wali Raa {cols=3 size=l hijje=18-1 rawan=18-2}
+مِنْ رَّبِّكَ | وَغَرَّكُمْ
+اَسِرُّ | فَفِرُّوْا | اَسَرُّوْا
+@lesson Sabaq 18/3 Hijje | Sabaq 18/4 Rawaan
+@title Raa (ر) ke Bareek hone ki haalat
+@note Raa ke neeche zer ya do zer ho to bareek hogi. Tashdeed wali raa ke neeche zer ho to bareek hogi. Raa saakin se pehle zer ya yaa saakin ho to bareek hogi.
+@section Raa Bareek {cols=5 size=l hijje=18-3 rawan=18-4}
+قَرِيْبًا اُغْرِقُوْا مَحَارِيْبَ اُشْرِبُوْا اَكْرِمِيْ
+شَهْرٍ حِجْرٍ بِسِحْرٍ لِبَشَرٍ صَبَّارٍ
+فَشَرِّدْ تُحَرِّمُ ذُرِّيَّةً دُرِّيٌّ تُقَرِّبُكُمْ
+وِرْدًا اِسْتَغْفِرْ اَبْصِرْ شِرْكٍ
+ضَيْرٌ قَدِيْرٌ خَبِيْرٌ خَيْرٌ
+
+@page 66
+@lesson Sabaq 19/1 Hijje | Sabaq 19/2 Rawaan
+@title Madd ke Qaide - Madd-e-Munfasil
+@note Ek alif se zyadah kheench kar padhne ko Madd kehte hain. Huroof-e-madd ke baad hamza doosre kalimah me ho to Madd-e-Munfasil hoga. Do alif ke barabar kheench kar padhen.
+@section Madd-e-Munfasil {cols=4 size=l hijje=19-1 rawan=19-2}
+اِنَّاۤ اَعْطَيْنٰكَ | قَالُوْۤا اِنَّ | اِلَيْنَاۤ اِيَابَهُمْ | كَلَّاۤ اِنَّهَا
+رَبِّيْۤ اَكْرَمَنِ | هٰۤؤُلَاءِ | وَمَاۤ اُرْسِلُوْا | اِنَّمَاۤ اَنْتَ
+@lesson Sabaq 19/3 Hijje | Sabaq 19/4 Rawaan
+@title Madd-e-Muttasil
+@note Huroof-e-madd ke baad hamza usi kalimah me ho to Madd-e-Muttasil hoga. Teen se chaar alif kheench kar padhen.
+@section Madd-e-Muttasil {cols=4 size=l hijje=19-3 rawan=19-4}
+عَطَآءً | سَآئِلٌ | جَآءَتْ | مَآءَهَا
+سَمَآءُ | طَآئِفَةٌ | عَآئِلًا | اَحِبَّآءُ
+@lesson Sabaq 19/5 Hijje | Sabaq 19/6 Rawaan
+@title Madd-e-Laazim
+@note Huroof-e-madd ke baad jazm ya tashdeed ho to Madd-e-Laazim hoga. Paanch alif kheench kar padhen.
+@section Madd-e-Laazim {cols=4 size=l hijje=19-5 rawan=19-6}
+خَآصَّةً | كَآفَّةً | مُضَآرٍّ | اَلْحَآقَّةُ
+لَرَآدُّكَ | يَتَمَآسَّا | ضَآلُّوْنَ | حَآجُّوْكَ
+
+@page 67
+@lesson Sabaq 20/1 Rawaan
+@title Lafz-e-Allah ke Laam ke Qaide
+@note Lafz-e-Allah (اللہ) ke laam (ل) se pehle zabar ya pesh ho to lafz-e-Allah ka laam pur hoga. Zer ho to bareek hoga. Iske ilaawah ke tamaam laam bareek honge.
+@section Lafz-e-Allah Misaalen {cols=3 size=l rawan=20-1}
+قَالَ اللّٰهُ | زَيَّنَ اللّٰهُ | سَمِعَ اللّٰهُ
+رَسُوْلُ اللّٰهِ | يُرِيْدُ اللّٰهُ | فَاعْبُدُوا اللّٰهَ
+بِسْمِ اللّٰهِ | اَلْحَمْدُ لِلّٰهِ | قُلِ اللّٰهُ
+@section Lafz-e-Allah Ayaat {kind=lines size=l rawan=20-1}
+ذٰلِكَ مِنْ اٰيَاتِ اللّٰهِ
+اَنْ تَقُوْلُوْا عَلَى اللّٰهِ مَا لَا تَعْلَمُوْنَ
+قَالُوْۤا اِنَّ اللّٰهَ حَرَّمَهُمَا عَلَى الْكَافِرِيْنَ
+يٰقَوْمِ اعْبُدُوا اللّٰهَ مَا لَكُمْ مِّنْ اِلٰهٍ غَيْرُهٗ
+فَاذْكُرُوْۤا اٰلَآءَ اللّٰهِ لَعَلَّكُمْ تُفْلِحُوْنَ
+قَالُوْۤا اَجِئْتَنَا لِنَعْبُدَ اللّٰهَ وَحْدَهٗ
+مَا نَزَّلَ اللّٰهُ بِهَا مِنْ سُلْطَانٍ
+
+@page 68
+@lesson Sabaq 21/1 Rawaan
+@title Aayat ke Qaide
+@note Zabar, Zer, Pesh, Do Zer, Do Pesh, Khadi Zer aur Ulta Pesh wale harf par aayat karni ho to us harf par jazm de kar saans tod den.
+@section Aayat ki Mashq 1 {cols=2 size=l rawan=21-1}
+غَاسِقٍ اِذَا وَقَبَ ؕ | مِنْ شَرِّ مَا خَلَقَ ؕ
+حَتّٰى زُرْتُمُ الْمَقَابِرَ ؕ | اِنَّاۤ اَعْطَيْنٰكَ الْكَوْثَرَ ؕ
+وَتَوَاصَوْا بِالصَّبْرِ ؕ | حَمَّالَةَ الْحَطَبِ ؕ
+مِنْ اَهْلِ الْكِتَابِ ؕ | اِلٰهِ النَّاسِ ؕ
+اَللّٰهُ الصَّمَدُ ؕ | اِذَا جَآءَ نَصْرُ اللّٰهِ وَالْفَتْحُ ؕ
+وَخَسَفَ الْقَمَرُ ؕ | هُوَ الَّذِيْ يُحْيٖ وَيُمِيْتُ ؕ
+اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍ ؕ | خُلِقَ مِنْ مَّآءٍ دَافِقٍ ؕ
+لَتَرْكَبُنَّ طَبَقًا عَنْ طَبَقٍ ؕ | فَمَا لَهٗ مِنْ قُوَّةٍ وَّلَا نَاصِرٍ ؕ
+قُلْ هُوَ اللّٰهُ اَحَدٌ ؕ | مَا لَيْسَ لِيْ بِهٖ عِلْمٌ ؕ
+اِنَّهٗ عَلٰى رَجْعِهٖ لَقَادِرٌ ؕ | وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ؕ
+
+@page 69
+@lesson Sabaq 21/1 Rawaan
+@title Aayat ke Qaide (Taqmeel)
+@note Do Zabar wale harf par aayat karni ho to us harf par alif maddah hoga. Gol Taa (ة) par aayat karni ho to gol taa ko haa-e-saakinah (هْ) se badal den.
+@section Aayat ki Mashq 2 {cols=2 size=l rawan=21-1}
+فَخَرَجَ عَلٰى قَوْمِهٖ ؕ | لِيُرِيَكُمْ مِّنْ اٰيٰتِهٖ ؕ
+لَا مُعَقِّبَ لِحُكْمِهٖ ؕ | وَابْتِغَآؤُكُمْ مِّنْ فَضْلِهٖ ؕ
+كُلُّ شَيْءٍ هَالِكٌ اِلَّا وَجْهَهٗ ؕ | ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ ؕ
+فَمِنْهُمْ مَّنْ قَضٰى نَحْبَهٗ ؕ | وَمَنْ يَّعْصِ اللّٰهَ وَرَسُوْلَهٗ ؕ
+اِنَّ لِلْمُتَّقِيْنَ مَفَازًا ؕ | فِيْۤ اَهْلِهٖ مَسْرُوْرًا ؕ
+وَالْجِبَالَ اَوْتَادًا ؕ | جَزَآءً وِّفَاقًا ؕ
+وَتَذَرُوْنَ الْاٰخِرَةَ ؕ | اِلٰى رَبِّهَا نَاظِرَةٌ ؕ
+فَاِذَا هُمْ بِالسَّاهِرَةِ ؕ | تَصْلٰى نَارًا حَامِيَةً ؕ
+
+@page 70
+@lesson Sabaq 22 Rasmul Khat
+@title Rasmul Khat (Likhne ka Tareeqa)
+@note Quran Paak me bahut si jagah ا و ی likhe hue hain magar padhe nahin jaate, un par nishaan (×) bana hua hota hai. Lafz اَنَا me noon ke baad ka alif kahin padha nahin jaayega, اَنْ ki tarah padhenge jabke is par waqf na kare.
+@section Rasmul Khat {cols=3 size=l}
+وَاَنَا۠ رَبُّكُمْ | قَالَ الْمَلَاُ | مَلَا۠ئِهٖ
+مَلَا۠ئِهِمْ | اُولٰٓئِكَ | اُولُوا الْاَرْحَامِ
+اُولِي النُّهٰى | سَاُوۡرِيْكُمْ | لَاُوصَلِّبَنَّكُمْ
+اَنْ تَبُوْٓاَ | نَبَا۬ الْمُرْسَلِيْنَ | لَاۡاَوْضَعُوْا
+لَنْ نَّدْعُوَا۠ | لِشَا۬يْءٍ | لٰكِنَّا۠ هُوَ
+اَفَا۠ئِنْ مِّتَّ | لَاۡاَذْبَحَنَّهٗ | لِيَرْبُوَا۠
+لَاۡاِلَى الْجَحِيْمِ | لٰكِنْ لِّيَبْلُوَا۠ | لَاۡاَنْتُمْ
+سَلٰسِلَا۟ | قَوَارِيْرَا۟ مِنْ | وَجِا۬يْءَ
+نَبْلُوَا۟ | اُمَمٍ لِّتَتْلُوَا۟ | لَاۡاِلَى اللّٰهِ
+
+@page 71
+@lesson Mashq No. 7 Reading Test
+@title Qawaid ka Ijra (Hissa 1)
+@section Mashq 7 Part 1 {kind=lines size=l}
+وَالْجِبَالَ اَرْسٰىهَا
+فَحَشَرَ فَنَادٰى
+وَاٰمَنَهُمْ مِّنْ خَوْفٍ
+وَلَاۤ اَنَا عَابِدٌ مَّا عَبَدْتُّمْ
+جَزَآءً وِّفَاقًا
+تَصْلٰى نَارًا حَامِيَةً
+وَالْجِبَالَ اَوْتَادًا
+وَلَا يَخَافُ عُقْبٰهَا
+
+@page 72
+@lesson Mashq No. 7 Reading Test
+@title Qawaid ka Ijra (Hissa 2)
+@section Mashq 7 Part 2 {kind=lines size=l}
+لَرَآدُّكَ اِلٰى مَعَادٍ
+وَشَاهِدٍ وَّمَشْهُوْدٍ
+نَارُ اللّٰهِ الْمُوْقَدَةُ
+لَعِبْرَةً لِّمَنْ يَّخْشٰى
+قَدْ اَفْلَحَ مَنْ زَكّٰهَا
+ثُمَّ اَدْبَرَ يَسْعٰى
+وَمَنْ يَّعْصِ اللّٰهَ وَرَسُوْلَهٗ
+قُلْ هُوَ اللّٰهُ اَحَدٌ
+
+@page 73
+@lesson Mashq No. 7 Reading Test
+@title Qawaid ka Ijra (Hissa 3)
+@section Mashq 7 Part 3 {kind=lines size=l}
+ذٰلِكَ لِمَنْ خَشِيَ رَبَّهٗ
+وَالسَّمَآءِ وَمَا بَنٰهَا
+اِلٰى رَبِّهَا نَاظِرَةٌ
+غَاسِقٍ اِذَا وَقَبَ
+مَا نَهٰكُمْ عَنْهُ فَانْتَهُوْا
+فَقَالَ اِنِّيْ سَقِيْمٌ
+وَحَدَآئِقَ غُلْبًا
+كُلُّ شَيْءٍ هَالِكٌ اِلَّا وَجْهَهٗ
+
+@page 74
+@lesson Mashq No. 8 Final Test
+@title Umoomi Mashq aur Ijra
+@section Mashq 8 {cols=2 size=l}
+اَوْلٰى لَكَ فَاَوْلٰى | وَهُوَ الْغَفُوْرُ الْوَدُوْدُ
+لَعِبْرَةً لِّمَنْ يَّخْشٰى | اِذَا بُعْثِرَ مَا فِي الْقُبُوْرِ
+فَحَشَرَ فَنَادٰى | لَاۤ اَعْبُدُ مَا تَعْبُدُوْنَ
+ثُمَّ اَدْبَرَ يَسْعٰى | وَحُصِّلَ مَا فِي الصُّدُوْرِ
+وَالْجِبَالَ اَرْسٰىهَا | اِنْ هٰذَاۤ اِلَّا سِحْرٌ مُّبِيْنٌ
+وَلَا يَخَافُ عُقْبٰهَا | فَقَالَ اِنِّيْ سَقِيْمٌ
+وَالسَّمَآءِ وَمَا بَنٰهَا | بَلْ هُوَ قُرْاٰنٌ مَّجِيْدٌ
+قَدْ اَفْلَحَ مَنْ زَكّٰهَا | وَاٰمَنَهُمْ مِّنْ خَوْفٍ
+اُدْعُوْنِيْۤ اَسْتَجِبْ لَكُمْ | لَا ظُلْمَ الْيَوْمَ
+وَلَاۤ اَنَا عَابِدٌ مَّا عَبَدْتُّمْ | لِاِيْلَافِ قُرَيْشٍ
+وَصَوَّرَكُمْ فَاَحْسَنَ صُوَرَكُمْ | رِحْلَةَ الشِّتَآءِ وَالصَّيْفِ
+مَا نَهٰكُمْ عَنْهُ فَانْتَهُوْا | لَا يَخْفٰى عَلَى اللّٰهِ مِنْهُمْ شَيْءٌ
+لَرَآدُّكَ اِلٰى مَعَادٍ | فَلْيَعْبُدُوْا رَبَّ هٰذَا الْبَيْتِ
+لِلّٰهِ الْوَاحِدِ الْقَهَّارِ | اِنْسٌ قَبْلَهُمْ وَلَا جَآنٌّ
+اِنَّ لِلْمُتَّقِيْنَ حُسْنَ مَاٰبٍ | فَاصْبِرْ اِنَّ وَعْدَ اللّٰهِ حَقٌّ
+اِنَّ هٰذَا لَشَيْءٌ عُجَابٌ | يَوْمَئِذٍ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ
+وَاسْجُدُوْا لِلّٰهِ الَّذِيْ خَلَقَهُنَّ

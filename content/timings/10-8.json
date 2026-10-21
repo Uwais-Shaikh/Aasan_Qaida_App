@@ -1,0 +1,311 @@
+{
+ "key": "10-8",
+ "auto": false,
+ "segments": [
+  [
+   0.09,
+   5.58
+  ],
+  [
+   7.13,
+   9.29
+  ],
+  [
+   10.3,
+   12.15
+  ],
+  [
+   13.02,
+   15.21
+  ],
+  [
+   16.02,
+   21.43
+  ],
+  [
+   22.21,
+   24.46
+  ],
+  [
+   25.31,
+   27.27
+  ],
+  [
+   28.12,
+   30.2
+  ],
+  [
+   31.05,
+   33.37
+  ],
+  [
+   34.24,
+   36.44
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.74,
+    "say": "suma",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.74,
+    "end": 5.49,
+    "say": "suma",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.08,
+    "say": "aama",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.08,
+    "end": 2.16,
+    "say": "aama",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.92,
+    "say": "hama",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.92,
+    "end": 1.85,
+    "say": "hama",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.73,
+    "say": "lama",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.73,
+    "end": 1.46,
+    "say": "lama",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.46,
+    "end": 2.19,
+    "say": "lama",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.8,
+    "say": "mima",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 1.8,
+    "end": 3.61,
+    "say": "mima",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 3.61,
+    "end": 5.41,
+    "say": "mima",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.75,
+    "say": "yutimu",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.75,
+    "end": 1.5,
+    "say": "yutimu",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.5,
+    "end": 2.25,
+    "say": "yutimu",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.65,
+    "say": "damara",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.65,
+    "end": 1.31,
+    "say": "damara",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.31,
+    "end": 1.96,
+    "say": "damara",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.69,
+    "say": "asama",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.69,
+    "end": 1.39,
+    "say": "asama",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.39,
+    "end": 2.08,
+    "say": "asama",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.77,
+    "say": "haluma",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.77,
+    "end": 1.55,
+    "say": "haluma",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.55,
+    "end": 2.32,
+    "say": "haluma",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.73,
+    "say": "atama",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.73,
+    "end": 1.47,
+    "say": "atama",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 1.47,
+    "end": 2.2,
+    "say": "atama",
+    "whole": true
+   }
+  ]
+ }
+}

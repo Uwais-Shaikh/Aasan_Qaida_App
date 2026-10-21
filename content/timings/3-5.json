@@ -1,0 +1,443 @@
+{
+ "key": "3-5",
+ "auto": false,
+ "segments": [
+  [
+   0.51,
+   2.63
+  ],
+  [
+   3.88,
+   5.38
+  ],
+  [
+   6.71,
+   10.1
+  ],
+  [
+   11.03,
+   12.5
+  ],
+  [
+   13.28,
+   21.94
+  ],
+  [
+   22.88,
+   29.24
+  ],
+  [
+   30.37,
+   31.46
+  ],
+  [
+   32.24,
+   36.13
+  ],
+  [
+   37.1,
+   42.56
+  ],
+  [
+   43.34,
+   59.63
+  ],
+  [
+   60.39,
+   66.79
+  ],
+  [
+   68.44,
+   70.52
+  ],
+  [
+   71.65,
+   74.86
+  ],
+  [
+   76.0,
+   79.11
+  ],
+  [
+   79.88,
+   83.03
+  ],
+  [
+   83.8,
+   86.96
+  ],
+  [
+   87.74,
+   110.87
+  ],
+  [
+   111.6,
+   118.92
+  ],
+  [
+   120.1,
+   123.34
+  ],
+  [
+   124.19,
+   125.11
+  ],
+  [
+   125.86,
+   127.78
+  ],
+  [
+   128.54,
+   132.24
+  ],
+  [
+   133.02,
+   136.5
+  ],
+  [
+   137.25,
+   148.87
+  ],
+  [
+   149.71,
+   153.46
+  ],
+  [
+   154.26,
+   161.43
+  ],
+  [
+   163.11,
+   166.42
+  ],
+  [
+   167.14,
+   176.06
+  ],
+  [
+   176.79,
+   193.85
+  ]
+ ],
+ "parts": {
+  "0": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.12,
+    "say": "alif zer i",
+    "whole": true
+   }
+  ],
+  "1": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.5,
+    "say": "be zer tashdeed bi",
+    "whole": true
+   }
+  ],
+  "2": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.39,
+    "say": "te zer ti",
+    "whole": true
+   }
+  ],
+  "3": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.47,
+    "say": "se zer si",
+    "whole": true
+   }
+  ],
+  "4": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 8.66,
+    "say": "jeem zer ji",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.36,
+    "say": "haa zer hi",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.09,
+    "say": "khaa zer khi",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.89,
+    "say": "daal zer di",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 5.46,
+    "say": "zaal zer zi",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 16.29,
+    "say": "re zer ri",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 6.4,
+    "say": "ze zer zi",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.08,
+    "say": "seen zer si",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.21,
+    "say": "sheen zer shi",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.11,
+    "say": "suaad zer si",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.15,
+    "say": "zuaad zer zi",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.16,
+    "say": "toe zer ti",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 23.13,
+    "say": "zoe zer zi",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 7.32,
+    "say": "ain zer ai",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.24,
+    "say": "ghain zer ghi",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.92,
+    "say": "fe zer fi",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 1.92,
+    "say": "qaaf zer qi",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.7,
+    "say": "kaaf zer ki",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.48,
+    "say": "laam zer li",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 11.62,
+    "say": "meem zer mi",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.75,
+    "say": "noon zer ni",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 7.17,
+    "say": "waao zer wi",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 3.31,
+    "say": "haa zer hi",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 8.92,
+    "say": "hamza zer i",
+    "whole": true
+   }
+  ],
+  "28": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 17.06,
+    "say": "ye zer yi",
+    "whole": true
+   }
+  ]
+ }
+}
