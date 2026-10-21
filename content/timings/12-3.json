@@ -1,9 +1,13 @@
 {
  "key": "12-3",
- "auto": true,
+ "auto": false,
+ "rule": [
+  0.25,
+  65.31
+ ],
  "segments": [
   [
-   0.25,
+   66.38,
    153.99
   ],
   [
@@ -66,63 +70,63 @@
      0
     ],
     "start": 0.0,
-    "end": 13.84,
+    "end": 7.88,
     "say": "sheen zabar sha"
    },
    {
     "letters": [
      1
     ],
-    "start": 13.84,
-    "end": 27.67,
+    "start": 7.88,
+    "end": 15.77,
     "say": "jeem zabar ja"
    },
    {
     "letters": [
      2
     ],
-    "start": 27.67,
-    "end": 41.51,
+    "start": 15.77,
+    "end": 23.65,
     "say": "re zabar ra"
    },
    {
     "letters": [
      3
     ],
-    "start": 41.51,
-    "end": 55.35,
+    "start": 23.65,
+    "end": 31.54,
     "say": "te do zabar tan"
    },
    {
     "letters": [
      4
     ],
-    "start": 55.35,
-    "end": 69.18,
+    "start": 31.54,
+    "end": 39.42,
     "say": "te zabar ta"
    },
    {
     "letters": [
      5
     ],
-    "start": 69.18,
-    "end": 83.02,
+    "start": 39.42,
+    "end": 47.31,
     "say": "khaa jazm"
    },
    {
     "letters": [
      6
     ],
-    "start": 83.02,
-    "end": 96.86,
+    "start": 47.31,
+    "end": 55.19,
     "say": "re pesh ru"
    },
    {
     "letters": [
      7
     ],
-    "start": 96.86,
-    "end": 110.69,
+    "start": 55.19,
+    "end": 63.08,
     "say": "jeem pesh ju"
    },
    {
@@ -136,8 +140,8 @@
      6,
      7
     ],
-    "start": 110.69,
-    "end": 153.74,
+    "start": 63.08,
+    "end": 87.61,
     "say": "= shajaratantakhruju",
     "whole": true
    }

@@ -1,23 +1,11 @@
 {
  "key": "5-11",
  "auto": false,
+ "rule": [
+  0.49,
+  61.23
+ ],
  "segments": [
-  [
-   0.49,
-   6.07
-  ],
-  [
-   8.34,
-   41.87
-  ],
-  [
-   43.1,
-   46.88
-  ],
-  [
-   48.06,
-   61.23
-  ],
   [
    62.5,
    77.08
@@ -52,6 +40,10 @@
   ],
   [
    221.98,
+   238.74
+  ],
+  [
+   239.85,
    241.42
   ],
   [
@@ -100,6 +92,10 @@
   ],
   [
    369.93,
+   376.93
+  ],
+  [
+   378.04,
    378.88
   ],
   [
@@ -116,10 +112,18 @@
   ],
   [
    437.17,
+   459.72
+  ],
+  [
+   460.82,
    473.41
   ],
   [
    474.59,
+   475.61
+  ],
+  [
+   476.7,
    483.57
   ],
   [
@@ -134,7 +138,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.79,
+    "end": 7.29,
     "say": "lahoo",
     "whole": false
    },
@@ -142,8 +146,8 @@
     "letters": [
      1
     ],
-    "start": 2.79,
-    "end": 5.58,
+    "start": 7.29,
+    "end": 14.58,
     "say": "lahoo",
     "whole": true
    }
@@ -154,7 +158,7 @@
      0
     ],
     "start": 0.0,
-    "end": 8.38,
+    "end": 1.73,
     "say": "dawooda",
     "whole": false
    },
@@ -162,8 +166,8 @@
     "letters": [
      1
     ],
-    "start": 8.38,
-    "end": 16.76,
+    "start": 1.73,
+    "end": 3.46,
     "say": "dawooda",
     "whole": false
    },
@@ -171,8 +175,8 @@
     "letters": [
      2
     ],
-    "start": 16.76,
-    "end": 25.15,
+    "start": 3.46,
+    "end": 5.19,
     "say": "dawooda",
     "whole": false
    },
@@ -180,8 +184,8 @@
     "letters": [
      3
     ],
-    "start": 25.15,
-    "end": 33.53,
+    "start": 5.19,
+    "end": 6.92,
     "say": "dawooda",
     "whole": true
    }
@@ -192,7 +196,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.26,
+    "end": 8.88,
     "say": "yarahoo",
     "whole": false
    },
@@ -200,8 +204,8 @@
     "letters": [
      1
     ],
-    "start": 1.26,
-    "end": 2.52,
+    "start": 8.88,
+    "end": 17.77,
     "say": "yarahoo",
     "whole": false
    },
@@ -209,8 +213,8 @@
     "letters": [
      2
     ],
-    "start": 2.52,
-    "end": 3.78,
+    "start": 17.77,
+    "end": 26.65,
     "say": "yarahoo",
     "whole": true
    }
@@ -221,7 +225,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.29,
+    "end": 6.59,
     "say": "ghawoona",
     "whole": false
    },
@@ -229,8 +233,8 @@
     "letters": [
      1
     ],
-    "start": 3.29,
-    "end": 6.58,
+    "start": 6.59,
+    "end": 13.18,
     "say": "ghawoona",
     "whole": false
    },
@@ -238,8 +242,8 @@
     "letters": [
      2
     ],
-    "start": 6.58,
-    "end": 9.88,
+    "start": 13.18,
+    "end": 19.76,
     "say": "ghawoona",
     "whole": false
    },
@@ -247,8 +251,8 @@
     "letters": [
      3
     ],
-    "start": 9.88,
-    "end": 13.17,
+    "start": 19.76,
+    "end": 26.35,
     "say": "ghawoona",
     "whole": true
    }
@@ -259,7 +263,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.64,
+    "end": 4.67,
     "say": "khalaqahoo",
     "whole": false
    },
@@ -267,8 +271,8 @@
     "letters": [
      1
     ],
-    "start": 3.64,
-    "end": 7.29,
+    "start": 4.67,
+    "end": 9.35,
     "say": "khalaqahoo",
     "whole": false
    },
@@ -276,8 +280,8 @@
     "letters": [
      2
     ],
-    "start": 7.29,
-    "end": 10.93,
+    "start": 9.35,
+    "end": 14.02,
     "say": "khalaqahoo",
     "whole": false
    },
@@ -285,8 +289,8 @@
     "letters": [
      3
     ],
-    "start": 10.93,
-    "end": 14.58,
+    "start": 14.02,
+    "end": 18.69,
     "say": "khalaqahoo",
     "whole": true
    }
@@ -297,7 +301,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.73,
+    "end": 6.08,
     "say": "samiaahoo",
     "whole": false
    },
@@ -305,8 +309,8 @@
     "letters": [
      1
     ],
-    "start": 1.73,
-    "end": 3.46,
+    "start": 6.08,
+    "end": 12.16,
     "say": "samiaahoo",
     "whole": false
    },
@@ -314,8 +318,8 @@
     "letters": [
      2
     ],
-    "start": 3.46,
-    "end": 5.19,
+    "start": 12.16,
+    "end": 18.24,
     "say": "samiaahoo",
     "whole": false
    },
@@ -323,8 +327,8 @@
     "letters": [
      3
     ],
-    "start": 5.19,
-    "end": 6.92,
+    "start": 18.24,
+    "end": 24.32,
     "say": "samiaahoo",
     "whole": true
    }
@@ -335,7 +339,7 @@
      0
     ],
     "start": 0.0,
-    "end": 8.88,
+    "end": 0.83,
     "say": "wuriya",
     "whole": false
    },
@@ -343,8 +347,8 @@
     "letters": [
      1
     ],
-    "start": 8.88,
-    "end": 17.77,
+    "start": 0.83,
+    "end": 1.67,
     "say": "wuriya",
     "whole": false
    },
@@ -352,8 +356,8 @@
     "letters": [
      2
     ],
-    "start": 17.77,
-    "end": 26.65,
+    "start": 1.67,
+    "end": 2.5,
     "say": "wuriya",
     "whole": true
    }
@@ -364,7 +368,7 @@
      0
     ],
     "start": 0.0,
-    "end": 6.59,
+    "end": 6.55,
     "say": "amrahoo",
     "whole": false
    },
@@ -372,8 +376,8 @@
     "letters": [
      1
     ],
-    "start": 6.59,
-    "end": 13.17,
+    "start": 6.55,
+    "end": 13.11,
     "say": "amrahoo",
     "whole": false
    },
@@ -381,8 +385,8 @@
     "letters": [
      2
     ],
-    "start": 13.17,
-    "end": 19.76,
+    "start": 13.11,
+    "end": 19.66,
     "say": "amrahoo",
     "whole": false
    },
@@ -390,8 +394,8 @@
     "letters": [
      3
     ],
-    "start": 19.76,
-    "end": 26.35,
+    "start": 19.66,
+    "end": 26.22,
     "say": "amrahoo",
     "whole": true
    }
@@ -402,7 +406,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.74,
+    "end": 3.35,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -410,8 +414,8 @@
     "letters": [
      1
     ],
-    "start": 3.74,
-    "end": 7.48,
+    "start": 3.35,
+    "end": 6.7,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -419,8 +423,8 @@
     "letters": [
      2
     ],
-    "start": 7.48,
-    "end": 11.21,
+    "start": 6.7,
+    "end": 10.06,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -428,8 +432,8 @@
     "letters": [
      3
     ],
-    "start": 11.21,
-    "end": 14.95,
+    "start": 10.06,
+    "end": 13.41,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -437,8 +441,8 @@
     "letters": [
      4
     ],
-    "start": 14.95,
-    "end": 18.69,
+    "start": 13.41,
+    "end": 16.76,
     "say": "rasuwluhoo",
     "whole": true
    }
@@ -449,7 +453,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.05,
+    "end": 0.26,
     "say": "tilawatuhoo",
     "whole": false
    },
@@ -457,8 +461,8 @@
     "letters": [
      1
     ],
-    "start": 4.05,
-    "end": 8.11,
+    "start": 0.26,
+    "end": 0.52,
     "say": "tilawatuhoo",
     "whole": false
    },
@@ -466,8 +470,8 @@
     "letters": [
      2
     ],
-    "start": 8.11,
-    "end": 12.16,
+    "start": 0.52,
+    "end": 0.78,
     "say": "tilawatuhoo",
     "whole": false
    },
@@ -475,8 +479,8 @@
     "letters": [
      3
     ],
-    "start": 12.16,
-    "end": 16.21,
+    "start": 0.78,
+    "end": 1.05,
     "say": "tilawatuhoo",
     "whole": false
    },
@@ -484,8 +488,8 @@
     "letters": [
      4
     ],
-    "start": 16.21,
-    "end": 20.27,
+    "start": 1.05,
+    "end": 1.31,
     "say": "tilawatuhoo",
     "whole": false
    },
@@ -493,8 +497,8 @@
     "letters": [
      5
     ],
-    "start": 20.27,
-    "end": 24.32,
+    "start": 1.31,
+    "end": 1.57,
     "say": "tilawatuhoo",
     "whole": true
    }
@@ -505,7 +509,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 1.21,
     "say": "aayatuhoo",
     "whole": false
    },
@@ -513,8 +517,8 @@
     "letters": [
      1
     ],
-    "start": 0.5,
-    "end": 1.0,
+    "start": 1.21,
+    "end": 2.42,
     "say": "aayatuhoo",
     "whole": false
    },
@@ -522,8 +526,8 @@
     "letters": [
      2
     ],
-    "start": 1.0,
-    "end": 1.5,
+    "start": 2.42,
+    "end": 3.62,
     "say": "aayatuhoo",
     "whole": false
    },
@@ -531,8 +535,8 @@
     "letters": [
      3
     ],
-    "start": 1.5,
-    "end": 2.0,
+    "start": 3.62,
+    "end": 4.83,
     "say": "aayatuhoo",
     "whole": false
    },
@@ -540,8 +544,8 @@
     "letters": [
      4
     ],
-    "start": 2.0,
-    "end": 2.5,
+    "start": 4.83,
+    "end": 6.04,
     "say": "aayatuhoo",
     "whole": true
    }
@@ -552,7 +556,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.24,
+    "end": 1.56,
     "say": "qariynuhoo",
     "whole": false
    },
@@ -560,8 +564,8 @@
     "letters": [
      1
     ],
-    "start": 5.24,
-    "end": 10.49,
+    "start": 1.56,
+    "end": 3.11,
     "say": "qariynuhoo",
     "whole": false
    },
@@ -569,8 +573,8 @@
     "letters": [
      2
     ],
-    "start": 10.49,
-    "end": 15.73,
+    "start": 3.11,
+    "end": 4.67,
     "say": "qariynuhoo",
     "whole": false
    },
@@ -578,8 +582,8 @@
     "letters": [
      3
     ],
-    "start": 15.73,
-    "end": 20.98,
+    "start": 4.67,
+    "end": 6.22,
     "say": "qariynuhoo",
     "whole": false
    },
@@ -587,8 +591,8 @@
     "letters": [
      4
     ],
-    "start": 20.98,
-    "end": 26.22,
+    "start": 6.22,
+    "end": 7.78,
     "say": "qariynuhoo",
     "whole": true
    }
@@ -599,7 +603,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.86,
+    "end": 4.77,
     "say": "warisahoo",
     "whole": false
    },
@@ -607,8 +611,8 @@
     "letters": [
      1
     ],
-    "start": 4.86,
-    "end": 9.72,
+    "start": 4.77,
+    "end": 9.54,
     "say": "warisahoo",
     "whole": false
    },
@@ -616,8 +620,8 @@
     "letters": [
      2
     ],
-    "start": 9.72,
-    "end": 14.58,
+    "start": 9.54,
+    "end": 14.3,
     "say": "warisahoo",
     "whole": false
    },
@@ -625,8 +629,8 @@
     "letters": [
      3
     ],
-    "start": 14.58,
-    "end": 19.44,
+    "start": 14.3,
+    "end": 19.07,
     "say": "warisahoo",
     "whole": true
    }
@@ -637,7 +641,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.51,
+    "end": 0.44,
     "say": "jaaalahoo",
     "whole": false
    },
@@ -645,8 +649,8 @@
     "letters": [
      1
     ],
-    "start": 1.51,
-    "end": 3.02,
+    "start": 0.44,
+    "end": 0.88,
     "say": "jaaalahoo",
     "whole": false
    },
@@ -654,8 +658,8 @@
     "letters": [
      2
     ],
-    "start": 3.02,
-    "end": 4.53,
+    "start": 0.88,
+    "end": 1.31,
     "say": "jaaalahoo",
     "whole": false
    },
@@ -663,8 +667,8 @@
     "letters": [
      3
     ],
-    "start": 4.53,
-    "end": 6.04,
+    "start": 1.31,
+    "end": 1.75,
     "say": "jaaalahoo",
     "whole": true
    }
@@ -675,7 +679,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.56,
+    "end": 1.61,
     "say": "junuwduhoo",
     "whole": false
    },
@@ -683,8 +687,8 @@
     "letters": [
      1
     ],
-    "start": 1.56,
-    "end": 3.11,
+    "start": 1.61,
+    "end": 3.23,
     "say": "junuwduhoo",
     "whole": false
    },
@@ -692,8 +696,8 @@
     "letters": [
      2
     ],
-    "start": 3.11,
-    "end": 4.67,
+    "start": 3.23,
+    "end": 4.84,
     "say": "junuwduhoo",
     "whole": false
    },
@@ -701,8 +705,8 @@
     "letters": [
      3
     ],
-    "start": 4.67,
-    "end": 6.22,
+    "start": 4.84,
+    "end": 6.46,
     "say": "junuwduhoo",
     "whole": false
    },
@@ -710,8 +714,8 @@
     "letters": [
      4
     ],
-    "start": 6.22,
-    "end": 7.78,
+    "start": 6.46,
+    "end": 8.07,
     "say": "junuwduhoo",
     "whole": true
    }
@@ -722,7 +726,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.81,
+    "end": 2.56,
     "say": "kitabahoo",
     "whole": false
    },
@@ -730,8 +734,8 @@
     "letters": [
      1
     ],
-    "start": 3.81,
-    "end": 7.63,
+    "start": 2.56,
+    "end": 5.12,
     "say": "kitabahoo",
     "whole": false
    },
@@ -739,8 +743,8 @@
     "letters": [
      2
     ],
-    "start": 7.63,
-    "end": 11.44,
+    "start": 5.12,
+    "end": 7.69,
     "say": "kitabahoo",
     "whole": false
    },
@@ -748,8 +752,8 @@
     "letters": [
      3
     ],
-    "start": 11.44,
-    "end": 15.26,
+    "start": 7.69,
+    "end": 10.25,
     "say": "kitabahoo",
     "whole": false
    },
@@ -757,8 +761,8 @@
     "letters": [
      4
     ],
-    "start": 15.26,
-    "end": 19.07,
+    "start": 10.25,
+    "end": 12.81,
     "say": "kitabahoo",
     "whole": true
    }
@@ -769,7 +773,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.44,
+    "end": 1.57,
     "say": "malahoo",
     "whole": false
    },
@@ -777,8 +781,8 @@
     "letters": [
      1
     ],
-    "start": 0.44,
-    "end": 0.88,
+    "start": 1.57,
+    "end": 3.15,
     "say": "malahoo",
     "whole": false
    },
@@ -786,8 +790,8 @@
     "letters": [
      2
     ],
-    "start": 0.88,
-    "end": 1.31,
+    "start": 3.15,
+    "end": 4.72,
     "say": "malahoo",
     "whole": false
    },
@@ -795,8 +799,8 @@
     "letters": [
      3
     ],
-    "start": 1.31,
-    "end": 1.75,
+    "start": 4.72,
+    "end": 6.29,
     "say": "malahoo",
     "whole": true
    }
@@ -807,7 +811,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.02,
+    "end": 2.0,
     "say": "amatahoo",
     "whole": false
    },
@@ -815,8 +819,8 @@
     "letters": [
      1
     ],
-    "start": 2.02,
-    "end": 4.03,
+    "start": 2.0,
+    "end": 4.01,
     "say": "amatahoo",
     "whole": false
    },
@@ -824,8 +828,8 @@
     "letters": [
      2
     ],
-    "start": 4.03,
-    "end": 6.05,
+    "start": 4.01,
+    "end": 6.01,
     "say": "amatahoo",
     "whole": false
    },
@@ -833,8 +837,8 @@
     "letters": [
      3
     ],
-    "start": 6.05,
-    "end": 8.07,
+    "start": 6.01,
+    "end": 8.02,
     "say": "amatahoo",
     "whole": true
    }
@@ -845,7 +849,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.27,
+    "end": 3.43,
     "say": "maaahoo",
     "whole": false
    },
@@ -853,8 +857,8 @@
     "letters": [
      1
     ],
-    "start": 4.27,
-    "end": 8.54,
+    "start": 3.43,
+    "end": 6.86,
     "say": "maaahoo",
     "whole": false
    },
@@ -862,8 +866,8 @@
     "letters": [
      2
     ],
-    "start": 8.54,
-    "end": 12.81,
+    "start": 6.86,
+    "end": 10.29,
     "say": "maaahoo",
     "whole": true
    }
@@ -874,7 +878,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.05,
+    "end": 1.01,
     "say": "yuhawiruhoo",
     "whole": false
    },
@@ -882,8 +886,8 @@
     "letters": [
      1
     ],
-    "start": 1.05,
-    "end": 2.1,
+    "start": 1.01,
+    "end": 2.03,
     "say": "yuhawiruhoo",
     "whole": false
    },
@@ -891,8 +895,8 @@
     "letters": [
      2
     ],
-    "start": 2.1,
-    "end": 3.15,
+    "start": 2.03,
+    "end": 3.04,
     "say": "yuhawiruhoo",
     "whole": false
    },
@@ -900,8 +904,8 @@
     "letters": [
      3
     ],
-    "start": 3.15,
-    "end": 4.19,
+    "start": 3.04,
+    "end": 4.06,
     "say": "yuhawiruhoo",
     "whole": false
    },
@@ -909,8 +913,8 @@
     "letters": [
      4
     ],
-    "start": 4.19,
-    "end": 5.24,
+    "start": 4.06,
+    "end": 5.07,
     "say": "yuhawiruhoo",
     "whole": false
    },
@@ -918,8 +922,8 @@
     "letters": [
      5
     ],
-    "start": 5.24,
-    "end": 6.29,
+    "start": 5.07,
+    "end": 6.09,
     "say": "yuhawiruhoo",
     "whole": true
    }
@@ -930,7 +934,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.6,
+    "end": 5.11,
     "say": "tanaluhoo",
     "whole": false
    },
@@ -938,8 +942,8 @@
     "letters": [
      1
     ],
-    "start": 1.6,
-    "end": 3.21,
+    "start": 5.11,
+    "end": 10.22,
     "say": "tanaluhoo",
     "whole": false
    },
@@ -947,8 +951,8 @@
     "letters": [
      2
     ],
-    "start": 3.21,
-    "end": 4.81,
+    "start": 10.22,
+    "end": 15.32,
     "say": "tanaluhoo",
     "whole": false
    },
@@ -956,8 +960,8 @@
     "letters": [
      3
     ],
-    "start": 4.81,
-    "end": 6.42,
+    "start": 15.32,
+    "end": 20.43,
     "say": "tanaluhoo",
     "whole": false
    },
@@ -965,8 +969,8 @@
     "letters": [
      4
     ],
-    "start": 6.42,
-    "end": 8.02,
+    "start": 20.43,
+    "end": 25.54,
     "say": "tanaluhoo",
     "whole": true
    }
@@ -977,7 +981,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.57,
+    "end": 1.75,
     "say": "khatmuhoo",
     "whole": false
    },
@@ -985,8 +989,8 @@
     "letters": [
      1
     ],
-    "start": 2.57,
-    "end": 5.15,
+    "start": 1.75,
+    "end": 3.5,
     "say": "khatmuhoo",
     "whole": false
    },
@@ -994,8 +998,8 @@
     "letters": [
      2
     ],
-    "start": 5.15,
-    "end": 7.72,
+    "start": 3.5,
+    "end": 5.25,
     "say": "khatmuhoo",
     "whole": false
    },
@@ -1003,8 +1007,8 @@
     "letters": [
      3
     ],
-    "start": 7.72,
-    "end": 10.29,
+    "start": 5.25,
+    "end": 7.0,
     "say": "khatmuhoo",
     "whole": true
    }
@@ -1015,7 +1019,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.22,
+    "end": 0.17,
     "say": "sanasimuhoo",
     "whole": false
    },
@@ -1023,8 +1027,8 @@
     "letters": [
      1
     ],
-    "start": 1.22,
-    "end": 2.44,
+    "start": 0.17,
+    "end": 0.34,
     "say": "sanasimuhoo",
     "whole": false
    },
@@ -1032,8 +1036,8 @@
     "letters": [
      2
     ],
-    "start": 2.44,
-    "end": 3.65,
+    "start": 0.34,
+    "end": 0.5,
     "say": "sanasimuhoo",
     "whole": false
    },
@@ -1041,8 +1045,8 @@
     "letters": [
      3
     ],
-    "start": 3.65,
-    "end": 4.87,
+    "start": 0.5,
+    "end": 0.67,
     "say": "sanasimuhoo",
     "whole": false
    },
@@ -1050,8 +1054,8 @@
     "letters": [
      4
     ],
-    "start": 4.87,
-    "end": 6.09,
+    "start": 0.67,
+    "end": 0.84,
     "say": "sanasimuhoo",
     "whole": true
    }
@@ -1062,7 +1066,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.11,
+    "end": 3.58,
     "say": "mizajuhoo",
     "whole": false
    },
@@ -1070,8 +1074,8 @@
     "letters": [
      1
     ],
-    "start": 5.11,
-    "end": 10.22,
+    "start": 3.58,
+    "end": 7.16,
     "say": "mizajuhoo",
     "whole": false
    },
@@ -1079,8 +1083,8 @@
     "letters": [
      2
     ],
-    "start": 10.22,
-    "end": 15.32,
+    "start": 7.16,
+    "end": 10.74,
     "say": "mizajuhoo",
     "whole": false
    },
@@ -1088,8 +1092,8 @@
     "letters": [
      3
     ],
-    "start": 15.32,
-    "end": 20.43,
+    "start": 10.74,
+    "end": 14.32,
     "say": "mizajuhoo",
     "whole": false
    },
@@ -1097,8 +1101,8 @@
     "letters": [
      4
     ],
-    "start": 20.43,
-    "end": 25.54,
+    "start": 14.32,
+    "end": 17.9,
     "say": "mizajuhoo",
     "whole": true
    }
@@ -1109,7 +1113,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.79,
+    "end": 1.49,
     "say": "jawazahoo",
     "whole": false
    },
@@ -1117,8 +1121,8 @@
     "letters": [
      1
     ],
-    "start": 1.79,
-    "end": 3.58,
+    "start": 1.49,
+    "end": 2.98,
     "say": "jawazahoo",
     "whole": false
    },
@@ -1126,8 +1130,8 @@
     "letters": [
      2
     ],
-    "start": 3.58,
-    "end": 5.37,
+    "start": 2.98,
+    "end": 4.46,
     "say": "jawazahoo",
     "whole": false
    },
@@ -1135,8 +1139,8 @@
     "letters": [
      3
     ],
-    "start": 5.37,
-    "end": 7.16,
+    "start": 4.46,
+    "end": 5.95,
     "say": "jawazahoo",
     "whole": false
    },
@@ -1144,8 +1148,8 @@
     "letters": [
      4
     ],
-    "start": 7.16,
-    "end": 8.95,
+    "start": 5.95,
+    "end": 7.44,
     "say": "jawazahoo",
     "whole": true
    }
@@ -1156,7 +1160,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.47,
+    "end": 6.95,
     "say": "waladuhoo",
     "whole": false
    },
@@ -1164,8 +1168,8 @@
     "letters": [
      1
     ],
-    "start": 4.47,
-    "end": 8.95,
+    "start": 6.95,
+    "end": 13.9,
     "say": "waladuhoo",
     "whole": false
    },
@@ -1173,8 +1177,8 @@
     "letters": [
      2
     ],
-    "start": 8.95,
-    "end": 13.42,
+    "start": 13.9,
+    "end": 20.85,
     "say": "waladuhoo",
     "whole": false
    },
@@ -1182,8 +1186,8 @@
     "letters": [
      3
     ],
-    "start": 13.42,
-    "end": 17.9,
+    "start": 20.85,
+    "end": 27.8,
     "say": "waladuhoo",
     "whole": true
    }
@@ -1194,7 +1198,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.49,
+    "end": 4.51,
     "say": "tadrakahoo",
     "whole": false
    },
@@ -1202,8 +1206,8 @@
     "letters": [
      1
     ],
-    "start": 1.49,
-    "end": 2.98,
+    "start": 4.51,
+    "end": 9.02,
     "say": "tadrakahoo",
     "whole": false
    },
@@ -1211,8 +1215,8 @@
     "letters": [
      2
     ],
-    "start": 2.98,
-    "end": 4.46,
+    "start": 9.02,
+    "end": 13.53,
     "say": "tadrakahoo",
     "whole": false
    },
@@ -1220,8 +1224,8 @@
     "letters": [
      3
     ],
-    "start": 4.46,
-    "end": 5.95,
+    "start": 13.53,
+    "end": 18.04,
     "say": "tadrakahoo",
     "whole": false
    },
@@ -1229,8 +1233,8 @@
     "letters": [
      4
     ],
-    "start": 5.95,
-    "end": 7.44,
+    "start": 18.04,
+    "end": 22.55,
     "say": "tadrakahoo",
     "whole": true
    }
@@ -1241,7 +1245,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.97,
+    "end": 1.8,
     "say": "fayuzaaifahoo",
     "whole": false
    },
@@ -1249,8 +1253,8 @@
     "letters": [
      1
     ],
-    "start": 3.97,
-    "end": 7.94,
+    "start": 1.8,
+    "end": 3.6,
     "say": "fayuzaaifahoo",
     "whole": false
    },
@@ -1258,8 +1262,8 @@
     "letters": [
      2
     ],
-    "start": 7.94,
-    "end": 11.91,
+    "start": 3.6,
+    "end": 5.4,
     "say": "fayuzaaifahoo",
     "whole": false
    },
@@ -1267,8 +1271,8 @@
     "letters": [
      3
     ],
-    "start": 11.91,
-    "end": 15.89,
+    "start": 5.4,
+    "end": 7.19,
     "say": "fayuzaaifahoo",
     "whole": false
    },
@@ -1276,8 +1280,8 @@
     "letters": [
      4
     ],
-    "start": 15.89,
-    "end": 19.86,
+    "start": 7.19,
+    "end": 8.99,
     "say": "fayuzaaifahoo",
     "whole": false
    },
@@ -1285,8 +1289,8 @@
     "letters": [
      5
     ],
-    "start": 19.86,
-    "end": 23.83,
+    "start": 8.99,
+    "end": 10.79,
     "say": "fayuzaaifahoo",
     "whole": false
    },
@@ -1294,8 +1298,8 @@
     "letters": [
      6
     ],
-    "start": 23.83,
-    "end": 27.8,
+    "start": 10.79,
+    "end": 12.59,
     "say": "fayuzaaifahoo",
     "whole": true
    }
@@ -1306,7 +1310,7 @@
      0
     ],
     "start": 0.0,
-    "end": 7.25,
+    "end": 0.2,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -1314,8 +1318,8 @@
     "letters": [
      1
     ],
-    "start": 7.25,
-    "end": 14.5,
+    "start": 0.2,
+    "end": 0.41,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -1323,8 +1327,8 @@
     "letters": [
      2
     ],
-    "start": 14.5,
-    "end": 21.74,
+    "start": 0.41,
+    "end": 0.61,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -1332,8 +1336,8 @@
     "letters": [
      3
     ],
-    "start": 21.74,
-    "end": 28.99,
+    "start": 0.61,
+    "end": 0.82,
     "say": "rasuwluhoo",
     "whole": false
    },
@@ -1341,8 +1345,8 @@
     "letters": [
      4
     ],
-    "start": 28.99,
-    "end": 36.24,
+    "start": 0.82,
+    "end": 1.02,
     "say": "rasuwluhoo",
     "whole": true
    }
@@ -1353,7 +1357,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.5,
+    "end": 1.15,
     "say": "faaqamahoo",
     "whole": false
    },
@@ -1361,8 +1365,8 @@
     "letters": [
      1
     ],
-    "start": 1.5,
-    "end": 2.99,
+    "start": 1.15,
+    "end": 2.29,
     "say": "faaqamahoo",
     "whole": false
    },
@@ -1370,8 +1374,8 @@
     "letters": [
      2
     ],
-    "start": 2.99,
-    "end": 4.49,
+    "start": 2.29,
+    "end": 3.44,
     "say": "faaqamahoo",
     "whole": false
    },
@@ -1379,8 +1383,8 @@
     "letters": [
      3
     ],
-    "start": 4.49,
-    "end": 5.99,
+    "start": 3.44,
+    "end": 4.58,
     "say": "faaqamahoo",
     "whole": false
    },
@@ -1388,8 +1392,8 @@
     "letters": [
      4
     ],
-    "start": 5.99,
-    "end": 7.48,
+    "start": 4.58,
+    "end": 5.72,
     "say": "faaqamahoo",
     "whole": false
    },
@@ -1397,8 +1401,8 @@
     "letters": [
      5
     ],
-    "start": 7.48,
-    "end": 8.98,
+    "start": 5.72,
+    "end": 6.87,
     "say": "faaqamahoo",
     "whole": true
    }

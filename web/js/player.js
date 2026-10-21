@@ -17,6 +17,8 @@
   var currentItem = null;
   var isPlaying = false;
   var isPagePlaying = false;
+  var isRulePlaying = false;
+  var currentRuleKey = null;
   var pageItems = [];
   var pageItemIndex = -1;
   var pageDelayTimer = null;
@@ -24,6 +26,79 @@
 
   var onStateChangeCallbacks = [];
   var onProgressCallbacks = [];
+
+  function hasRule(key) {
+    if (!key) return false;
+    var rules = window.QAIDA_RULES || {};
+    return !!rules[key];
+  }
+
+  function playRule(key, onEndedCallback) {
+    if (!key) return;
+    var keepPagePlaying = isPagePlaying;
+    stop();
+    if (keepPagePlaying) {
+      isPagePlaying = true;
+    }
+
+    isRulePlaying = true;
+    isPlaying = true;
+    currentRuleKey = key;
+
+    var ruleCard = document.getElementById('ruleCard');
+    if (ruleCard) {
+      ruleCard.classList.add('playing');
+    }
+
+    var bigW = document.getElementById('bigW');
+    var nowSay = document.getElementById('nowSay');
+    var stepsEl = document.getElementById('stepsContainer');
+
+    if (bigW) {
+      bigW.className = 'big ar hw';
+      bigW.innerHTML = '<span class="L" style="color:var(--accent);font-size:1.6rem">قاعدہ / ہدایت</span>';
+    }
+    if (nowSay) {
+      nowSay.textContent = 'Qayda sun rahe hain...';
+    }
+    if (stepsEl) {
+      stepsEl.innerHTML = '<span>🔊 Qayda / Rule</span>';
+    }
+
+    audio.src = 'audio/' + key + '/rule.mp3';
+    setSpeed(SPEEDS[speedIndex]);
+
+    audio.onended = function() {
+      if (ruleCard) ruleCard.classList.remove('playing');
+      isRulePlaying = false;
+      currentRuleKey = null;
+      if (typeof onEndedCallback === 'function') {
+        onEndedCallback();
+      } else {
+        isPlaying = false;
+        notifyState();
+      }
+    };
+
+    audio.onerror = function() {
+      if (ruleCard) ruleCard.classList.remove('playing');
+      isRulePlaying = false;
+      currentRuleKey = null;
+      isPlaying = false;
+      notifyState();
+      if (typeof onEndedCallback === 'function') {
+        onEndedCallback();
+      }
+    };
+
+    var p = audio.play();
+    if (p !== undefined) {
+      p.catch(function(err) {
+        console.warn('Rule play error:', err);
+      });
+    }
+    notifyState();
+  }
 
   function setSpeed(spd) {
     if (audio) {
@@ -50,7 +125,7 @@
 
   function hasAudio(item, mode) {
     if (!item || !item.a) return false;
-    var trackInfo = item.a[mode || 'hijje'] || item.a['rawan'];
+    var trackInfo = (item.a && item.a[mode]) || (item.a && (item.a['rawan'] || item.a['hijje']));
     if (!trackInfo) return false;
     var key = trackInfo[0];
     var idx = trackInfo[1];
@@ -61,7 +136,7 @@
 
   function getAudioUrl(item, mode) {
     if (!item || !item.a) return null;
-    var trackInfo = item.a[mode || 'hijje'] || item.a['rawan'];
+    var trackInfo = (item.a && item.a[mode]) || (item.a && (item.a['rawan'] || item.a['hijje']));
     if (!trackInfo) return null;
     return 'audio/' + trackInfo[0] + '/' + trackInfo[1] + '.mp3';
   }
@@ -74,6 +149,12 @@
     if (animFrameId) {
       cancelAnimationFrame(animFrameId);
       animFrameId = null;
+    }
+    if (isRulePlaying) {
+      isRulePlaying = false;
+      currentRuleKey = null;
+      var ruleCard = document.getElementById('ruleCard');
+      if (ruleCard) ruleCard.classList.remove('playing');
     }
     try {
       audio.pause();
@@ -309,7 +390,7 @@
     notifyState();
   }
 
-  function playPage(items, mode, onComplete) {
+  function playPage(items, mode, onComplete, ruleKey) {
     stop();
     if (!items || !items.length) return;
 
@@ -350,15 +431,24 @@
       });
     }
 
+    if (ruleKey && hasRule(ruleKey)) {
+      playRule(ruleKey, function() {
+        if (!isPagePlaying) return;
+        pageDelayTimer = setTimeout(nextItem, 600);
+      });
+      notifyState();
+      return;
+    }
+
     nextItem();
     notifyState();
   }
 
-  function togglePlayPage(items, mode, onComplete) {
-    if (isPagePlaying) {
+  function togglePlayPage(items, mode, onComplete, ruleKey) {
+    if (isPagePlaying || isRulePlaying) {
       stop();
     } else {
-      playPage(items, mode, onComplete);
+      playPage(items, mode, onComplete, ruleKey);
     }
   }
 
@@ -368,6 +458,7 @@
         onStateChangeCallbacks[i]({
           isPlaying: isPlaying,
           isPagePlaying: isPagePlaying,
+          isRulePlaying: isRulePlaying,
           speed: SPEEDS[speedIndex],
           loopMode: LOOP_MODES[loopModeIndex]
         });
@@ -390,6 +481,8 @@
 
   window.QaidaPlayer = {
     playItem: playItem,
+    playRule: playRule,
+    hasRule: hasRule,
     playPage: playPage,
     togglePlayPage: togglePlayPage,
     stop: stop,
@@ -400,6 +493,7 @@
     getLoopMode: function() { return LOOP_MODES[loopModeIndex]; },
     isPlaying: function() { return isPlaying; },
     isPagePlaying: function() { return isPagePlaying; },
+    isRulePlaying: function() { return isRulePlaying; },
     onStateChange: function(fn) { onStateChangeCallbacks.push(fn); },
     onProgress: function(fn) { onProgressCallbacks.push(fn); }
   };

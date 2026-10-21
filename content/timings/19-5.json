@@ -1,9 +1,13 @@
 {
  "key": "19-5",
- "auto": true,
+ "auto": false,
+ "rule": [
+  0.81,
+  62.77
+ ],
  "segments": [
   [
-   0.81,
+   63.43,
    158.67
   ],
   [
@@ -42,7 +46,7 @@
      0
     ],
     "start": 0.0,
-    "end": 39.46,
+    "end": 23.81,
     "say": "khasatan",
     "whole": false
    },
@@ -50,8 +54,8 @@
     "letters": [
      1
     ],
-    "start": 39.46,
-    "end": 78.93,
+    "start": 23.81,
+    "end": 47.62,
     "say": "khasatan",
     "whole": false
    },
@@ -59,8 +63,8 @@
     "letters": [
      2
     ],
-    "start": 78.93,
-    "end": 118.39,
+    "start": 47.62,
+    "end": 71.43,
     "say": "khasatan",
     "whole": false
    },
@@ -68,8 +72,8 @@
     "letters": [
      3
     ],
-    "start": 118.39,
-    "end": 157.86,
+    "start": 71.43,
+    "end": 95.24,
     "say": "khasatan",
     "whole": true
    }
@@ -89,7 +93,7 @@
      1
     ],
     "start": 4.13,
-    "end": 8.25,
+    "end": 8.26,
     "say": "kafatan",
     "whole": false
    },
@@ -97,7 +101,7 @@
     "letters": [
      2
     ],
-    "start": 8.25,
+    "start": 8.26,
     "end": 12.38,
     "say": "kafatan",
     "whole": false
@@ -127,7 +131,7 @@
      1
     ],
     "start": 2.28,
-    "end": 4.56,
+    "end": 4.57,
     "say": "muzarin",
     "whole": false
    },
@@ -135,7 +139,7 @@
     "letters": [
      2
     ],
-    "start": 4.56,
+    "start": 4.57,
     "end": 6.85,
     "say": "muzarin",
     "whole": false
@@ -174,7 +178,7 @@
      2
     ],
     "start": 5.82,
-    "end": 8.74,
+    "end": 8.73,
     "say": "alhaqatu",
     "whole": false
    },
@@ -182,7 +186,7 @@
     "letters": [
      3
     ],
-    "start": 8.74,
+    "start": 8.73,
     "end": 11.65,
     "say": "alhaqatu",
     "whole": false

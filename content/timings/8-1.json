@@ -1,33 +1,21 @@
 {
  "key": "8-1",
  "auto": false,
+ "rule": [
+  0.47,
+  68.91
+ ],
  "segments": [
   [
-   0.47,
-   43.75
+   69.7,
+   74.32
   ],
   [
-   45.44,
-   49.89
+   75.39,
+   77.94
   ],
   [
-   51.02,
-   51.32
-  ],
-  [
-   52.87,
-   55.64
-  ],
-  [
-   56.85,
-   59.16
-  ],
-  [
-   60.31,
-   61.34
-  ],
-  [
-   62.44,
+   79.02,
    88.77
   ],
   [
@@ -60,10 +48,22 @@
   ],
   [
    139.39,
+   141.98
+  ],
+  [
+   143.04,
    144.15
   ],
   [
    145.24,
+   151.92
+  ],
+  [
+   152.98,
+   154.09
+  ],
+  [
+   155.15,
    159.8
   ],
   [
@@ -76,6 +76,10 @@
   ],
   [
    181.93,
+   188.29
+  ],
+  [
+   189.37,
    197.58
   ],
   [
@@ -90,15 +94,15 @@
      0
     ],
     "start": 0.0,
-    "end": 15.58,
+    "end": 1.66,
     "say": "qaaf pesh qu"
    },
    {
     "letters": [
      1
     ],
-    "start": 15.58,
-    "end": 31.16,
+    "start": 1.66,
+    "end": 3.33,
     "say": "laam jazm"
    },
    {
@@ -106,8 +110,8 @@
      0,
      1
     ],
-    "start": 31.16,
-    "end": 43.28,
+    "start": 3.33,
+    "end": 4.62,
     "say": "= qul",
     "whole": true
    }
@@ -118,15 +122,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.6,
+    "end": 0.92,
     "say": "haa pesh hu"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.6,
-    "end": 3.2,
+    "start": 0.92,
+    "end": 1.84,
     "say": "meem jazm"
    },
    {
@@ -134,8 +138,8 @@
      0,
      1
     ],
-    "start": 3.2,
-    "end": 4.45,
+    "start": 1.84,
+    "end": 2.55,
     "say": "= hum",
     "whole": true
    }
@@ -146,15 +150,15 @@
      0
     ],
     "start": 0.0,
-    "end": 0.18,
+    "end": 3.51,
     "say": "meem zer mi"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.18,
-    "end": 0.36,
+    "start": 3.51,
+    "end": 7.02,
     "say": "noon jazm"
    },
    {
@@ -162,8 +166,8 @@
      0,
      1
     ],
-    "start": 0.36,
-    "end": 0.5,
+    "start": 7.02,
+    "end": 9.75,
     "say": "= min",
     "whole": true
    }
@@ -174,15 +178,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.0,
+    "end": 6.31,
     "say": "te pesh tu"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.0,
-    "end": 1.99,
+    "start": 6.31,
+    "end": 12.63,
     "say": "be jazm"
    },
    {
@@ -190,8 +194,8 @@
      0,
      1
     ],
-    "start": 1.99,
-    "end": 2.77,
+    "start": 12.63,
+    "end": 17.54,
     "say": "= tub",
     "whole": true
    }
@@ -202,15 +206,15 @@
      0
     ],
     "start": 0.0,
-    "end": 0.83,
+    "end": 1.48,
     "say": "alif zabar a"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.83,
-    "end": 1.66,
+    "start": 1.48,
+    "end": 2.95,
     "say": "meem jazm"
    },
    {
@@ -218,8 +222,8 @@
      0,
      1
     ],
-    "start": 1.66,
-    "end": 2.31,
+    "start": 2.95,
+    "end": 4.1,
     "say": "= am",
     "whole": true
    }
@@ -230,15 +234,15 @@
      0
     ],
     "start": 0.0,
-    "end": 0.37,
+    "end": 0.35,
     "say": "meem zabar ma"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.37,
-    "end": 0.74,
+    "start": 0.35,
+    "end": 0.71,
     "say": "noon jazm"
    },
    {
@@ -246,8 +250,8 @@
      0,
      1
     ],
-    "start": 0.74,
-    "end": 1.03,
+    "start": 0.71,
+    "end": 0.98,
     "say": "= man",
     "whole": true
    }
@@ -258,15 +262,15 @@
      0
     ],
     "start": 0.0,
-    "end": 9.48,
+    "end": 0.87,
     "say": "haa zabar ha"
    },
    {
     "letters": [
      1
     ],
-    "start": 9.48,
-    "end": 18.96,
+    "start": 0.87,
+    "end": 1.75,
     "say": "laam jazm"
    },
    {
@@ -274,8 +278,8 @@
      0,
      1
     ],
-    "start": 18.96,
-    "end": 26.33,
+    "start": 1.75,
+    "end": 2.43,
     "say": "= hal",
     "whole": true
    }
@@ -286,15 +290,15 @@
      0
     ],
     "start": 0.0,
-    "end": 6.31,
+    "end": 1.06,
     "say": "khaa pesh khu"
    },
    {
     "letters": [
      1
     ],
-    "start": 6.31,
-    "end": 12.63,
+    "start": 1.06,
+    "end": 2.12,
     "say": "zaal jazm"
    },
    {
@@ -302,8 +306,8 @@
      0,
      1
     ],
-    "start": 12.63,
-    "end": 17.54,
+    "start": 2.12,
+    "end": 2.94,
     "say": "= khuz",
     "whole": true
    }
@@ -314,15 +318,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.48,
+    "end": 1.56,
     "say": "daal zabar da"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.48,
-    "end": 2.95,
+    "start": 1.56,
+    "end": 3.11,
     "say": "ain jazm"
    },
    {
@@ -330,8 +334,8 @@
      0,
      1
     ],
-    "start": 2.95,
-    "end": 4.1,
+    "start": 3.11,
+    "end": 4.32,
     "say": "= daa",
     "whole": true
    }
@@ -342,15 +346,15 @@
      0
     ],
     "start": 0.0,
-    "end": 0.35,
+    "end": 3.17,
     "say": "alif zer i"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.35,
-    "end": 0.71,
+    "start": 3.17,
+    "end": 6.34,
     "say": "meem jazm"
    },
    {
@@ -358,8 +362,8 @@
      0,
      1
     ],
-    "start": 0.71,
-    "end": 0.98,
+    "start": 6.34,
+    "end": 8.81,
     "say": "= im",
     "whole": true
    }
@@ -370,15 +374,15 @@
      0
     ],
     "start": 0.0,
-    "end": 0.87,
+    "end": 0.93,
     "say": "alif zabar a"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.87,
-    "end": 1.75,
+    "start": 0.93,
+    "end": 1.86,
     "say": "noon jazm"
    },
    {
@@ -386,8 +390,8 @@
      0,
      1
     ],
-    "start": 1.75,
-    "end": 2.43,
+    "start": 1.86,
+    "end": 2.59,
     "say": "= an",
     "whole": true
    }
@@ -398,15 +402,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.06,
+    "end": 0.4,
     "say": "ain zabar aa"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.06,
-    "end": 2.12,
+    "start": 0.4,
+    "end": 0.8,
     "say": "noon jazm"
    },
    {
@@ -414,8 +418,8 @@
      0,
      1
     ],
-    "start": 2.12,
-    "end": 2.94,
+    "start": 0.8,
+    "end": 1.11,
     "say": "= aan",
     "whole": true
    }
@@ -426,15 +430,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.56,
+    "end": 2.4,
     "say": "laam zabar la"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.56,
-    "end": 3.11,
+    "start": 2.4,
+    "end": 4.81,
     "say": "waao jazm"
    },
    {
@@ -442,8 +446,8 @@
      0,
      1
     ],
-    "start": 3.11,
-    "end": 4.32,
+    "start": 4.81,
+    "end": 6.68,
     "say": "= law",
     "whole": true
    }
@@ -454,15 +458,15 @@
      0
     ],
     "start": 0.0,
-    "end": 3.17,
+    "end": 0.4,
     "say": "laam zabar la"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.17,
-    "end": 6.34,
+    "start": 0.4,
+    "end": 0.8,
     "say": "noon jazm"
    },
    {
@@ -470,8 +474,8 @@
      0,
      1
     ],
-    "start": 6.34,
-    "end": 8.81,
+    "start": 0.8,
+    "end": 1.11,
     "say": "= lan",
     "whole": true
    }
@@ -482,15 +486,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.71,
+    "end": 1.67,
     "say": "laam zabar la"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.71,
-    "end": 3.43,
+    "start": 1.67,
+    "end": 3.35,
     "say": "meem jazm"
    },
    {
@@ -498,8 +502,8 @@
      0,
      1
     ],
-    "start": 3.43,
-    "end": 4.76,
+    "start": 3.35,
+    "end": 4.65,
     "say": "= lam",
     "whole": true
    }
@@ -510,15 +514,15 @@
      0
     ],
     "start": 0.0,
-    "end": 5.24,
+    "end": 1.61,
     "say": "kaaf zabar ka"
    },
    {
     "letters": [
      1
     ],
-    "start": 5.24,
-    "end": 10.48,
+    "start": 1.61,
+    "end": 3.22,
     "say": "meem jazm"
    },
    {
@@ -526,8 +530,8 @@
      0,
      1
     ],
-    "start": 10.48,
-    "end": 14.56,
+    "start": 3.22,
+    "end": 4.47,
     "say": "= kam",
     "whole": true
    }
@@ -538,15 +542,15 @@
      0
     ],
     "start": 0.0,
-    "end": 1.61,
+    "end": 5.0,
     "say": "alif zer i"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.61,
-    "end": 3.22,
+    "start": 5.0,
+    "end": 10.0,
     "say": "noon jazm"
    },
    {
@@ -554,8 +558,8 @@
      0,
      1
     ],
-    "start": 3.22,
-    "end": 4.47,
+    "start": 10.0,
+    "end": 13.89,
     "say": "= in",
     "whole": true
    }
@@ -566,15 +570,15 @@
      0
     ],
     "start": 0.0,
-    "end": 5.0,
+    "end": 2.29,
     "say": "qaaf zabar qa"
    },
    {
     "letters": [
      1
     ],
-    "start": 5.0,
-    "end": 10.0,
+    "start": 2.29,
+    "end": 4.58,
     "say": "daal jazm"
    },
    {
@@ -582,8 +586,8 @@
      0,
      1
     ],
-    "start": 10.0,
-    "end": 13.89,
+    "start": 4.58,
+    "end": 6.36,
     "say": "= qad",
     "whole": true
    }
@@ -594,15 +598,15 @@
      0
     ],
     "start": 0.0,
-    "end": 5.63,
+    "end": 2.96,
     "say": "qaaf pesh qu"
    },
    {
     "letters": [
      1
     ],
-    "start": 5.63,
-    "end": 11.27,
+    "start": 2.96,
+    "end": 5.91,
     "say": "meem jazm"
    },
    {
@@ -610,8 +614,8 @@
      0,
      1
     ],
-    "start": 11.27,
-    "end": 15.65,
+    "start": 5.91,
+    "end": 8.21,
     "say": "= qum",
     "whole": true
    }

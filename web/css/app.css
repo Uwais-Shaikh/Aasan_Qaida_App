@@ -215,10 +215,24 @@ html, body {
 .cards {
   flex: 1;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  grid-template-rows: repeat(2, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(9, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 16px;
   min-height: 0;
+}
+
+@media (max-width: 1400px) {
+  .cards {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: auto;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .card {
@@ -231,28 +245,29 @@ html, body {
   position: relative;
   cursor: pointer;
   outline: none;
-  padding: 16px 12px;
+  padding: 10px 8px;
   transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
-  min-height: 150px;
+  min-height: 120px;
 }
 
 .card .ar {
-  font-size: 72px;
-  line-height: 1.15;
+  font-size: 64px;
+  line-height: 1.2;
   white-space: nowrap;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .card .n {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
   opacity: 0.9;
 }
 
 .card .t {
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 700;
   text-align: center;
+  line-height: 1.15;
 }
 
 .card.focus, .card:focus-visible {
@@ -288,23 +303,33 @@ html, body {
 
 /* Left sidebar */
 .side {
-  width: 380px;
+  width: 440px;
   background: var(--sand);
-  padding: 24px;
+  padding: 24px 28px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
   font-size: 20px;
-  line-height: 1.45;
+  line-height: 1.42;
   color: #633806;
   flex: none;
+  overflow: hidden;
+}
+
+.side-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
   overflow-y: auto;
+  min-height: 0;
 }
 
 .side h3 {
-  margin: 0;
-  font-size: 28px;
+  margin: 4px 0 0;
+  font-size: 1.3em;
   color: #993C1D;
+  line-height: 1.2;
   font-weight: 700;
 }
 
@@ -313,6 +338,64 @@ html, body {
   flex-direction: column;
   gap: 10px;
   font-size: 19px;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* Rule / Qayda audio card in sidebar */
+.rule-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 18px;
+  border: 2px solid rgba(239, 159, 39, 0.3);
+  box-shadow: 0 4px 12px rgba(99, 56, 6, 0.05);
+  transition: all 0.25s ease;
+}
+
+.rule-card.playing {
+  background: #fffcf2;
+  border-color: #ef9f27;
+  box-shadow: 0 0 20px rgba(239, 159, 39, 0.45);
+  animation: pulse-rule 1.6s infinite ease-in-out;
+}
+
+@keyframes pulse-rule {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.015); border-color: #d88915; }
+  100% { transform: scale(1); }
+}
+
+.btn-rule-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ef9f27;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font: 700 18px 'Ubu', sans-serif;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 8px rgba(239, 159, 39, 0.3);
+}
+
+.btn-rule-play:hover,
+.btn-rule-play:focus-visible {
+  background: #d88915;
+  transform: translateY(-2px);
+  outline: 3px solid #633806;
+}
+
+.rule-card.playing .btn-rule-play {
+  background: #c2410c;
+  box-shadow: 0 0 12px rgba(194, 65, 12, 0.4);
 }
 
 /* Now playing box */
@@ -390,14 +473,74 @@ html, body {
   scroll-behavior: smooth;
 }
 
+.boxes {
+  display: flex;
+  direction: rtl;
+  gap: 32px;
+  flex: none;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.box {
+  direction: ltr;
+  display: flex;
+  flex-direction: column;
+}
+
+.box .sec:after {
+  display: none;
+}
+
+.box .sec {
+  direction: ltr;
+  justify-content: flex-end;
+  font-size: 22px;
+  margin-top: 0;
+}
+
+.pills {
+  display: flex;
+  gap: 12px;
+  margin: 4px 0 12px;
+  flex: none;
+}
+
+.pills span {
+  background: #412402;
+  color: #FFF6E0;
+  border-radius: 999px;
+  padding: 6px 22px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.nt {
+  font-size: inherit;
+  line-height: 1.45;
+}
+
+.now-hint {
+  margin-top: auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 12px 14px;
+  text-align: center;
+  font-size: 19px;
+  color: #633806;
+  border: 2px dashed rgba(239, 159, 39, 0.45);
+}
+
 .sec {
-  font-size: 24px;
+  font-size: 26px;
   font-weight: 700;
   color: #993C1D;
   display: flex;
   align-items: center;
   gap: 14px;
   margin-top: 6px;
+  height: 48px;
+  flex: none;
 }
 
 .sec:after {

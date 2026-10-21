@@ -36,6 +36,14 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
         self.send_response(200)
         self.end_headers()
 
+    def do_GET(self):
+        if self.path in ("/", ""):
+            self.send_response(302)
+            self.send_header("Location", "/web/")
+            self.end_headers()
+            return
+        super().do_GET()
+
     def do_POST(self):
         if self.path == "/api/save-timings":
             content_length = int(self.headers.get("Content-Length", 0))
@@ -43,6 +51,7 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
             try:
                 data = json.loads(body)
                 key = data.get("key")
+                rule = data.get("rule", None)
                 segments = data.get("segments", [])
                 parts = data.get("parts", {})
 
@@ -56,6 +65,7 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                 out_data = {
                     "key": key,
                     "auto": False,
+                    "rule": rule,
                     "segments": segments,
                     "parts": parts
                 }
@@ -73,13 +83,14 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                     self.send_json(404, {"ok": False, "error": f"Recording for {key} not found"})
                     return
 
-                counts, timings, marker = split_audio.load_existing_data()
-                n, parts_out, marker_info = split_audio.process_track(key, rec_path, tracks, force_auto=False)
+                counts, rules, timings, marker = split_audio.load_existing_data()
+                n, parts_out, marker_info, has_rule = split_audio.process_track(key, rec_path, tracks, force_auto=False)
                 if n is not None:
                     counts[key] = n
+                    rules[key] = has_rule
                     timings[key] = parts_out
                     marker[key] = marker_info
-                    split_audio.save_data(counts, timings, marker)
+                    split_audio.save_data(counts, rules, timings, marker)
 
                 self.send_json(200, {
                     "ok": True,

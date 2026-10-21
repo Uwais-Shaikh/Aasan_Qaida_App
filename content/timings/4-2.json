@@ -1,9 +1,13 @@
 {
  "key": "4-2",
  "auto": false,
+ "rule": [
+  0.59,
+  26.33
+ ],
  "segments": [
   [
-   0.59,
+   27.12,
    63.92
   ],
   [
@@ -122,7 +126,7 @@
      0
     ],
     "start": 0.0,
-    "end": 31.66,
+    "end": 18.4,
     "say": "a",
     "whole": false
    },
@@ -130,8 +134,8 @@
     "letters": [
      1
     ],
-    "start": 31.66,
-    "end": 63.33,
+    "start": 18.4,
+    "end": 36.8,
     "say": "a",
     "whole": true
    }
@@ -262,7 +266,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.58,
+    "end": 0.57,
     "say": "da",
     "whole": false
    },
@@ -270,7 +274,7 @@
     "letters": [
      1
     ],
-    "start": 0.58,
+    "start": 0.57,
     "end": 1.15,
     "say": "da",
     "whole": true
@@ -322,7 +326,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.47,
+    "end": 2.46,
     "say": "za",
     "whole": false
    },
@@ -330,7 +334,7 @@
     "letters": [
      1
     ],
-    "start": 2.47,
+    "start": 2.46,
     "end": 4.93,
     "say": "za",
     "whole": true
@@ -482,7 +486,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.55,
+    "end": 0.56,
     "say": "gha",
     "whole": false
    },
@@ -490,7 +494,7 @@
     "letters": [
      1
     ],
-    "start": 0.55,
+    "start": 0.56,
     "end": 1.11,
     "say": "gha",
     "whole": true
@@ -562,7 +566,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.59,
+    "end": 0.58,
     "say": "la",
     "whole": false
    },
@@ -570,7 +574,7 @@
     "letters": [
      1
     ],
-    "start": 0.59,
+    "start": 0.58,
     "end": 1.17,
     "say": "la",
     "whole": true
@@ -642,7 +646,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.55,
+    "end": 0.56,
     "say": "ha",
     "whole": false
    },
@@ -650,7 +654,7 @@
     "letters": [
      1
     ],
-    "start": 0.55,
+    "start": 0.56,
     "end": 1.11,
     "say": "ha",
     "whole": true

@@ -1,9 +1,13 @@
 {
  "key": "13-3",
- "auto": true,
+ "auto": false,
+ "rule": [
+  0.11,
+  52.53
+ ],
  "segments": [
   [
-   0.11,
+   53.22,
    129.05
   ],
   [
@@ -58,63 +62,63 @@
      0
     ],
     "start": 0.0,
-    "end": 11.6,
+    "end": 6.82,
     "say": "alif zer i"
    },
    {
     "letters": [
      1
     ],
-    "start": 11.6,
-    "end": 23.21,
+    "start": 6.82,
+    "end": 13.65,
     "say": "laam zabar tashdeed la"
    },
    {
     "letters": [
      2
     ],
-    "start": 23.21,
-    "end": 34.81,
+    "start": 13.65,
+    "end": 20.47,
     "say": "alif"
    },
    {
     "letters": [
      3
     ],
-    "start": 34.81,
-    "end": 46.42,
+    "start": 20.47,
+    "end": 27.3,
     "say": "meem zabar ma"
    },
    {
     "letters": [
      4
     ],
-    "start": 46.42,
-    "end": 58.02,
+    "start": 27.3,
+    "end": 34.12,
     "say": "noon jazm"
    },
    {
     "letters": [
      5
     ],
-    "start": 58.02,
-    "end": 69.63,
+    "start": 34.12,
+    "end": 40.95,
     "say": "re zabar tashdeed ra"
    },
    {
     "letters": [
      6
     ],
-    "start": 69.63,
-    "end": 81.23,
+    "start": 40.95,
+    "end": 47.77,
     "say": "haa zer hi"
    },
    {
     "letters": [
      7
     ],
-    "start": 81.23,
-    "end": 92.84,
+    "start": 47.77,
+    "end": 54.6,
     "say": "meem zabar ma"
    },
    {
@@ -128,8 +132,8 @@
      6,
      7
     ],
-    "start": 92.84,
-    "end": 128.94,
+    "start": 54.6,
+    "end": 75.83,
     "say": "= ilamanrahima",
     "whole": true
    }

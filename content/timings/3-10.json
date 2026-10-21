@@ -1,15 +1,11 @@
 {
  "key": "3-10",
  "auto": false,
+ "rule": [
+  0.51,
+  66.54
+ ],
  "segments": [
-  [
-   0.51,
-   28.35
-  ],
-  [
-   29.19,
-   66.54
-  ],
   [
    68.49,
    73.96
@@ -40,6 +36,10 @@
   ],
   [
    83.88,
+   84.52
+  ],
+  [
+   85.23,
    85.86
   ],
   [
@@ -112,6 +112,10 @@
   ],
   [
    113.73,
+   114.42
+  ],
+  [
+   115.13,
    115.64
   ],
   [
@@ -126,7 +130,7 @@
      0
     ],
     "start": 0.0,
-    "end": 27.84,
+    "end": 5.47,
     "say": "alif pesh u",
     "whole": true
    }
@@ -137,7 +141,7 @@
      0
     ],
     "start": 0.0,
-    "end": 37.35,
+    "end": 0.5,
     "say": "be pesh bu",
     "whole": true
    }
@@ -148,7 +152,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.47,
+    "end": 0.64,
     "say": "te pesh tu",
     "whole": true
    }
@@ -170,7 +174,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.64,
+    "end": 0.5,
     "say": "jeem pesh ju",
     "whole": true
    }
@@ -181,7 +185,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 0.68,
     "say": "haa pesh hu",
     "whole": true
    }
@@ -192,7 +196,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 0.81,
     "say": "khaa pesh khu",
     "whole": true
    }
@@ -203,7 +207,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.68,
+    "end": 0.64,
     "say": "daal pesh du",
     "whole": true
    }
@@ -214,7 +218,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.81,
+    "end": 0.63,
     "say": "zaal pesh zu",
     "whole": true
    }
@@ -225,7 +229,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.98,
+    "end": 0.54,
     "say": "re pesh ru",
     "whole": true
    }
@@ -236,7 +240,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.54,
+    "end": 0.6,
     "say": "ze pesh zu",
     "whole": true
    }
@@ -247,7 +251,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.6,
+    "end": 0.74,
     "say": "seen pesh su",
     "whole": true
    }
@@ -258,7 +262,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.74,
+    "end": 0.76,
     "say": "sheen pesh shu",
     "whole": true
    }
@@ -269,7 +273,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.76,
+    "end": 0.81,
     "say": "suaad pesh su",
     "whole": true
    }
@@ -280,7 +284,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.81,
+    "end": 0.63,
     "say": "zuaad pesh zu",
     "whole": true
    }
@@ -291,7 +295,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.63,
+    "end": 0.62,
     "say": "toe pesh tu",
     "whole": true
    }
@@ -302,7 +306,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.62,
+    "end": 0.54,
     "say": "zoe pesh zu",
     "whole": true
    }
@@ -313,7 +317,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.54,
+    "end": 0.61,
     "say": "ain pesh au",
     "whole": true
    }
@@ -324,7 +328,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.61,
+    "end": 0.65,
     "say": "ghain pesh ghu",
     "whole": true
    }
@@ -335,7 +339,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.65,
+    "end": 0.67,
     "say": "fe pesh fu",
     "whole": true
    }
@@ -346,7 +350,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.67,
+    "end": 0.5,
     "say": "qaaf pesh qu",
     "whole": true
    }
@@ -357,7 +361,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 0.57,
     "say": "kaaf pesh ku",
     "whole": true
    }
@@ -368,7 +372,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.57,
+    "end": 0.5,
     "say": "laam pesh lu",
     "whole": true
    }
@@ -379,7 +383,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 0.62,
     "say": "meem pesh mu",
     "whole": true
    }
@@ -390,7 +394,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.62,
+    "end": 2.28,
     "say": "noon pesh nu",
     "whole": true
    }
@@ -401,7 +405,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.28,
+    "end": 0.5,
     "say": "waao pesh wu",
     "whole": true
    }
@@ -412,7 +416,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 0.69,
     "say": "haa pesh hu",
     "whole": true
    }
@@ -423,7 +427,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.91,
+    "end": 0.51,
     "say": "hamza pesh u",
     "whole": true
    }

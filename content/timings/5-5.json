@@ -1,21 +1,13 @@
 {
  "key": "5-5",
  "auto": false,
+ "rule": [
+  0.34,
+  69.09
+ ],
  "segments": [
   [
-   0.34,
-   31.6
-  ],
-  [
-   33.31,
-   60.84
-  ],
-  [
-   61.93,
-   67.11
-  ],
-  [
-   68.11,
+   70.02,
    73.06
   ],
   [
@@ -28,6 +20,10 @@
   ],
   [
    85.91,
+   86.88
+  ],
+  [
+   87.82,
    89.13
   ],
   [
@@ -100,6 +96,10 @@
   ],
   [
    173.37,
+   178.26
+  ],
+  [
+   179.2,
    182.28
   ],
   [
@@ -108,6 +108,10 @@
   ],
   [
    185.69,
+   187.01
+  ],
+  [
+   187.96,
    194.37
   ],
   [
@@ -122,7 +126,7 @@
      0
     ],
     "start": 0.0,
-    "end": 31.26,
+    "end": 3.04,
     "say": "alif khadi zer ee",
     "whole": true
    }
@@ -133,7 +137,7 @@
      0
     ],
     "start": 0.0,
-    "end": 27.53,
+    "end": 6.75,
     "say": "be khadi zer bee",
     "whole": true
    }
@@ -144,7 +148,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.18,
+    "end": 3.13,
     "say": "te khadi zer tee",
     "whole": true
    }
@@ -155,7 +159,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.95,
+    "end": 0.97,
     "say": "se khadi zer see",
     "whole": true
    }
@@ -166,7 +170,7 @@
      0
     ],
     "start": 0.0,
-    "end": 6.75,
+    "end": 1.31,
     "say": "jeem khadi zer jee",
     "whole": true
    }
@@ -177,7 +181,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.13,
+    "end": 0.96,
     "say": "haa khadi zer hee",
     "whole": true
    }
@@ -188,7 +192,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.22,
+    "end": 4.91,
     "say": "khaa khadi zer khee",
     "whole": true
    }
@@ -199,7 +203,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.96,
+    "end": 0.95,
     "say": "daal khadi zer dee",
     "whole": true
    }
@@ -210,7 +214,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.91,
+    "end": 3.14,
     "say": "zaal khadi zer zee",
     "whole": true
    }
@@ -221,7 +225,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.95,
+    "end": 0.97,
     "say": "re khadi zer ree",
     "whole": true
    }
@@ -232,7 +236,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.14,
+    "end": 2.97,
     "say": "ze khadi zer zee",
     "whole": true
    }
@@ -243,7 +247,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.97,
+    "end": 7.27,
     "say": "seen khadi zer see",
     "whole": true
    }
@@ -254,7 +258,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.97,
+    "end": 3.0,
     "say": "sheen khadi zer shee",
     "whole": true
    }
@@ -265,7 +269,7 @@
      0
     ],
     "start": 0.0,
-    "end": 7.27,
+    "end": 4.67,
     "say": "suaad khadi zer see",
     "whole": true
    }
@@ -276,7 +280,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.0,
+    "end": 4.95,
     "say": "zuaad khadi zer zee",
     "whole": true
    }
@@ -287,7 +291,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.67,
+    "end": 0.93,
     "say": "toe khadi zer tee",
     "whole": true
    }
@@ -298,7 +302,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.95,
+    "end": 5.0,
     "say": "zoe khadi zer zee",
     "whole": true
    }
@@ -309,7 +313,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.93,
+    "end": 3.09,
     "say": "ain khadi zer aee",
     "whole": true
    }
@@ -320,7 +324,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.0,
+    "end": 1.02,
     "say": "ghain khadi zer ghee",
     "whole": true
    }
@@ -331,7 +335,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.09,
+    "end": 2.99,
     "say": "fe khadi zer fee",
     "whole": true
    }
@@ -342,7 +346,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.02,
+    "end": 4.85,
     "say": "qaaf khadi zer qee",
     "whole": true
    }
@@ -353,7 +357,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.99,
+    "end": 12.23,
     "say": "kaaf khadi zer kee",
     "whole": true
    }
@@ -364,7 +368,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.85,
+    "end": 4.89,
     "say": "laam khadi zer lee",
     "whole": true
    }
@@ -375,7 +379,7 @@
      0
     ],
     "start": 0.0,
-    "end": 12.23,
+    "end": 3.08,
     "say": "meem khadi zer mee",
     "whole": true
    }
@@ -386,7 +390,7 @@
      0
     ],
     "start": 0.0,
-    "end": 8.91,
+    "end": 1.06,
     "say": "noon khadi zer nee",
     "whole": true
    }
@@ -397,7 +401,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.06,
+    "end": 1.32,
     "say": "waao khadi zer wee",
     "whole": true
    }
@@ -408,7 +412,7 @@
      0
     ],
     "start": 0.0,
-    "end": 8.68,
+    "end": 6.41,
     "say": "haa khadi zer hee",
     "whole": true
    }

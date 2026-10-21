@@ -1,25 +1,13 @@
 {
  "key": "4-9",
  "auto": false,
+ "rule": [
+  0.05,
+  69.72
+ ],
  "segments": [
   [
-   0.05,
-   50.08
-  ],
-  [
-   51.35,
-   56.38
-  ],
-  [
-   58.23,
-   58.95
-  ],
-  [
-   59.96,
-   64.06
-  ],
-  [
-   65.14,
+   70.26,
    71.2
   ],
   [
@@ -40,6 +28,14 @@
   ],
   [
    96.07,
+   110.32
+  ],
+  [
+   111.29,
+   112.33
+  ],
+  [
+   113.31,
    133.06
   ],
   [
@@ -88,6 +84,10 @@
   ],
   [
    191.32,
+   197.8
+  ],
+  [
+   198.78,
    212.86
   ],
   [
@@ -104,6 +104,10 @@
   ],
   [
    237.08,
+   250.89
+  ],
+  [
+   251.86,
    258.22
   ],
   [
@@ -122,7 +126,7 @@
      0
     ],
     "start": 0.0,
-    "end": 25.02,
+    "end": 0.47,
     "say": "iy",
     "whole": false
    },
@@ -130,8 +134,8 @@
     "letters": [
      1
     ],
-    "start": 25.02,
-    "end": 50.03,
+    "start": 0.47,
+    "end": 0.94,
     "say": "iy",
     "whole": true
    }
@@ -142,7 +146,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.52,
+    "end": 3.14,
     "say": "biy",
     "whole": false
    },
@@ -150,8 +154,8 @@
     "letters": [
      1
     ],
-    "start": 2.52,
-    "end": 5.03,
+    "start": 3.14,
+    "end": 6.28,
     "say": "biy",
     "whole": true
    }
@@ -162,7 +166,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.36,
+    "end": 3.19,
     "say": "tiy",
     "whole": false
    },
@@ -170,8 +174,8 @@
     "letters": [
      1
     ],
-    "start": 0.36,
-    "end": 0.72,
+    "start": 3.19,
+    "end": 6.39,
     "say": "tiy",
     "whole": true
    }
@@ -182,7 +186,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.05,
+    "end": 0.53,
     "say": "siy",
     "whole": false
    },
@@ -190,8 +194,8 @@
     "letters": [
      1
     ],
-    "start": 2.05,
-    "end": 4.1,
+    "start": 0.53,
+    "end": 1.05,
     "say": "siy",
     "whole": true
    }
@@ -202,7 +206,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.03,
+    "end": 2.44,
     "say": "jiy",
     "whole": false
    },
@@ -210,8 +214,8 @@
     "letters": [
      1
     ],
-    "start": 3.03,
-    "end": 6.06,
+    "start": 2.44,
+    "end": 4.87,
     "say": "jiy",
     "whole": true
    }
@@ -222,7 +226,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.14,
+    "end": 7.12,
     "say": "hiy",
     "whole": false
    },
@@ -230,8 +234,8 @@
     "letters": [
      1
     ],
-    "start": 3.14,
-    "end": 6.28,
+    "start": 7.12,
+    "end": 14.25,
     "say": "hiy",
     "whole": true
    }
@@ -242,7 +246,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.2,
+    "end": 0.52,
     "say": "khiy",
     "whole": false
    },
@@ -250,8 +254,8 @@
     "letters": [
      1
     ],
-    "start": 3.2,
-    "end": 6.39,
+    "start": 0.52,
+    "end": 1.04,
     "say": "khiy",
     "whole": true
    }
@@ -262,7 +266,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.52,
+    "end": 9.88,
     "say": "diy",
     "whole": false
    },
@@ -270,53 +274,13 @@
     "letters": [
      1
     ],
-    "start": 0.52,
-    "end": 1.05,
+    "start": 9.88,
+    "end": 19.75,
     "say": "diy",
     "whole": true
    }
   ],
   "8": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 2.43,
-    "say": "ziy",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 2.43,
-    "end": 4.87,
-    "say": "ziy",
-    "whole": true
-   }
-  ],
-  "9": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 18.5,
-    "say": "riy",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 18.5,
-    "end": 36.99,
-    "say": "riy",
-    "whole": true
-   }
-  ],
-  "10": [
    {
     "letters": [
      0
@@ -336,34 +300,34 @@
     "whole": true
    }
   ],
-  "11": [
+  "9": [
    {
     "letters": [
      0
     ],
     "start": 0.0,
-    "end": 0.52,
-    "say": "siy",
+    "end": 0.53,
+    "say": "riy",
     "whole": false
    },
    {
     "letters": [
      1
     ],
-    "start": 0.52,
+    "start": 0.53,
     "end": 1.05,
-    "say": "siy",
+    "say": "riy",
     "whole": true
    }
   ],
-  "12": [
+  "10": [
    {
     "letters": [
      0
     ],
     "start": 0.0,
     "end": 2.51,
-    "say": "shiy",
+    "say": "ziy",
     "whole": false
    },
    {
@@ -372,11 +336,11 @@
     ],
     "start": 2.51,
     "end": 5.02,
-    "say": "shiy",
+    "say": "ziy",
     "whole": true
    }
   ],
-  "13": [
+  "11": [
    {
     "letters": [
      0
@@ -396,13 +360,53 @@
     "whole": true
    }
   ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 2.42,
+    "say": "shiy",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 2.42,
+    "end": 4.83,
+    "say": "shiy",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.56,
+    "say": "siy",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.56,
+    "end": 1.12,
+    "say": "siy",
+    "whole": true
+   }
+  ],
   "14": [
    {
     "letters": [
      0
     ],
     "start": 0.0,
-    "end": 2.41,
+    "end": 2.5,
     "say": "ziy",
     "whole": false
    },
@@ -410,8 +414,8 @@
     "letters": [
      1
     ],
-    "start": 2.41,
-    "end": 4.83,
+    "start": 2.5,
+    "end": 5.01,
     "say": "ziy",
     "whole": true
    }
@@ -422,7 +426,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.56,
+    "end": 3.44,
     "say": "tiy",
     "whole": false
    },
@@ -430,8 +434,8 @@
     "letters": [
      1
     ],
-    "start": 0.56,
-    "end": 1.12,
+    "start": 3.44,
+    "end": 6.88,
     "say": "tiy",
     "whole": true
    }
@@ -442,7 +446,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.51,
+    "end": 3.31,
     "say": "ziy",
     "whole": false
    },
@@ -450,8 +454,8 @@
     "letters": [
      1
     ],
-    "start": 2.51,
-    "end": 5.01,
+    "start": 3.31,
+    "end": 6.62,
     "say": "ziy",
     "whole": true
    }
@@ -462,7 +466,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.44,
+    "end": 0.56,
     "say": "aiy",
     "whole": false
    },
@@ -470,8 +474,8 @@
     "letters": [
      1
     ],
-    "start": 3.44,
-    "end": 6.88,
+    "start": 0.56,
+    "end": 1.13,
     "say": "aiy",
     "whole": true
    }
@@ -482,7 +486,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.31,
+    "end": 2.45,
     "say": "ghiy",
     "whole": false
    },
@@ -490,8 +494,8 @@
     "letters": [
      1
     ],
-    "start": 3.31,
-    "end": 6.62,
+    "start": 2.45,
+    "end": 4.9,
     "say": "ghiy",
     "whole": true
    }
@@ -502,7 +506,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.57,
+    "end": 3.24,
     "say": "fiy",
     "whole": false
    },
@@ -510,8 +514,8 @@
     "letters": [
      1
     ],
-    "start": 0.57,
-    "end": 1.13,
+    "start": 3.24,
+    "end": 6.48,
     "say": "fiy",
     "whole": true
    }
@@ -522,7 +526,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.45,
+    "end": 7.04,
     "say": "qiy",
     "whole": false
    },
@@ -530,8 +534,8 @@
     "letters": [
      1
     ],
-    "start": 2.45,
-    "end": 4.9,
+    "start": 7.04,
+    "end": 14.08,
     "say": "qiy",
     "whole": true
    }
@@ -542,7 +546,7 @@
      0
     ],
     "start": 0.0,
-    "end": 10.77,
+    "end": 3.19,
     "say": "kiy",
     "whole": false
    },
@@ -550,8 +554,8 @@
     "letters": [
      1
     ],
-    "start": 10.77,
-    "end": 21.54,
+    "start": 3.19,
+    "end": 6.38,
     "say": "kiy",
     "whole": true
    }
@@ -562,7 +566,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.19,
+    "end": 4.21,
     "say": "liy",
     "whole": false
    },
@@ -570,8 +574,8 @@
     "letters": [
      1
     ],
-    "start": 3.19,
-    "end": 6.38,
+    "start": 4.21,
+    "end": 8.42,
     "say": "liy",
     "whole": true
    }
@@ -582,7 +586,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.21,
+    "end": 2.23,
     "say": "miy",
     "whole": false
    },
@@ -590,8 +594,8 @@
     "letters": [
      1
     ],
-    "start": 4.21,
-    "end": 8.42,
+    "start": 2.23,
+    "end": 4.47,
     "say": "miy",
     "whole": true
    }
@@ -602,7 +606,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.23,
+    "end": 6.91,
     "say": "niy",
     "whole": false
    },
@@ -610,8 +614,8 @@
     "letters": [
      1
     ],
-    "start": 2.23,
-    "end": 4.47,
+    "start": 6.91,
+    "end": 13.81,
     "say": "niy",
     "whole": true
    }
@@ -622,7 +626,7 @@
      0
     ],
     "start": 0.0,
-    "end": 10.57,
+    "end": 3.18,
     "say": "wiy",
     "whole": false
    },
@@ -630,8 +634,8 @@
     "letters": [
      1
     ],
-    "start": 10.57,
-    "end": 21.14,
+    "start": 3.18,
+    "end": 6.36,
     "say": "wiy",
     "whole": true
    }
@@ -662,7 +666,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.22,
+    "end": 3.21,
     "say": "yiy",
     "whole": false
    },
@@ -670,7 +674,7 @@
     "letters": [
      1
     ],
-    "start": 3.22,
+    "start": 3.21,
     "end": 6.43,
     "say": "yiy",
     "whole": true

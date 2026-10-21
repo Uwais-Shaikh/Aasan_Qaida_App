@@ -1,13 +1,17 @@
 {
  "key": "10-7",
  "auto": false,
+ "rule": [
+  0.13,
+  48.29
+ ],
  "segments": [
   [
-   0.13,
-   5.57
+   49.07,
+   52.27
   ],
   [
-   6.93,
+   53.14,
    55.37
   ],
   [
@@ -50,7 +54,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.72,
+    "end": 1.6,
     "say": "suma",
     "whole": false
    },
@@ -58,8 +62,8 @@
     "letters": [
      1
     ],
-    "start": 2.72,
-    "end": 5.44,
+    "start": 1.6,
+    "end": 3.2,
     "say": "suma",
     "whole": true
    }
@@ -70,7 +74,7 @@
      0
     ],
     "start": 0.0,
-    "end": 24.22,
+    "end": 1.11,
     "say": "aama",
     "whole": false
    },
@@ -78,8 +82,8 @@
     "letters": [
      1
     ],
-    "start": 24.22,
-    "end": 48.44,
+    "start": 1.11,
+    "end": 2.23,
     "say": "aama",
     "whole": true
    }
@@ -90,7 +94,7 @@
      0
     ],
     "start": 0.0,
-    "end": 6.74,
+    "end": 6.75,
     "say": "hama",
     "whole": false
    },
@@ -98,7 +102,7 @@
     "letters": [
      1
     ],
-    "start": 6.74,
+    "start": 6.75,
     "end": 13.49,
     "say": "hama",
     "whole": true

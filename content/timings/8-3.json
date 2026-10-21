@@ -1,25 +1,13 @@
 {
  "key": "8-3",
  "auto": false,
+ "rule": [
+  0.51,
+  61.39
+ ],
  "segments": [
   [
-   0.51,
-   5.11
-  ],
-  [
-   7.1,
-   20.04
-  ],
-  [
-   21.3,
-   34.8
-  ],
-  [
-   36.05,
-   49.49
-  ],
-  [
-   51.43,
+   62.07,
    64.57
   ],
   [
@@ -28,6 +16,10 @@
   ],
   [
    82.01,
+   88.5
+  ],
+  [
+   89.68,
    96.05
   ],
   [
@@ -36,6 +28,10 @@
   ],
   [
    112.68,
+   119.16
+  ],
+  [
+   120.39,
    127.04
   ],
   [
@@ -96,6 +92,10 @@
   ],
   [
    368.27,
+   374.67
+  ],
+  [
+   375.89,
    382.17
   ],
   [
@@ -108,6 +108,10 @@
   ],
   [
    399.7,
+   408.51
+  ],
+  [
+   409.69,
    413.91
   ],
   [
@@ -130,23 +134,23 @@
      0
     ],
     "start": 0.0,
-    "end": 1.1,
+    "end": 0.6,
     "say": "ain zabar aa"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.1,
-    "end": 2.21,
+    "start": 0.6,
+    "end": 1.2,
     "say": "noon jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 2.21,
-    "end": 3.31,
+    "start": 1.2,
+    "end": 1.8,
     "say": "haa pesh hu"
    },
    {
@@ -155,8 +159,8 @@
      1,
      2
     ],
-    "start": 3.31,
-    "end": 4.6,
+    "start": 1.8,
+    "end": 2.5,
     "say": "= aanhu",
     "whole": true
    }
@@ -167,23 +171,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.11,
+    "end": 3.5,
     "say": "te zabar ta"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.11,
-    "end": 6.21,
+    "start": 3.5,
+    "end": 7.01,
     "say": "haa jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.21,
-    "end": 9.32,
+    "start": 7.01,
+    "end": 10.51,
     "say": "te zabar ta"
    },
    {
@@ -192,8 +196,8 @@
      1,
      2
     ],
-    "start": 9.32,
-    "end": 12.94,
+    "start": 10.51,
+    "end": 14.6,
     "say": "= tahta",
     "whole": true
    }
@@ -204,23 +208,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.24,
+    "end": 1.56,
     "say": "alif zer i"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.24,
-    "end": 6.48,
+    "start": 1.56,
+    "end": 3.12,
     "say": "be jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.48,
-    "end": 9.72,
+    "start": 3.12,
+    "end": 4.67,
     "say": "noon do pesh nun"
    },
    {
@@ -229,8 +233,8 @@
      1,
      2
     ],
-    "start": 9.72,
-    "end": 13.5,
+    "start": 4.67,
+    "end": 6.49,
     "say": "= ibnun",
     "whole": true
    }
@@ -241,23 +245,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.23,
+    "end": 1.53,
     "say": "seen zer si"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.23,
-    "end": 6.45,
+    "start": 1.53,
+    "end": 3.06,
     "say": "daal jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.45,
-    "end": 9.68,
+    "start": 3.06,
+    "end": 4.59,
     "say": "re zabar ra"
    },
    {
@@ -266,8 +270,8 @@
      1,
      2
     ],
-    "start": 9.68,
-    "end": 13.44,
+    "start": 4.59,
+    "end": 6.37,
     "say": "= sidra",
     "whole": true
    }
@@ -286,15 +290,15 @@
      1
     ],
     "start": 3.15,
-    "end": 6.31,
+    "end": 6.29,
     "say": "noon jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.31,
-    "end": 9.46,
+    "start": 6.29,
+    "end": 9.44,
     "say": "kaaf zabar ka"
    },
    {
@@ -303,8 +307,8 @@
      1,
      2
     ],
-    "start": 9.46,
-    "end": 13.14,
+    "start": 9.44,
+    "end": 13.11,
     "say": "= aanka",
     "whole": true
    }
@@ -315,23 +319,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.5,
+    "end": 1.56,
     "say": "fe zabar fa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.5,
-    "end": 7.01,
+    "start": 1.56,
+    "end": 3.11,
     "say": "zuaad jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 7.01,
-    "end": 10.51,
+    "start": 3.11,
+    "end": 4.67,
     "say": "laam pesh lu"
    },
    {
@@ -340,8 +344,8 @@
      1,
      2
     ],
-    "start": 10.51,
-    "end": 14.6,
+    "start": 4.67,
+    "end": 6.48,
     "say": "= fazlu",
     "whole": true
    }
@@ -352,23 +356,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.37,
+    "end": 1.6,
     "say": "qaaf zabar qa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.37,
-    "end": 6.74,
+    "start": 1.6,
+    "end": 3.19,
     "say": "be jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.74,
-    "end": 10.11,
+    "start": 3.19,
+    "end": 4.79,
     "say": "laam zabar la"
    },
    {
@@ -377,8 +381,8 @@
      1,
      2
     ],
-    "start": 10.11,
-    "end": 14.04,
+    "start": 4.79,
+    "end": 6.65,
     "say": "= qabla",
     "whole": true
    }
@@ -389,23 +393,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.15,
+    "end": 3.24,
     "say": "ain zer ai"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.15,
-    "end": 6.29,
+    "start": 3.24,
+    "end": 6.49,
     "say": "haa jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.29,
-    "end": 9.44,
+    "start": 6.49,
+    "end": 9.73,
     "say": "noon do zer nin"
    },
    {
@@ -414,8 +418,8 @@
      1,
      2
     ],
-    "start": 9.44,
-    "end": 13.11,
+    "start": 9.73,
+    "end": 13.52,
     "say": "= aihnin",
     "whole": true
    }
@@ -426,23 +430,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.45,
+    "end": 1.44,
     "say": "alif zabar a"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.45,
-    "end": 6.89,
+    "start": 1.44,
+    "end": 2.88,
     "say": "seen jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.89,
-    "end": 10.34,
+    "start": 2.88,
+    "end": 4.31,
     "say": "re zer ri"
    },
    {
@@ -451,8 +455,8 @@
      1,
      2
     ],
-    "start": 10.34,
-    "end": 14.36,
+    "start": 4.31,
+    "end": 5.99,
     "say": "= asri",
     "whole": true
    }
@@ -463,23 +467,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.24,
+    "end": 1.42,
     "say": "fe zabar fa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.24,
-    "end": 6.49,
+    "start": 1.42,
+    "end": 2.83,
     "say": "alif"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.49,
-    "end": 9.73,
+    "start": 2.83,
+    "end": 4.25,
     "say": "te zer ti"
    },
    {
@@ -488,8 +492,8 @@
      1,
      2
     ],
-    "start": 9.73,
-    "end": 13.52,
+    "start": 4.25,
+    "end": 5.9,
     "say": "= fati",
     "whole": true
    }
@@ -500,23 +504,23 @@
      0
     ],
     "start": 0.0,
-    "end": 1.44,
+    "end": 3.52,
     "say": "ain zer ai"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.44,
-    "end": 2.88,
+    "start": 3.52,
+    "end": 7.03,
     "say": "noon jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 2.88,
-    "end": 4.31,
+    "start": 7.03,
+    "end": 10.55,
     "say": "daal zabar da"
    },
    {
@@ -525,8 +529,8 @@
      1,
      2
     ],
-    "start": 4.31,
-    "end": 5.99,
+    "start": 10.55,
+    "end": 14.65,
     "say": "= ainda",
     "whole": true
    }
@@ -537,23 +541,23 @@
      0
     ],
     "start": 0.0,
-    "end": 1.42,
+    "end": 3.12,
     "say": "te zer ti"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.42,
-    "end": 2.83,
+    "start": 3.12,
+    "end": 6.24,
     "say": "laam jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 2.83,
-    "end": 4.25,
+    "start": 6.24,
+    "end": 9.35,
     "say": "kaaf zabar ka"
    },
    {
@@ -562,8 +566,8 @@
      1,
      2
     ],
-    "start": 4.25,
-    "end": 5.9,
+    "start": 9.35,
+    "end": 12.99,
     "say": "= tilka",
     "whole": true
    }
@@ -574,23 +578,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.52,
+    "end": 3.15,
     "say": "alif zabar a"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.52,
-    "end": 7.03,
+    "start": 3.15,
+    "end": 6.29,
     "say": "re jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 7.03,
-    "end": 10.55,
+    "start": 6.29,
+    "end": 9.44,
     "say": "zuaad do zer zin"
    },
    {
@@ -599,8 +603,8 @@
      1,
      2
     ],
-    "start": 10.55,
-    "end": 14.65,
+    "start": 9.44,
+    "end": 13.11,
     "say": "= arzin",
     "whole": true
    }
@@ -611,23 +615,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.12,
+    "end": 6.6,
     "say": "seen zabar sa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.12,
-    "end": 6.24,
+    "start": 6.6,
+    "end": 13.21,
     "say": "be jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.24,
-    "end": 9.35,
+    "start": 13.21,
+    "end": 19.81,
     "say": "ain zabar aa"
    },
    {
@@ -636,8 +640,8 @@
      1,
      2
     ],
-    "start": 9.35,
-    "end": 12.99,
+    "start": 19.81,
+    "end": 27.52,
     "say": "= sabaa",
     "whole": true
    }
@@ -648,23 +652,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.15,
+    "end": 3.14,
     "say": "be zabar ba"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.15,
-    "end": 6.29,
+    "start": 3.14,
+    "end": 6.28,
     "say": "ain jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.29,
-    "end": 9.44,
+    "start": 6.28,
+    "end": 9.42,
     "say": "daal pesh du"
    },
    {
@@ -673,8 +677,8 @@
      1,
      2
     ],
-    "start": 9.44,
-    "end": 13.11,
+    "start": 9.42,
+    "end": 13.08,
     "say": "= baadu",
     "whole": true
    }
@@ -685,23 +689,23 @@
      0
     ],
     "start": 0.0,
-    "end": 6.6,
+    "end": 6.56,
     "say": "alif zabar a"
    },
    {
     "letters": [
      1
     ],
-    "start": 6.6,
-    "end": 13.21,
+    "start": 6.56,
+    "end": 13.12,
     "say": "laam jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 13.21,
-    "end": 19.81,
+    "start": 13.12,
+    "end": 19.68,
     "say": "fe zer fi"
    },
    {
@@ -710,8 +714,8 @@
      1,
      2
     ],
-    "start": 19.81,
-    "end": 27.52,
+    "start": 19.68,
+    "end": 27.34,
     "say": "= alfi",
     "whole": true
    }
@@ -722,23 +726,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.14,
+    "end": 3.15,
     "say": "fe zabar fa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.14,
-    "end": 6.28,
+    "start": 3.15,
+    "end": 6.3,
     "say": "qaaf jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.28,
-    "end": 9.42,
+    "start": 6.3,
+    "end": 9.45,
     "say": "re zabar ra"
    },
    {
@@ -747,8 +751,8 @@
      1,
      2
     ],
-    "start": 9.42,
-    "end": 13.08,
+    "start": 9.45,
+    "end": 13.12,
     "say": "= faqra",
     "whole": true
    }
@@ -759,23 +763,23 @@
      0
     ],
     "start": 0.0,
-    "end": 6.56,
+    "end": 3.17,
     "say": "kaaf pesh ku"
    },
    {
     "letters": [
      1
     ],
-    "start": 6.56,
-    "end": 13.12,
+    "start": 3.17,
+    "end": 6.35,
     "say": "noon jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 13.12,
-    "end": 19.68,
+    "start": 6.35,
+    "end": 9.52,
     "say": "te pesh tu"
    },
    {
@@ -784,8 +788,8 @@
      1,
      2
     ],
-    "start": 19.68,
-    "end": 27.34,
+    "start": 9.52,
+    "end": 13.22,
     "say": "= kuntu",
     "whole": true
    }
@@ -796,23 +800,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.15,
+    "end": 5.36,
     "say": "be zabar ba"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.15,
-    "end": 6.3,
+    "start": 5.36,
+    "end": 10.71,
     "say": "ye jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.3,
-    "end": 9.45,
+    "start": 10.71,
+    "end": 16.07,
     "say": "noon zabar na"
    },
    {
@@ -821,8 +825,8 @@
      1,
      2
     ],
-    "start": 9.45,
-    "end": 13.12,
+    "start": 16.07,
+    "end": 22.32,
     "say": "= bayna",
     "whole": true
    }
@@ -833,23 +837,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.17,
+    "end": 4.81,
     "say": "laam zabar la"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.17,
-    "end": 6.35,
+    "start": 4.81,
+    "end": 9.62,
     "say": "seen jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.35,
-    "end": 9.52,
+    "start": 9.62,
+    "end": 14.44,
     "say": "te zabar ta"
    },
    {
@@ -858,8 +862,8 @@
      1,
      2
     ],
-    "start": 9.52,
-    "end": 13.22,
+    "start": 14.44,
+    "end": 20.05,
     "say": "= lasta",
     "whole": true
    }
@@ -870,23 +874,23 @@
      0
     ],
     "start": 0.0,
-    "end": 5.36,
+    "end": 3.21,
     "say": "ye zabar ya"
    },
    {
     "letters": [
      1
     ],
-    "start": 5.36,
-    "end": 10.71,
+    "start": 3.21,
+    "end": 6.41,
     "say": "waao jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 10.71,
-    "end": 16.07,
+    "start": 6.41,
+    "end": 9.62,
     "say": "meem zabar ma"
    },
    {
@@ -895,8 +899,8 @@
      1,
      2
     ],
-    "start": 16.07,
-    "end": 22.32,
+    "start": 9.62,
+    "end": 13.36,
     "say": "= yawma",
     "whole": true
    }
@@ -907,23 +911,23 @@
      0
     ],
     "start": 0.0,
-    "end": 4.81,
+    "end": 1.54,
     "say": "daal pesh du"
    },
    {
     "letters": [
      1
     ],
-    "start": 4.81,
-    "end": 9.62,
+    "start": 1.54,
+    "end": 3.07,
     "say": "waao jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 9.62,
-    "end": 14.44,
+    "start": 3.07,
+    "end": 4.61,
     "say": "noon zer ni"
    },
    {
@@ -932,8 +936,8 @@
      1,
      2
     ],
-    "start": 14.44,
-    "end": 20.05,
+    "start": 4.61,
+    "end": 6.4,
     "say": "= duwni",
     "whole": true
    }
@@ -944,23 +948,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.21,
+    "end": 1.51,
     "say": "re zabar ra"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.21,
-    "end": 6.41,
+    "start": 1.51,
+    "end": 3.01,
     "say": "ye jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.41,
-    "end": 9.62,
+    "start": 3.01,
+    "end": 4.52,
     "say": "be zabar ba"
    },
    {
@@ -969,8 +973,8 @@
      1,
      2
     ],
-    "start": 9.62,
-    "end": 13.36,
+    "start": 4.52,
+    "end": 6.28,
     "say": "= rayba",
     "whole": true
    }
@@ -981,23 +985,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.34,
+    "end": 0.78,
     "say": "khaa zabar kha"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.34,
-    "end": 6.67,
+    "start": 0.78,
+    "end": 1.56,
     "say": "ye jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.67,
-    "end": 10.01,
+    "start": 1.56,
+    "end": 2.33,
     "say": "re pesh ru"
    },
    {
@@ -1006,8 +1010,8 @@
      1,
      2
     ],
-    "start": 10.01,
-    "end": 13.9,
+    "start": 2.33,
+    "end": 3.24,
     "say": "= khayru",
     "whole": true
    }
@@ -1018,23 +1022,23 @@
      0
     ],
     "start": 0.0,
-    "end": 0.78,
+    "end": 2.28,
     "say": "fe pesh fu"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.78,
-    "end": 1.56,
+    "start": 2.28,
+    "end": 4.56,
     "say": "laam jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 1.56,
-    "end": 2.33,
+    "start": 4.56,
+    "end": 6.83,
     "say": "kaaf zabar ka"
    },
    {
@@ -1043,8 +1047,8 @@
      1,
      2
     ],
-    "start": 2.33,
-    "end": 3.24,
+    "start": 6.83,
+    "end": 9.49,
     "say": "= fulka",
     "whole": true
    }
@@ -1055,23 +1059,23 @@
      0
     ],
     "start": 0.0,
-    "end": 2.28,
+    "end": 2.11,
     "say": "qaaf zabar qa"
    },
    {
     "letters": [
      1
     ],
-    "start": 2.28,
-    "end": 4.56,
+    "start": 2.11,
+    "end": 4.23,
     "say": "waao jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 4.56,
-    "end": 6.83,
+    "start": 4.23,
+    "end": 6.34,
     "say": "laam pesh lu"
    },
    {
@@ -1080,8 +1084,8 @@
      1,
      2
     ],
-    "start": 6.83,
-    "end": 9.49,
+    "start": 6.34,
+    "end": 8.81,
     "say": "= qawlu",
     "whole": true
    }
@@ -1092,23 +1096,23 @@
      0
     ],
     "start": 0.0,
-    "end": 3.41,
+    "end": 1.01,
     "say": "meem zabar ma"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.41,
-    "end": 6.82,
+    "start": 1.01,
+    "end": 2.03,
     "say": "waao jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.82,
-    "end": 10.23,
+    "start": 2.03,
+    "end": 3.04,
     "say": "jeem do pesh jun"
    },
    {
@@ -1117,8 +1121,8 @@
      1,
      2
     ],
-    "start": 10.23,
-    "end": 14.21,
+    "start": 3.04,
+    "end": 4.22,
     "say": "= mawjun",
     "whole": true
    }

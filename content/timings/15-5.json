@@ -1,17 +1,13 @@
 {
  "key": "15-5",
- "auto": true,
+ "auto": false,
+ "rule": [
+  0.53,
+  69.32
+ ],
  "segments": [
   [
-   0.53,
-   34.72
-  ],
-  [
-   37.15,
-   41.91
-  ],
-  [
-   43.27,
+   70.52,
    97.86
   ],
   [
@@ -36,6 +32,14 @@
   ],
   [
    232.11,
+   235.5
+  ],
+  [
+   236.6,
+   239.47
+  ],
+  [
+   240.6,
    267.45
   ],
   [
@@ -50,7 +54,7 @@
      0
     ],
     "start": 0.0,
-    "end": 6.84,
+    "end": 5.47,
     "say": "lamyalid",
     "whole": false
    },
@@ -58,8 +62,8 @@
     "letters": [
      1
     ],
-    "start": 6.84,
-    "end": 13.68,
+    "start": 5.47,
+    "end": 10.94,
     "say": "lamyalid",
     "whole": false
    },
@@ -67,8 +71,8 @@
     "letters": [
      2
     ],
-    "start": 13.68,
-    "end": 20.51,
+    "start": 10.94,
+    "end": 16.4,
     "say": "lamyalid",
     "whole": false
    },
@@ -76,8 +80,8 @@
     "letters": [
      3
     ],
-    "start": 20.51,
-    "end": 27.35,
+    "start": 16.4,
+    "end": 21.87,
     "say": "lamyalid",
     "whole": false
    },
@@ -85,8 +89,8 @@
     "letters": [
      4
     ],
-    "start": 27.35,
-    "end": 34.19,
+    "start": 21.87,
+    "end": 27.34,
     "say": "lamyalid",
     "whole": true
    }
@@ -97,7 +101,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.68,
+    "end": 4.75,
     "say": "walamyuwlad",
     "whole": false
    },
@@ -105,8 +109,8 @@
     "letters": [
      1
     ],
-    "start": 0.68,
-    "end": 1.36,
+    "start": 4.75,
+    "end": 9.51,
     "say": "walamyuwlad",
     "whole": false
    },
@@ -114,8 +118,8 @@
     "letters": [
      2
     ],
-    "start": 1.36,
-    "end": 2.04,
+    "start": 9.51,
+    "end": 14.26,
     "say": "walamyuwlad",
     "whole": false
    },
@@ -123,8 +127,8 @@
     "letters": [
      3
     ],
-    "start": 2.04,
-    "end": 2.72,
+    "start": 14.26,
+    "end": 19.02,
     "say": "walamyuwlad",
     "whole": false
    },
@@ -132,8 +136,8 @@
     "letters": [
      4
     ],
-    "start": 2.72,
-    "end": 3.4,
+    "start": 19.02,
+    "end": 23.77,
     "say": "walamyuwlad",
     "whole": false
    },
@@ -141,8 +145,8 @@
     "letters": [
      5
     ],
-    "start": 3.4,
-    "end": 4.08,
+    "start": 23.77,
+    "end": 28.53,
     "say": "walamyuwlad",
     "whole": false
    },
@@ -150,8 +154,8 @@
     "letters": [
      6
     ],
-    "start": 4.08,
-    "end": 4.76,
+    "start": 28.53,
+    "end": 33.28,
     "say": "walamyuwlad",
     "whole": true
    }
@@ -162,7 +166,7 @@
      0
     ],
     "start": 0.0,
-    "end": 6.07,
+    "end": 2.24,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -170,8 +174,8 @@
     "letters": [
      1
     ],
-    "start": 6.07,
-    "end": 12.13,
+    "start": 2.24,
+    "end": 4.48,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -179,8 +183,8 @@
     "letters": [
      2
     ],
-    "start": 12.13,
-    "end": 18.2,
+    "start": 4.48,
+    "end": 6.73,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -188,8 +192,8 @@
     "letters": [
      3
     ],
-    "start": 18.2,
-    "end": 24.26,
+    "start": 6.73,
+    "end": 8.97,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -197,8 +201,8 @@
     "letters": [
      4
     ],
-    "start": 24.26,
-    "end": 30.33,
+    "start": 8.97,
+    "end": 11.21,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -206,8 +210,8 @@
     "letters": [
      5
     ],
-    "start": 30.33,
-    "end": 36.39,
+    "start": 11.21,
+    "end": 13.45,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -215,8 +219,8 @@
     "letters": [
      6
     ],
-    "start": 36.39,
-    "end": 42.46,
+    "start": 13.45,
+    "end": 15.7,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -224,8 +228,8 @@
     "letters": [
      7
     ],
-    "start": 42.46,
-    "end": 48.52,
+    "start": 15.7,
+    "end": 17.94,
     "say": "antumaaabiduwna",
     "whole": false
    },
@@ -233,8 +237,8 @@
     "letters": [
      8
     ],
-    "start": 48.52,
-    "end": 54.59,
+    "start": 17.94,
+    "end": 20.18,
     "say": "antumaaabiduwna",
     "whole": true
    }
@@ -245,7 +249,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.16,
+    "end": 0.5,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -253,8 +257,8 @@
     "letters": [
      1
     ],
-    "start": 4.16,
-    "end": 8.32,
+    "start": 0.5,
+    "end": 1.0,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -262,8 +266,8 @@
     "letters": [
      2
     ],
-    "start": 8.32,
-    "end": 12.48,
+    "start": 1.0,
+    "end": 1.51,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -271,8 +275,8 @@
     "letters": [
      3
     ],
-    "start": 12.48,
-    "end": 16.64,
+    "start": 1.51,
+    "end": 2.01,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -280,8 +284,8 @@
     "letters": [
      4
     ],
-    "start": 16.64,
-    "end": 20.8,
+    "start": 2.01,
+    "end": 2.51,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -289,8 +293,8 @@
     "letters": [
      5
     ],
-    "start": 20.8,
-    "end": 24.96,
+    "start": 2.51,
+    "end": 3.01,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -298,8 +302,8 @@
     "letters": [
      6
     ],
-    "start": 24.96,
-    "end": 29.12,
+    "start": 3.01,
+    "end": 3.52,
     "say": "lakumdiynukum",
     "whole": false
    },
@@ -307,8 +311,8 @@
     "letters": [
      7
     ],
-    "start": 29.12,
-    "end": 33.28,
+    "start": 3.52,
+    "end": 4.02,
     "say": "lakumdiynukum",
     "whole": true
    }
@@ -319,7 +323,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.88,
+    "end": 5.22,
     "say": "alamyaalam",
     "whole": false
    },
@@ -327,8 +331,8 @@
     "letters": [
      1
     ],
-    "start": 2.88,
-    "end": 5.77,
+    "start": 5.22,
+    "end": 10.44,
     "say": "alamyaalam",
     "whole": false
    },
@@ -336,8 +340,8 @@
     "letters": [
      2
     ],
-    "start": 5.77,
-    "end": 8.65,
+    "start": 10.44,
+    "end": 15.66,
     "say": "alamyaalam",
     "whole": false
    },
@@ -345,8 +349,8 @@
     "letters": [
      3
     ],
-    "start": 8.65,
-    "end": 11.53,
+    "start": 15.66,
+    "end": 20.88,
     "say": "alamyaalam",
     "whole": false
    },
@@ -354,8 +358,8 @@
     "letters": [
      4
     ],
-    "start": 11.53,
-    "end": 14.41,
+    "start": 20.88,
+    "end": 26.1,
     "say": "alamyaalam",
     "whole": false
    },
@@ -363,8 +367,8 @@
     "letters": [
      5
     ],
-    "start": 14.41,
-    "end": 17.3,
+    "start": 26.1,
+    "end": 31.32,
     "say": "alamyaalam",
     "whole": false
    },
@@ -372,8 +376,8 @@
     "letters": [
      6
     ],
-    "start": 17.3,
-    "end": 20.18,
+    "start": 31.32,
+    "end": 36.54,
     "say": "alamyaalam",
     "whole": true
    }
@@ -384,7 +388,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.57,
+    "end": 4.43,
     "say": "alamyajidka",
     "whole": false
    },
@@ -392,8 +396,8 @@
     "letters": [
      1
     ],
-    "start": 0.57,
-    "end": 1.15,
+    "start": 4.43,
+    "end": 8.86,
     "say": "alamyajidka",
     "whole": false
    },
@@ -401,8 +405,8 @@
     "letters": [
      2
     ],
-    "start": 1.15,
-    "end": 1.72,
+    "start": 8.86,
+    "end": 13.29,
     "say": "alamyajidka",
     "whole": false
    },
@@ -410,8 +414,8 @@
     "letters": [
      3
     ],
-    "start": 1.72,
-    "end": 2.3,
+    "start": 13.29,
+    "end": 17.71,
     "say": "alamyajidka",
     "whole": false
    },
@@ -419,8 +423,8 @@
     "letters": [
      4
     ],
-    "start": 2.3,
-    "end": 2.87,
+    "start": 17.71,
+    "end": 22.14,
     "say": "alamyajidka",
     "whole": false
    },
@@ -428,8 +432,8 @@
     "letters": [
      5
     ],
-    "start": 2.87,
-    "end": 3.45,
+    "start": 22.14,
+    "end": 26.57,
     "say": "alamyajidka",
     "whole": false
    },
@@ -437,8 +441,8 @@
     "letters": [
      6
     ],
-    "start": 3.45,
-    "end": 4.02,
+    "start": 26.57,
+    "end": 31.0,
     "say": "alamyajidka",
     "whole": true
    }
@@ -449,7 +453,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.65,
+    "end": 0.34,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -457,8 +461,8 @@
     "letters": [
      1
     ],
-    "start": 3.65,
-    "end": 7.31,
+    "start": 0.34,
+    "end": 0.68,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -466,8 +470,8 @@
     "letters": [
      2
     ],
-    "start": 7.31,
-    "end": 10.96,
+    "start": 0.68,
+    "end": 1.02,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -475,8 +479,8 @@
     "letters": [
      3
     ],
-    "start": 10.96,
-    "end": 14.62,
+    "start": 1.02,
+    "end": 1.36,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -484,8 +488,8 @@
     "letters": [
      4
     ],
-    "start": 14.62,
-    "end": 18.27,
+    "start": 1.36,
+    "end": 1.7,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -493,8 +497,8 @@
     "letters": [
      5
     ],
-    "start": 18.27,
-    "end": 21.92,
+    "start": 1.7,
+    "end": 2.03,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -502,8 +506,8 @@
     "letters": [
      6
     ],
-    "start": 21.92,
-    "end": 25.58,
+    "start": 2.03,
+    "end": 2.37,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -511,8 +515,8 @@
     "letters": [
      7
     ],
-    "start": 25.58,
-    "end": 29.23,
+    "start": 2.37,
+    "end": 2.71,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -520,8 +524,8 @@
     "letters": [
      8
     ],
-    "start": 29.23,
-    "end": 32.89,
+    "start": 2.71,
+    "end": 3.05,
     "say": "ilaahukumlawahidun",
     "whole": false
    },
@@ -529,8 +533,8 @@
     "letters": [
      9
     ],
-    "start": 32.89,
-    "end": 36.54,
+    "start": 3.05,
+    "end": 3.39,
     "say": "ilaahukumlawahidun",
     "whole": true
    }
@@ -541,7 +545,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.88,
+    "end": 0.36,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -549,8 +553,8 @@
     "letters": [
      1
     ],
-    "start": 3.88,
-    "end": 7.75,
+    "start": 0.36,
+    "end": 0.72,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -558,8 +562,8 @@
     "letters": [
      2
     ],
-    "start": 7.75,
-    "end": 11.62,
+    "start": 0.72,
+    "end": 1.08,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -567,8 +571,8 @@
     "letters": [
      3
     ],
-    "start": 11.62,
-    "end": 15.5,
+    "start": 1.08,
+    "end": 1.44,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -576,8 +580,8 @@
     "letters": [
      4
     ],
-    "start": 15.5,
-    "end": 19.38,
+    "start": 1.44,
+    "end": 1.79,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -585,8 +589,8 @@
     "letters": [
      5
     ],
-    "start": 19.38,
-    "end": 23.25,
+    "start": 1.79,
+    "end": 2.15,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -594,8 +598,8 @@
     "letters": [
      6
     ],
-    "start": 23.25,
-    "end": 27.12,
+    "start": 2.15,
+    "end": 2.51,
     "say": "lamyatuwbuw",
     "whole": false
    },
@@ -603,8 +607,8 @@
     "letters": [
      7
     ],
-    "start": 27.12,
-    "end": 31.0,
+    "start": 2.51,
+    "end": 2.87,
     "say": "lamyatuwbuw",
     "whole": true
    }
@@ -615,7 +619,7 @@
      0
     ],
     "start": 0.0,
-    "end": 11.78,
+    "end": 8.95,
     "say": "alam",
     "whole": false
    },
@@ -623,8 +627,8 @@
     "letters": [
      1
     ],
-    "start": 11.78,
-    "end": 23.56,
+    "start": 8.95,
+    "end": 17.9,
     "say": "alam",
     "whole": false
    },
@@ -632,8 +636,8 @@
     "letters": [
      2
     ],
-    "start": 23.56,
-    "end": 35.34,
+    "start": 17.9,
+    "end": 26.85,
     "say": "alam",
     "whole": true
    }
@@ -653,7 +657,7 @@
      1
     ],
     "start": 1.3,
-    "end": 2.59,
+    "end": 2.6,
     "say": "nashrah",
     "whole": false
    },
@@ -661,7 +665,7 @@
     "letters": [
      2
     ],
-    "start": 2.59,
+    "start": 2.6,
     "end": 3.89,
     "say": "nashrah",
     "whole": false

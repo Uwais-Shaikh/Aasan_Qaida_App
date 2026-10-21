@@ -3,52 +3,28 @@
 (function(window) {
   'use strict';
 
-  var PASTEL_PALETTE = [
-    { bg: 'var(--pink)', text: 'var(--pink-t)' },
-    { bg: 'var(--mint)', text: 'var(--mint-t)' },
-    { bg: 'var(--sky)', text: 'var(--sky-t)' },
-    { bg: 'var(--sun)', text: 'var(--sun-t)' },
-    { bg: 'var(--lav)', text: 'var(--lav-t)' },
-    { bg: 'var(--leaf)', text: 'var(--leaf-t)' }
-  ];
-
-  var HOME_CARDS = [
-    { n: 'Sabaq 1', t: 'Mufradaat', ar: 'ا ب', page: 1 },
-    { n: 'Sabaq 2', t: 'Murakkabaat', ar: 'لا', page: 4 },
-    { n: 'Sabaq 3', t: 'Harakaat', ar: 'بَ بِ', page: 11 },
-    { n: 'Sabaq 4', t: 'Huroof-e-madd', ar: 'بَا', page: 18 },
-    { n: 'Sabaq 5', t: 'Harakaat-e-madd', ar: 'بٰ', page: 25 },
-    { n: 'Sabaq 6', t: 'Huroof-e-leen', ar: 'بَوْ', page: 31 },
-    { n: 'Sabaq 7', t: 'Tanween', ar: 'بً', page: 38 },
-    { n: 'Sabaq 8', t: 'Jazm', ar: 'اَبْ', page: 44 },
-    { n: 'Sabaq 9', t: 'Qalqala', ar: 'قْ', page: 47 },
-    { n: 'Sabaq 10', t: 'Tashdeed', ar: 'بّ', page: 48 },
-    { n: 'Sabaq 11–15', t: 'Noon / Meem saakin', ar: 'مِنْ', page: 52 },
-    { n: 'Sabaq 16–22', t: 'Qawaid', ar: 'ﷲ', page: 62 }
-  ];
-
-  var currentPageNumber = 1;
-  var currentMode = 'hijje';
+  var currentScreenNumber = 1;
+  var currentMode = 'rawan';
   var currentActiveCardEl = null;
   var pagePlayableItems = [];
   var toastTimer = null;
 
-  // Completed pages store in localStorage
-  function getCompletedPages() {
+  // Completed screens store in localStorage
+  function getCompletedScreens() {
     try {
-      var raw = localStorage.getItem('qaida_completed_pages');
+      var raw = localStorage.getItem('qaida_completed_screens');
       return raw ? JSON.parse(raw) : [];
     } catch (e) {
       return [];
     }
   }
 
-  function markPageCompleted(pno) {
+  function markScreenCompleted(sno) {
     try {
-      var list = getCompletedPages();
-      if (list.indexOf(pno) === -1) {
-        list.push(pno);
-        localStorage.setItem('qaida_completed_pages', JSON.stringify(list));
+      var list = getCompletedScreens();
+      if (list.indexOf(sno) === -1) {
+        list.push(sno);
+        localStorage.setItem('qaida_completed_screens', JSON.stringify(list));
       }
     } catch (e) {}
     renderHomeCards();
@@ -73,7 +49,9 @@
     var target = document.getElementById(screenId);
     if (target) {
       target.classList.add('active');
-      QaidaNav.resetFocus(target);
+      if (window.QaidaNav) {
+        QaidaNav.resetFocus(target);
+      }
     }
   }
 
@@ -85,17 +63,18 @@
     if (!container) return;
     container.innerHTML = '';
 
-    var completed = getCompletedPages();
+    var data = window.QAIDA_APP_DATA;
+    var cards = (data && data.homeCards) || [];
+    var completed = getCompletedScreens();
 
-    for (var i = 0; i < HOME_CARDS.length; i++) {
-      var item = HOME_CARDS[i];
-      var pal = PASTEL_PALETTE[i % PASTEL_PALETTE.length];
-      var isDone = completed.indexOf(item.page) !== -1;
+    for (var i = 0; i < cards.length; i++) {
+      var item = cards[i];
+      var isDone = completed.indexOf(item.targetScreen) !== -1;
 
       var card = document.createElement('div');
       card.className = 'card' + (isDone ? ' completed' : '');
-      card.style.background = pal.bg;
-      card.style.color = pal.text;
+      card.style.background = item.bg;
+      card.style.color = item.text;
       card.setAttribute('tabindex', '0');
 
       card.innerHTML =
@@ -104,54 +83,51 @@
         '<span class="n">' + item.n + '</span>' +
         '<span class="t">' + item.t + '</span>';
 
-      (function(targetPage, cardEl) {
+      (function(targetScreen, cardEl) {
         cardEl.addEventListener('click', function() {
           currentActiveCardEl = cardEl;
-          openPage(targetPage);
+          openScreen(targetScreen);
         });
-      })(item.page, card);
+        cardEl.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.keyCode === 13) {
+            currentActiveCardEl = cardEl;
+            openScreen(targetScreen);
+          }
+        });
+      })(item.targetScreen, card);
 
       container.appendChild(card);
     }
   }
 
   /* ============================================================
-     RENDER LESSON / PAGE SCREEN
+     RENDER LESSON / SCREEN
      ============================================================ */
-  function getPageData(pno) {
-    var pages = (window.QAIDA && window.QAIDA.pages) || [];
-    for (var i = 0; i < pages.length; i++) {
-      if (pages[i].page === pno) return pages[i];
+  function getScreenData(sno) {
+    var data = window.QAIDA_APP_DATA;
+    var screens = (data && data.screens) || [];
+    if (sno >= 1 && sno <= screens.length) {
+      return screens[sno - 1];
     }
-    // Return first page if not found
-    return pages[0] || null;
+    return screens[0] || null;
   }
 
-  function getAvailablePageNumbers() {
-    var pages = (window.QAIDA && window.QAIDA.pages) || [];
-    return pages.map(function(p) { return p.page; }).sort(function(a,b) { return a - b; });
-  }
+  function openScreen(sno) {
+    if (window.QaidaPlayer) {
+      QaidaPlayer.stop();
+    }
+    currentScreenNumber = sno;
 
-  function openPage(pno) {
-    QaidaPlayer.stop();
-    currentPageNumber = pno;
-
-    var pageData = getPageData(pno);
-    if (!pageData) {
-      showToast('Page ' + pno + ' abhi available nahi hai');
+    var screenData = getScreenData(sno);
+    if (!screenData) {
+      showToast('Screen ' + sno + ' abhi available nahi hai');
       return;
     }
 
-    // Determine available modes for this page
-    var hasHijje = false;
-    var hasRawan = false;
-
-    pageData.blocks.forEach(function(b) {
-      if (b.type === 'section' && b.tracks) {
-        if (b.tracks.hijje) hasHijje = true;
-        if (b.tracks.rawan) hasRawan = true;
-      }
-    });
+    // Determine available modes for this screen
+    var modes = screenData.modes || [];
+    var hasHijje = modes.indexOf('hijje') !== -1;
+    var hasRawan = modes.indexOf('rawan') !== -1;
 
     if (hasHijje && !hasRawan) {
       currentMode = 'hijje';
@@ -161,32 +137,23 @@
       currentMode = 'rawan';
     }
 
-    renderLessonScreen(pageData, hasHijje && hasRawan);
+    renderLessonScreen(screenData, hasHijje && hasRawan);
     showScreen('screenLesson');
   }
 
-  function renderLessonScreen(pageData, showModeToggle) {
+  function renderLessonScreen(screenData, showModeToggle) {
     // 1. Title bar
     var lessonTitleEl = document.getElementById('lessonTitle');
-    var pills = [];
-    pageData.blocks.forEach(function(b) {
-      if (b.type === 'lesson' && b.pills) {
-        pills.push(b.pills.join(' · '));
-      }
-    });
-    lessonTitleEl.textContent = pills.length ? pills.join(' · ') : ('Page ' + pageData.page);
+    if (lessonTitleEl) {
+      lessonTitleEl.textContent = screenData.title;
+    }
 
     // 2. Hijje / Rawaan segmented control
     var segMode = document.getElementById('segMode');
     if (segMode) {
       if (showModeToggle) {
         segMode.style.display = 'inline-flex';
-        var btnHijje = document.getElementById('btnModeHijje');
-        var btnRawan = document.getElementById('btnModeRawan');
-        if (btnHijje && btnRawan) {
-          btnHijje.className = 'btn' + (currentMode === 'hijje' ? ' on' : ' inactive');
-          btnRawan.className = 'btn' + (currentMode === 'rawan' ? ' on' : ' inactive');
-        }
+        updateModeButtons();
       } else {
         segMode.style.display = 'none';
       }
@@ -194,23 +161,23 @@
 
     // 3. Left Sidebar: Notes & Explanation
     var sideNotesContainer = document.getElementById('sideNotes');
-    var sideHeadingEl = document.getElementById('sideHeading');
-    sideNotesContainer.innerHTML = '';
+    if (sideNotesContainer) {
+      sideNotesContainer.innerHTML = screenData.sideHtml || '';
 
-    var mainTitle = '';
-    pageData.blocks.forEach(function(b) {
-      if (b.type === 'title') {
-        if (!mainTitle) mainTitle = b.text;
-        var tEl = document.createElement('h3');
-        tEl.textContent = b.text;
-        sideNotesContainer.appendChild(tEl);
-      } else if (b.type === 'note') {
-        var nEl = document.createElement('div');
-        nEl.textContent = b.text;
-        sideNotesContainer.appendChild(nEl);
+      // Wire up Qayda Sunein button
+      var btnRule = sideNotesContainer.querySelector('#btnPlayRule');
+      if (btnRule) {
+        var ruleTrack = btnRule.getAttribute('data-track') || screenData.primaryTrack;
+        btnRule.onclick = function(e) {
+          e.stopPropagation();
+          if (QaidaPlayer.isRulePlaying()) {
+            QaidaPlayer.stop();
+          } else {
+            QaidaPlayer.playRule(ruleTrack);
+          }
+        };
       }
-    });
-    sideHeadingEl.textContent = mainTitle || 'Hidayat';
+    }
 
     // Reset Now Playing Box
     var bigW = document.getElementById('bigW');
@@ -222,85 +189,101 @@
 
     // 4. Right Sheet: Sections & Tiles
     var sheetContainer = document.getElementById('lessonSheet');
-    sheetContainer.innerHTML = '';
+    if (sheetContainer) {
+      sheetContainer.innerHTML = screenData.sheetHtml || '';
+      pagePlayableItems = attachTiles(sheetContainer, screenData);
+    }
 
-    pagePlayableItems = [];
-    var colorIndex = 0;
+    // 5. Footer info
+    updateFooter();
+  }
 
-    pageData.blocks.forEach(function(block, blockIndex) {
-      if (block.type !== 'section') return;
+  function updateModeButtons() {
+    var btnHijje = document.getElementById('btnModeHijje');
+    var btnRawan = document.getElementById('btnModeRawan');
+    if (btnHijje && btnRawan) {
+      btnHijje.className = 'btn' + (currentMode === 'hijje' ? ' on' : ' inactive');
+      btnRawan.className = 'btn' + (currentMode === 'rawan' ? ' on' : ' inactive');
+    }
+  }
 
-      var secHeading = document.createElement('div');
-      secHeading.className = 'sec';
-      secHeading.textContent = block.heading;
-      sheetContainer.appendChild(secHeading);
+  function attachTiles(sheetContainer, screenData) {
+    var playableList = [];
+    var tiles = sheetContainer.querySelectorAll('.tile, .line');
 
-      var isLines = (block.kind === 'lines');
-      var gridEl = document.createElement('div');
-      gridEl.className = isLines ? 'lines-wrap' : 'grid';
+    tiles.forEach(function(tileEl) {
+      var isMute = tileEl.classList.contains('mute');
+      var t = tileEl.getAttribute('data-t') || tileEl.textContent.trim();
 
-      if (!isLines) {
-        var cols = block.cols || 4;
-        gridEl.style.gridTemplateColumns = 'repeat(' + cols + ', 1fr)';
+      var audioHijje = tileEl.getAttribute('data-audio-hijje');
+      var audioRawan = tileEl.getAttribute('data-audio-rawan');
+      var track = tileEl.getAttribute('data-track');
+      var idx = parseInt(tileEl.getAttribute('data-idx'), 10);
+
+      var aMap = {};
+      if (audioHijje) {
+        var spH = audioHijje.split('/');
+        aMap.hijje = [spH[0], parseInt(spH[1], 10)];
+      }
+      if (audioRawan) {
+        var spR = audioRawan.split('/');
+        aMap.rawan = [spR[0], parseInt(spR[1], 10)];
+      }
+      if (!aMap.hijje && !aMap.rawan && track && !isNaN(idx)) {
+        aMap.rawan = [track, idx];
+        aMap.hijje = [track, idx];
       }
 
-      var items = block.items || [];
-      items.forEach(function(item) {
-        var pal = PASTEL_PALETTE[colorIndex % PASTEL_PALETTE.length];
-        colorIndex++;
+      var itemObj = {
+        t: t,
+        a: aMap,
+        el: tileEl
+      };
+      tileEl._qaidaItem = itemObj;
 
-        var tile = document.createElement('div');
-        var clusters = QaidaArabic.splitClusters(item.t);
-        var isWord = clusters.length > 1;
+      if (!isMute && QaidaPlayer.hasAudio(itemObj, currentMode)) {
+        playableList.push(itemObj);
+      }
 
-        tile.className = (isLines ? 'line' : 'tile') + (isWord ? ' word' : ' single');
-        tile.style.background = pal.bg;
-        tile.style.color = pal.text;
-        tile.setAttribute('tabindex', '0');
-
-        // Render Arabic with shaped letter spans
-        var arabicHtml = QaidaArabic.renderShapedWord(item.t);
-        tile.innerHTML = '<span class="ar hw">' + arabicHtml + '</span>';
-
-        item.el = tile;
-
-        var playable = QaidaPlayer.hasAudio(item, currentMode);
-        if (!playable) {
-          tile.classList.add('mute');
-        } else {
-          pagePlayableItems.push(item);
+      tileEl.addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (tileEl.classList.contains('mute') || !QaidaPlayer.hasAudio(itemObj, currentMode)) {
+          showToast('Is sabaq ki audio jald aa rahi hai, In shaa Allah');
+          return;
         }
+        QaidaPlayer.playItem(itemObj, currentMode);
+      });
 
-        tile.addEventListener('click', function() {
-          if (!QaidaPlayer.hasAudio(item, currentMode)) {
+      tileEl.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.keyCode === 13) {
+          e.stopPropagation();
+          if (tileEl.classList.contains('mute') || !QaidaPlayer.hasAudio(itemObj, currentMode)) {
             showToast('Is sabaq ki audio jald aa rahi hai, In shaa Allah');
             return;
           }
-          QaidaPlayer.playItem(item, currentMode);
-        });
-
-        gridEl.appendChild(tile);
+          QaidaPlayer.playItem(itemObj, currentMode);
+        }
       });
-
-      sheetContainer.appendChild(gridEl);
     });
 
-    // 5. Footer information & Progress
-    updateFooter();
+    return playableList;
   }
 
   function updateFooter(curItemNum, totalItems) {
     var footText = document.getElementById('footText');
     var footProg = document.getElementById('footProg');
+    var totalScreens = (window.QAIDA_APP_DATA && window.QAIDA_APP_DATA.totalScreens) || 85;
+    var screenData = getScreenData(currentScreenNumber);
+    var bookPage = screenData ? screenData.bookPage : currentScreenNumber;
 
     if (curItemNum && totalItems) {
-      footText.innerHTML = '&#9835; ' + curItemNum + ' / ' + totalItems + ' baj raha hai';
+      footText.innerHTML = '&#9835; ' + curItemNum + ' / ' + totalItems + ' baj raha hai &nbsp; (Screen ' + currentScreenNumber + ' / ' + totalScreens + ')';
       var pct = Math.round((curItemNum / totalItems) * 100);
       footProg.style.width = pct + '%';
     } else {
-      footText.textContent = 'Page ' + currentPageNumber + ' / 75';
-      var pagePct = Math.round((currentPageNumber / 75) * 100);
-      footProg.style.width = pagePct + '%';
+      footText.textContent = 'Kitab page ' + bookPage + ' · Screen ' + currentScreenNumber + ' / ' + totalScreens;
+      var screenPct = Math.round((currentScreenNumber / totalScreens) * 100);
+      footProg.style.width = screenPct + '%';
     }
   }
 
@@ -312,7 +295,7 @@
     document.getElementById('btnBack').addEventListener('click', function() {
       QaidaPlayer.stop();
       showScreen('screenHome');
-      if (currentActiveCardEl) {
+      if (currentActiveCardEl && window.QaidaNav) {
         QaidaNav.setFocus(currentActiveCardEl);
       }
     });
@@ -320,10 +303,12 @@
     // Poora page button
     var btnPlayPage = document.getElementById('btnPlayPage');
     btnPlayPage.addEventListener('click', function() {
+      var screenData = getScreenData(currentScreenNumber);
+      var pTrack = screenData ? screenData.primaryTrack : null;
       QaidaPlayer.togglePlayPage(pagePlayableItems, currentMode, function() {
-        markPageCompleted(currentPageNumber);
+        markScreenCompleted(currentScreenNumber);
         showToast('Mashaa Allah! Sabaq mukammal hua ★');
-      });
+      }, pTrack);
     });
 
     // Loop button
@@ -341,39 +326,56 @@
       btnSpeed.textContent = 'Raftaar ' + newSpeed + 'x';
     });
 
-    // Hijje / Rawaan segmented control
-    document.getElementById('btnModeHijje').addEventListener('click', function() {
-      if (currentMode !== 'hijje') {
-        currentMode = 'hijje';
-        openPage(currentPageNumber);
-      }
-    });
+    // Hijje button
+    var btnHijje = document.getElementById('btnModeHijje');
+    if (btnHijje) {
+      btnHijje.addEventListener('click', function() {
+        if (currentMode !== 'hijje') {
+          currentMode = 'hijje';
+          updateModeButtons();
+          QaidaPlayer.stop();
+          var sheetContainer = document.getElementById('lessonSheet');
+          var screenData = getScreenData(currentScreenNumber);
+          if (sheetContainer && screenData) {
+            pagePlayableItems = attachTiles(sheetContainer, screenData);
+          }
+        }
+      });
+    }
 
-    document.getElementById('btnModeRawan').addEventListener('click', function() {
-      if (currentMode !== 'rawan') {
-        currentMode = 'rawan';
-        openPage(currentPageNumber);
-      }
-    });
+    // Rawaan button
+    var btnRawan = document.getElementById('btnModeRawan');
+    if (btnRawan) {
+      btnRawan.addEventListener('click', function() {
+        if (currentMode !== 'rawan') {
+          currentMode = 'rawan';
+          updateModeButtons();
+          QaidaPlayer.stop();
+          var sheetContainer = document.getElementById('lessonSheet');
+          var screenData = getScreenData(currentScreenNumber);
+          if (sheetContainer && screenData) {
+            pagePlayableItems = attachTiles(sheetContainer, screenData);
+          }
+        }
+      });
+    }
 
-    // Footer Pichla / Agla page buttons
+    // Prev / Next page buttons
+    var totalScreens = (window.QAIDA_APP_DATA && window.QAIDA_APP_DATA.totalScreens) || 85;
+
     document.getElementById('btnPrevPage').addEventListener('click', function() {
-      var allPages = getAvailablePageNumbers();
-      var idx = allPages.indexOf(currentPageNumber);
-      if (idx > 0) {
-        openPage(allPages[idx - 1]);
+      if (currentScreenNumber > 1) {
+        openScreen(currentScreenNumber - 1);
       } else {
         showToast('Ye pehla sabaq hai');
       }
     });
 
     document.getElementById('btnNextPage').addEventListener('click', function() {
-      var allPages = getAvailablePageNumbers();
-      var idx = allPages.indexOf(currentPageNumber);
-      if (idx !== -1 && idx < allPages.length - 1) {
-        openPage(allPages[idx + 1]);
+      if (currentScreenNumber < totalScreens) {
+        openScreen(currentScreenNumber + 1);
       } else {
-        showToast('Agla sabaq jald aa raha hai, In shaa Allah');
+        showToast('Aap aakhiri sabaq par hain!');
       }
     });
 
@@ -386,6 +388,15 @@
         btnPlayPage.innerHTML = '&#9654; Poora page';
         btnPlayPage.className = 'btn go';
       }
+
+      var btnRule = document.getElementById('btnPlayRule');
+      if (btnRule) {
+        if (state.isRulePlaying) {
+          btnRule.innerHTML = '<span class="icon">&#9632;</span> <span class="txt">Rokhein</span>';
+        } else {
+          btnRule.innerHTML = '<span class="icon">&#128266;</span> <span class="txt">Qayda Sunein</span>';
+        }
+      }
     });
 
     QaidaPlayer.onProgress(function(cur, tot) {
@@ -393,45 +404,59 @@
     });
 
     // Navigation back key binding
-    QaidaNav.onBack(function() {
-      var lessonScreen = document.getElementById('screenLesson');
-      if (lessonScreen && lessonScreen.classList.contains('active')) {
-        QaidaPlayer.stop();
-        showScreen('screenHome');
-        if (currentActiveCardEl) {
-          QaidaNav.setFocus(currentActiveCardEl);
+    if (window.QaidaNav) {
+      QaidaNav.onBack(function() {
+        var lessonScreen = document.getElementById('screenLesson');
+        if (lessonScreen && lessonScreen.classList.contains('active')) {
+          QaidaPlayer.stop();
+          showScreen('screenHome');
+          if (currentActiveCardEl) {
+            QaidaNav.setFocus(currentActiveCardEl);
+          }
         }
-        return true; // Handled back in app
-      }
-      return false; // Exit app
-    });
+      });
+    }
 
-    // Play/Pause media key binding
-    QaidaNav.onPlayPause(function() {
-      var lessonScreen = document.getElementById('screenLesson');
-      if (lessonScreen && lessonScreen.classList.contains('active')) {
-        btnPlayPage.click();
+    // Keyboard shortcuts (Arrow navigation, space, etc.)
+    window.addEventListener('keydown', function(e) {
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) {
+        return;
+      }
+      if (e.key === 'Backspace' || e.key === 'Escape') {
+        var lessonScreen = document.getElementById('screenLesson');
+        if (lessonScreen && lessonScreen.classList.contains('active')) {
+          QaidaPlayer.stop();
+          showScreen('screenHome');
+          if (currentActiveCardEl && window.QaidaNav) {
+            QaidaNav.setFocus(currentActiveCardEl);
+          }
+        }
       }
     });
   }
 
-  // Initial load
+  /* ============================================================
+     APPLICATION INIT
+     ============================================================ */
   function init() {
     renderHomeCards();
     setupEvents();
-
-    var hashMatch = window.location.hash.match(/#p(\d+)/);
-    var queryMatch = window.location.search.match(/[?&]p=(\d+)/);
-    var initialPage = hashMatch ? parseInt(hashMatch[1], 10) : (queryMatch ? parseInt(queryMatch[1], 10) : null);
-
-    if (initialPage) {
-      openPage(initialPage);
-    } else {
-      showScreen('screenHome');
-    }
+    showScreen('screenHome');
   }
 
-  window.openPage = openPage;
-  window.addEventListener('DOMContentLoaded', init);
+  // Expose API on window
+  window.QaidaApp = {
+    init: init,
+    openScreen: openScreen,
+    getCurrentScreen: function() { return currentScreenNumber; },
+    getCurrentMode: function() { return currentMode; }
+  };
+
+  // Auto-init on DOMContentLoaded
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 
 })(window);

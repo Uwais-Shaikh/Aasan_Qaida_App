@@ -1,49 +1,13 @@
 {
  "key": "3-11",
  "auto": false,
+ "rule": [
+  0.65,
+  69.99
+ ],
  "segments": [
   [
-   0.65,
-   6.41
-  ],
-  [
-   7.33,
-   8.27
-  ],
-  [
-   9.08,
-   26.96
-  ],
-  [
-   28.06,
-   31.68
-  ],
-  [
-   32.58,
-   48.67
-  ],
-  [
-   49.85,
-   50.5
-  ],
-  [
-   51.5,
-   55.02
-  ],
-  [
-   55.84,
-   61.29
-  ],
-  [
-   62.53,
-   63.12
-  ],
-  [
-   64.2,
-   66.15
-  ],
-  [
-   67.29,
+   70.46,
    70.9
   ],
   [
@@ -80,14 +44,26 @@
   ],
   [
    116.65,
+   129.49
+  ],
+  [
+   130.29,
    131.46
   ],
   [
    132.36,
+   141.74
+  ],
+  [
+   142.51,
    149.08
   ],
   [
    149.91,
+   151.65
+  ],
+  [
+   152.4,
    163.29
   ],
   [
@@ -96,6 +72,10 @@
   ],
   [
    181.59,
+   189.07
+  ],
+  [
+   189.83,
    197.58
   ],
   [
@@ -116,6 +96,10 @@
   ],
   [
    262.45,
+   263.28
+  ],
+  [
+   264.03,
    267.32
   ],
   [
@@ -132,6 +116,14 @@
   ],
   [
    295.3,
+   302.81
+  ],
+  [
+   303.57,
+   309.89
+  ],
+  [
+   310.65,
    325.0
   ],
   [
@@ -144,6 +136,10 @@
   ],
   [
    334.55,
+   335.07
+  ],
+  [
+   335.83,
    340.89
   ],
   [
@@ -164,6 +160,14 @@
   ],
   [
    388.79,
+   389.66
+  ],
+  [
+   390.44,
+   422.32
+  ],
+  [
+   423.1,
    463.44
   ],
   [
@@ -178,7 +182,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.88,
+    "end": 0.25,
     "say": "huwa",
     "whole": false
    },
@@ -186,8 +190,8 @@
     "letters": [
      1
     ],
-    "start": 2.88,
-    "end": 5.76,
+    "start": 0.25,
+    "end": 0.5,
     "say": "huwa",
     "whole": true
    }
@@ -198,7 +202,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.47,
+    "end": 0.43,
     "say": "abu",
     "whole": false
    },
@@ -206,8 +210,8 @@
     "letters": [
      1
     ],
-    "start": 0.47,
-    "end": 0.94,
+    "start": 0.43,
+    "end": 0.87,
     "say": "abu",
     "whole": true
    }
@@ -218,7 +222,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.96,
+    "end": 0.2,
     "say": "auqada",
     "whole": false
    },
@@ -226,8 +230,8 @@
     "letters": [
      1
     ],
-    "start": 5.96,
-    "end": 11.92,
+    "start": 0.2,
+    "end": 0.39,
     "say": "auqada",
     "whole": false
    },
@@ -235,8 +239,8 @@
     "letters": [
      2
     ],
-    "start": 11.92,
-    "end": 17.88,
+    "start": 0.39,
+    "end": 0.59,
     "say": "auqada",
     "whole": true
    }
@@ -247,7 +251,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.21,
+    "end": 0.27,
     "say": "rusulu",
     "whole": false
    },
@@ -255,8 +259,8 @@
     "letters": [
      1
     ],
-    "start": 1.21,
-    "end": 2.41,
+    "start": 0.27,
+    "end": 0.54,
     "say": "rusulu",
     "whole": false
    },
@@ -264,8 +268,8 @@
     "letters": [
      2
     ],
-    "start": 2.41,
-    "end": 3.62,
+    "start": 0.54,
+    "end": 0.81,
     "say": "rusulu",
     "whole": true
    }
@@ -276,7 +280,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.36,
+    "end": 0.17,
     "say": "sudusu",
     "whole": false
    },
@@ -284,8 +288,8 @@
     "letters": [
      1
     ],
-    "start": 5.36,
-    "end": 10.73,
+    "start": 0.17,
+    "end": 0.33,
     "say": "sudusu",
     "whole": false
    },
@@ -293,8 +297,8 @@
     "letters": [
      2
     ],
-    "start": 10.73,
-    "end": 16.09,
+    "start": 0.33,
+    "end": 0.5,
     "say": "sudusu",
     "whole": true
    }
@@ -305,7 +309,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.22,
+    "end": 0.36,
     "say": "qutila",
     "whole": false
    },
@@ -313,8 +317,8 @@
     "letters": [
      1
     ],
-    "start": 0.22,
-    "end": 0.43,
+    "start": 0.36,
+    "end": 0.71,
     "say": "qutila",
     "whole": false
    },
@@ -322,8 +326,8 @@
     "letters": [
      2
     ],
-    "start": 0.43,
-    "end": 0.65,
+    "start": 0.71,
+    "end": 1.07,
     "say": "qutila",
     "whole": true
    }
@@ -334,7 +338,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.17,
+    "end": 1.25,
     "say": "fahuwa",
     "whole": false
    },
@@ -342,8 +346,8 @@
     "letters": [
      1
     ],
-    "start": 1.17,
-    "end": 2.35,
+    "start": 1.25,
+    "end": 2.5,
     "say": "fahuwa",
     "whole": false
    },
@@ -351,8 +355,8 @@
     "letters": [
      2
     ],
-    "start": 2.35,
-    "end": 3.52,
+    "start": 2.5,
+    "end": 3.75,
     "say": "fahuwa",
     "whole": true
    }
@@ -363,7 +367,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.82,
+    "end": 3.89,
     "say": "tajidu",
     "whole": false
    },
@@ -371,8 +375,8 @@
     "letters": [
      1
     ],
-    "start": 1.82,
-    "end": 3.63,
+    "start": 3.89,
+    "end": 7.79,
     "say": "tajidu",
     "whole": false
    },
@@ -380,8 +384,8 @@
     "letters": [
      2
     ],
-    "start": 3.63,
-    "end": 5.45,
+    "start": 7.79,
+    "end": 11.68,
     "say": "tajidu",
     "whole": true
    }
@@ -392,7 +396,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.2,
+    "end": 5.14,
     "say": "suhufu",
     "whole": false
    },
@@ -400,8 +404,8 @@
     "letters": [
      1
     ],
-    "start": 0.2,
-    "end": 0.39,
+    "start": 5.14,
+    "end": 10.28,
     "say": "suhufu",
     "whole": false
    },
@@ -409,8 +413,8 @@
     "letters": [
      2
     ],
-    "start": 0.39,
-    "end": 0.59,
+    "start": 10.28,
+    "end": 15.42,
     "say": "suhufu",
     "whole": true
    }
@@ -421,7 +425,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.65,
+    "end": 4.28,
     "say": "juaila",
     "whole": false
    },
@@ -429,8 +433,8 @@
     "letters": [
      1
     ],
-    "start": 0.65,
-    "end": 1.3,
+    "start": 4.28,
+    "end": 8.56,
     "say": "juaila",
     "whole": false
    },
@@ -438,8 +442,8 @@
     "letters": [
      2
     ],
-    "start": 1.3,
-    "end": 1.95,
+    "start": 8.56,
+    "end": 12.84,
     "say": "juaila",
     "whole": true
    }
@@ -450,7 +454,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.2,
+    "end": 0.39,
     "say": "zuaufa",
     "whole": false
    },
@@ -458,8 +462,8 @@
     "letters": [
      1
     ],
-    "start": 1.2,
-    "end": 2.41,
+    "start": 0.39,
+    "end": 0.78,
     "say": "zuaufa",
     "whole": false
    },
@@ -467,8 +471,8 @@
     "letters": [
      2
     ],
-    "start": 2.41,
-    "end": 3.61,
+    "start": 0.78,
+    "end": 1.17,
     "say": "zuaufa",
     "whole": true
    }
@@ -479,7 +483,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.29,
+    "end": 3.13,
     "say": "taziru",
     "whole": false
    },
@@ -487,8 +491,8 @@
     "letters": [
      1
     ],
-    "start": 0.29,
-    "end": 0.58,
+    "start": 3.13,
+    "end": 6.25,
     "say": "taziru",
     "whole": false
    },
@@ -496,8 +500,8 @@
     "letters": [
      2
     ],
-    "start": 0.58,
-    "end": 0.87,
+    "start": 6.25,
+    "end": 9.38,
     "say": "taziru",
     "whole": true
    }
@@ -508,7 +512,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.2,
+    "end": 2.19,
     "say": "nuzuru",
     "whole": false
    },
@@ -516,8 +520,8 @@
     "letters": [
      1
     ],
-    "start": 0.2,
-    "end": 0.39,
+    "start": 2.19,
+    "end": 4.38,
     "say": "nuzuru",
     "whole": false
    },
@@ -525,8 +529,8 @@
     "letters": [
      2
     ],
-    "start": 0.39,
-    "end": 0.59,
+    "start": 4.38,
+    "end": 6.57,
     "say": "nuzuru",
     "whole": true
    }
@@ -537,7 +541,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.27,
+    "end": 0.58,
     "say": "qudira",
     "whole": false
    },
@@ -545,8 +549,8 @@
     "letters": [
      1
     ],
-    "start": 0.27,
-    "end": 0.54,
+    "start": 0.58,
+    "end": 1.16,
     "say": "qudira",
     "whole": false
    },
@@ -554,8 +558,8 @@
     "letters": [
      2
     ],
-    "start": 0.54,
-    "end": 0.81,
+    "start": 1.16,
+    "end": 1.74,
     "say": "qudira",
     "whole": true
    }
@@ -566,7 +570,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.17,
+    "end": 3.63,
     "say": "hasuna",
     "whole": false
    },
@@ -574,8 +578,8 @@
     "letters": [
      1
     ],
-    "start": 0.17,
-    "end": 0.33,
+    "start": 3.63,
+    "end": 7.26,
     "say": "hasuna",
     "whole": false
    },
@@ -583,8 +587,8 @@
     "letters": [
      2
     ],
-    "start": 0.33,
-    "end": 0.5,
+    "start": 7.26,
+    "end": 10.89,
     "say": "hasuna",
     "whole": true
    }
@@ -595,7 +599,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.36,
+    "end": 5.06,
     "say": "narisu",
     "whole": false
    },
@@ -603,8 +607,8 @@
     "letters": [
      1
     ],
-    "start": 0.36,
-    "end": 0.71,
+    "start": 5.06,
+    "end": 10.13,
     "say": "narisu",
     "whole": false
    },
@@ -612,8 +616,8 @@
     "letters": [
      2
     ],
-    "start": 0.71,
-    "end": 1.07,
+    "start": 10.13,
+    "end": 15.19,
     "say": "narisu",
     "whole": true
    }
@@ -624,7 +628,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.25,
+    "end": 2.49,
     "say": "aumuru",
     "whole": false
    },
@@ -632,8 +636,8 @@
     "letters": [
      1
     ],
-    "start": 1.25,
-    "end": 2.5,
+    "start": 2.49,
+    "end": 4.99,
     "say": "aumuru",
     "whole": false
    },
@@ -641,8 +645,8 @@
     "letters": [
      2
     ],
-    "start": 2.5,
-    "end": 3.75,
+    "start": 4.99,
+    "end": 7.48,
     "say": "aumuru",
     "whole": true
    }
@@ -653,7 +657,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.89,
+    "end": 2.58,
     "say": "fuaila",
     "whole": false
    },
@@ -661,8 +665,8 @@
     "letters": [
      1
     ],
-    "start": 3.89,
-    "end": 7.79,
+    "start": 2.58,
+    "end": 5.17,
     "say": "fuaila",
     "whole": false
    },
@@ -670,8 +674,8 @@
     "letters": [
      2
     ],
-    "start": 7.79,
-    "end": 11.68,
+    "start": 5.17,
+    "end": 7.75,
     "say": "fuaila",
     "whole": true
    }
@@ -682,7 +686,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.14,
+    "end": 4.52,
     "say": "kabura",
     "whole": false
    },
@@ -690,8 +694,8 @@
     "letters": [
      1
     ],
-    "start": 5.14,
-    "end": 10.28,
+    "start": 4.52,
+    "end": 9.04,
     "say": "kabura",
     "whole": false
    },
@@ -699,8 +703,8 @@
     "letters": [
      2
     ],
-    "start": 10.28,
-    "end": 15.42,
+    "start": 9.04,
+    "end": 13.56,
     "say": "kabura",
     "whole": true
    }
@@ -711,7 +715,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.94,
+    "end": 2.59,
     "say": "yahabu",
     "whole": false
    },
@@ -719,8 +723,8 @@
     "letters": [
      1
     ],
-    "start": 4.94,
-    "end": 9.87,
+    "start": 2.59,
+    "end": 5.17,
     "say": "yahabu",
     "whole": false
    },
@@ -728,8 +732,8 @@
     "letters": [
      2
     ],
-    "start": 9.87,
-    "end": 14.81,
+    "start": 5.17,
+    "end": 7.76,
     "say": "yahabu",
     "whole": true
    }
@@ -740,7 +744,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.57,
+    "end": 2.25,
     "say": "kutubu",
     "whole": false
    },
@@ -748,8 +752,8 @@
     "letters": [
      1
     ],
-    "start": 5.57,
-    "end": 11.15,
+    "start": 2.25,
+    "end": 4.5,
     "say": "kutubu",
     "whole": false
    },
@@ -757,8 +761,8 @@
     "letters": [
      2
     ],
-    "start": 11.15,
-    "end": 16.72,
+    "start": 4.5,
+    "end": 6.75,
     "say": "kutubu",
     "whole": true
    }
@@ -769,7 +773,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.46,
+    "end": 10.03,
     "say": "zukira",
     "whole": false
    },
@@ -777,8 +781,8 @@
     "letters": [
      1
     ],
-    "start": 4.46,
-    "end": 8.92,
+    "start": 10.03,
+    "end": 20.07,
     "say": "zukira",
     "whole": false
    },
@@ -786,8 +790,8 @@
     "letters": [
      2
     ],
-    "start": 8.92,
-    "end": 13.38,
+    "start": 20.07,
+    "end": 30.1,
     "say": "zukira",
     "whole": true
    }
@@ -798,7 +802,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.06,
+    "end": 0.28,
     "say": "lahuwa",
     "whole": false
    },
@@ -806,8 +810,8 @@
     "letters": [
      1
     ],
-    "start": 5.06,
-    "end": 10.13,
+    "start": 0.28,
+    "end": 0.55,
     "say": "lahuwa",
     "whole": false
    },
@@ -815,8 +819,8 @@
     "letters": [
      2
     ],
-    "start": 10.13,
-    "end": 15.19,
+    "start": 0.55,
+    "end": 0.83,
     "say": "lahuwa",
     "whole": true
    }
@@ -827,7 +831,7 @@
      0
     ],
     "start": 0.0,
-    "end": 5.33,
+    "end": 1.1,
     "say": "hasabu",
     "whole": false
    },
@@ -835,8 +839,8 @@
     "letters": [
      1
     ],
-    "start": 5.33,
-    "end": 10.66,
+    "start": 1.1,
+    "end": 2.19,
     "say": "hasabu",
     "whole": false
    },
@@ -844,8 +848,8 @@
     "letters": [
      2
     ],
-    "start": 10.66,
-    "end": 15.99,
+    "start": 2.19,
+    "end": 3.29,
     "say": "hasabu",
     "whole": true
    }
@@ -856,7 +860,7 @@
      0
     ],
     "start": 0.0,
-    "end": 4.52,
+    "end": 3.06,
     "say": "juruza",
     "whole": false
    },
@@ -864,8 +868,8 @@
     "letters": [
      1
     ],
-    "start": 4.52,
-    "end": 9.04,
+    "start": 3.06,
+    "end": 6.13,
     "say": "juruza",
     "whole": false
    },
@@ -873,8 +877,8 @@
     "letters": [
      2
     ],
-    "start": 9.04,
-    "end": 13.56,
+    "start": 6.13,
+    "end": 9.19,
     "say": "juruza",
     "whole": true
    }
@@ -885,7 +889,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.59,
+    "end": 1.06,
     "say": "auriza",
     "whole": false
    },
@@ -893,8 +897,8 @@
     "letters": [
      1
     ],
-    "start": 2.59,
-    "end": 5.17,
+    "start": 1.06,
+    "end": 2.12,
     "say": "auriza",
     "whole": false
    },
@@ -902,8 +906,8 @@
     "letters": [
      2
     ],
-    "start": 5.17,
-    "end": 7.76,
+    "start": 2.12,
+    "end": 3.18,
     "say": "auriza",
     "whole": true
    }
@@ -914,7 +918,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.25,
+    "end": 3.7,
     "say": "subula",
     "whole": false
    },
@@ -922,8 +926,8 @@
     "letters": [
      1
     ],
-    "start": 2.25,
-    "end": 4.5,
+    "start": 3.7,
+    "end": 7.41,
     "say": "subula",
     "whole": false
    },
@@ -931,8 +935,8 @@
     "letters": [
      2
     ],
-    "start": 4.5,
-    "end": 6.75,
+    "start": 7.41,
+    "end": 11.11,
     "say": "subula",
     "whole": true
    }
@@ -943,7 +947,7 @@
      0
     ],
     "start": 0.0,
-    "end": 10.03,
+    "end": 2.5,
     "say": "masalu",
     "whole": false
    },
@@ -951,8 +955,8 @@
     "letters": [
      1
     ],
-    "start": 10.03,
-    "end": 20.07,
+    "start": 2.5,
+    "end": 5.01,
     "say": "masalu",
     "whole": false
    },
@@ -960,8 +964,8 @@
     "letters": [
      2
     ],
-    "start": 20.07,
-    "end": 30.1,
+    "start": 5.01,
+    "end": 7.51,
     "say": "masalu",
     "whole": true
    }
@@ -972,7 +976,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.62,
+    "end": 2.11,
     "say": "quziya",
     "whole": false
    },
@@ -980,8 +984,8 @@
     "letters": [
      1
     ],
-    "start": 1.62,
-    "end": 3.25,
+    "start": 2.11,
+    "end": 4.21,
     "say": "quziya",
     "whole": false
    },
@@ -989,8 +993,8 @@
     "letters": [
      2
     ],
-    "start": 3.25,
-    "end": 4.87,
+    "start": 4.21,
+    "end": 6.32,
     "say": "quziya",
     "whole": true
    }
@@ -1001,7 +1005,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.06,
+    "end": 4.78,
     "say": "aulima",
     "whole": false
    },
@@ -1009,8 +1013,8 @@
     "letters": [
      1
     ],
-    "start": 3.06,
-    "end": 6.13,
+    "start": 4.78,
+    "end": 9.57,
     "say": "aulima",
     "whole": false
    },
@@ -1018,8 +1022,8 @@
     "letters": [
      2
     ],
-    "start": 6.13,
-    "end": 9.19,
+    "start": 9.57,
+    "end": 14.35,
     "say": "aulima",
     "whole": true
    }
@@ -1030,7 +1034,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.79,
+    "end": 0.8,
     "say": "wahasuna",
     "whole": false
    },
@@ -1038,7 +1042,7 @@
     "letters": [
      1
     ],
-    "start": 0.79,
+    "start": 0.8,
     "end": 1.59,
     "say": "wahasuna",
     "whole": false
@@ -1048,7 +1052,7 @@
      2
     ],
     "start": 1.59,
-    "end": 2.38,
+    "end": 2.39,
     "say": "wahasuna",
     "whole": false
    },
@@ -1056,7 +1060,7 @@
     "letters": [
      3
     ],
-    "start": 2.38,
+    "start": 2.39,
     "end": 3.18,
     "say": "wahasuna",
     "whole": true
@@ -1068,7 +1072,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.78,
+    "end": 0.79,
     "say": "aazudaka",
     "whole": false
    },
@@ -1076,8 +1080,8 @@
     "letters": [
      1
     ],
-    "start": 2.78,
-    "end": 5.56,
+    "start": 0.79,
+    "end": 1.58,
     "say": "aazudaka",
     "whole": false
    },
@@ -1085,8 +1089,8 @@
     "letters": [
      2
     ],
-    "start": 5.56,
-    "end": 8.33,
+    "start": 1.58,
+    "end": 2.38,
     "say": "aazudaka",
     "whole": false
    },
@@ -1094,8 +1098,8 @@
     "letters": [
      3
     ],
-    "start": 8.33,
-    "end": 11.11,
+    "start": 2.38,
+    "end": 3.17,
     "say": "aazudaka",
     "whole": true
    }
@@ -1106,7 +1110,7 @@
      0
     ],
     "start": 0.0,
-    "end": 7.42,
+    "end": 0.13,
     "say": "wanuriaa",
     "whole": false
    },
@@ -1114,8 +1118,8 @@
     "letters": [
      1
     ],
-    "start": 7.42,
-    "end": 14.85,
+    "start": 0.13,
+    "end": 0.26,
     "say": "wanuriaa",
     "whole": false
    },
@@ -1123,8 +1127,8 @@
     "letters": [
      2
     ],
-    "start": 14.85,
-    "end": 22.27,
+    "start": 0.26,
+    "end": 0.39,
     "say": "wanuriaa",
     "whole": false
    },
@@ -1132,8 +1136,8 @@
     "letters": [
      3
     ],
-    "start": 22.27,
-    "end": 29.7,
+    "start": 0.39,
+    "end": 0.52,
     "say": "wanuriaa",
     "whole": true
    }
@@ -1144,7 +1148,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.8,
+    "end": 1.26,
     "say": "fatubiaa",
     "whole": false
    },
@@ -1152,8 +1156,8 @@
     "letters": [
      1
     ],
-    "start": 0.8,
-    "end": 1.59,
+    "start": 1.26,
+    "end": 2.53,
     "say": "fatubiaa",
     "whole": false
    },
@@ -1161,8 +1165,8 @@
     "letters": [
      2
     ],
-    "start": 1.59,
-    "end": 2.39,
+    "start": 2.53,
+    "end": 3.79,
     "say": "fatubiaa",
     "whole": false
    },
@@ -1170,8 +1174,8 @@
     "letters": [
      3
     ],
-    "start": 2.39,
-    "end": 3.18,
+    "start": 3.79,
+    "end": 5.06,
     "say": "fatubiaa",
     "whole": true
    }
@@ -1182,7 +1186,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.79,
+    "end": 0.82,
     "say": "wayarisu",
     "whole": false
    },
@@ -1190,8 +1194,8 @@
     "letters": [
      1
     ],
-    "start": 0.79,
-    "end": 1.59,
+    "start": 0.82,
+    "end": 1.64,
     "say": "wayarisu",
     "whole": false
    },
@@ -1199,8 +1203,8 @@
     "letters": [
      2
     ],
-    "start": 1.59,
-    "end": 2.38,
+    "start": 1.64,
+    "end": 2.46,
     "say": "wayarisu",
     "whole": false
    },
@@ -1208,8 +1212,8 @@
     "letters": [
      3
     ],
-    "start": 2.38,
-    "end": 3.17,
+    "start": 2.46,
+    "end": 3.28,
     "say": "wayarisu",
     "whole": true
    }
@@ -1220,7 +1224,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.58,
+    "end": 2.62,
     "say": "faaulima",
     "whole": false
    },
@@ -1228,8 +1232,8 @@
     "letters": [
      1
     ],
-    "start": 1.58,
-    "end": 3.17,
+    "start": 2.62,
+    "end": 5.25,
     "say": "faaulima",
     "whole": false
    },
@@ -1237,8 +1241,8 @@
     "letters": [
      2
     ],
-    "start": 3.17,
-    "end": 4.75,
+    "start": 5.25,
+    "end": 7.87,
     "say": "faaulima",
     "whole": false
    },
@@ -1246,8 +1250,8 @@
     "letters": [
      3
     ],
-    "start": 4.75,
-    "end": 6.34,
+    "start": 7.87,
+    "end": 10.49,
     "say": "faaulima",
     "whole": true
    }
@@ -1258,7 +1262,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.82,
+    "end": 3.58,
     "say": "hutamati",
     "whole": false
    },
@@ -1266,8 +1270,8 @@
     "letters": [
      1
     ],
-    "start": 0.82,
-    "end": 1.64,
+    "start": 3.58,
+    "end": 7.17,
     "say": "hutamati",
     "whole": false
    },
@@ -1275,8 +1279,8 @@
     "letters": [
      2
     ],
-    "start": 1.64,
-    "end": 2.46,
+    "start": 7.17,
+    "end": 10.75,
     "say": "hutamati",
     "whole": false
    },
@@ -1284,8 +1288,8 @@
     "letters": [
      3
     ],
-    "start": 2.46,
-    "end": 3.28,
+    "start": 10.75,
+    "end": 14.33,
     "say": "hutamati",
     "whole": true
    }
@@ -1296,7 +1300,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.62,
+    "end": 3.71,
     "say": "wawuziaa",
     "whole": false
    },
@@ -1304,8 +1308,8 @@
     "letters": [
      1
     ],
-    "start": 2.62,
-    "end": 5.25,
+    "start": 3.71,
+    "end": 7.43,
     "say": "wawuziaa",
     "whole": false
    },
@@ -1313,8 +1317,8 @@
     "letters": [
      2
     ],
-    "start": 5.25,
-    "end": 7.87,
+    "start": 7.43,
+    "end": 11.14,
     "say": "wawuziaa",
     "whole": false
    },
@@ -1322,8 +1326,8 @@
     "letters": [
      3
     ],
-    "start": 7.87,
-    "end": 10.49,
+    "start": 11.14,
+    "end": 14.86,
     "say": "wawuziaa",
     "whole": true
    }
@@ -1334,7 +1338,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.58,
+    "end": 0.22,
     "say": "lanubiza",
     "whole": false
    },
@@ -1342,8 +1346,8 @@
     "letters": [
      1
     ],
-    "start": 3.58,
-    "end": 7.16,
+    "start": 0.22,
+    "end": 0.43,
     "say": "lanubiza",
     "whole": false
    },
@@ -1351,8 +1355,8 @@
     "letters": [
      2
     ],
-    "start": 7.16,
-    "end": 10.75,
+    "start": 0.43,
+    "end": 0.65,
     "say": "lanubiza",
     "whole": false
    },
@@ -1360,8 +1364,8 @@
     "letters": [
      3
     ],
-    "start": 10.75,
-    "end": 14.33,
+    "start": 0.65,
+    "end": 0.87,
     "say": "lanubiza",
     "whole": true
    }
@@ -1372,7 +1376,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.72,
+    "end": 7.97,
     "say": "fabuhita",
     "whole": false
    },
@@ -1380,8 +1384,8 @@
     "letters": [
      1
     ],
-    "start": 3.72,
-    "end": 7.43,
+    "start": 7.97,
+    "end": 15.94,
     "say": "fabuhita",
     "whole": false
    },
@@ -1389,8 +1393,8 @@
     "letters": [
      2
     ],
-    "start": 7.43,
-    "end": 11.15,
+    "start": 15.94,
+    "end": 23.91,
     "say": "fabuhita",
     "whole": false
    },
@@ -1398,8 +1402,8 @@
     "letters": [
      3
     ],
-    "start": 11.15,
-    "end": 14.86,
+    "start": 23.91,
+    "end": 31.88,
     "say": "fabuhita",
     "whole": true
    }
@@ -1410,7 +1414,7 @@
      0
     ],
     "start": 0.0,
-    "end": 18.66,
+    "end": 10.09,
     "say": "wanufikha",
     "whole": false
    },
@@ -1418,8 +1422,8 @@
     "letters": [
      1
     ],
-    "start": 18.66,
-    "end": 37.32,
+    "start": 10.09,
+    "end": 20.17,
     "say": "wanufikha",
     "whole": false
    },
@@ -1427,8 +1431,8 @@
     "letters": [
      2
     ],
-    "start": 37.32,
-    "end": 55.99,
+    "start": 20.17,
+    "end": 30.26,
     "say": "wanufikha",
     "whole": false
    },
@@ -1436,8 +1440,8 @@
     "letters": [
      3
     ],
-    "start": 55.99,
-    "end": 74.65,
+    "start": 30.26,
+    "end": 40.34,
     "say": "wanufikha",
     "whole": true
    }
@@ -1457,7 +1461,7 @@
      1
     ],
     "start": 3.33,
-    "end": 6.66,
+    "end": 6.67,
     "say": "laquziaa",
     "whole": false
    },
@@ -1465,7 +1469,7 @@
     "letters": [
      2
     ],
-    "start": 6.66,
+    "start": 6.67,
     "end": 10.0,
     "say": "laquziaa",
     "whole": false
