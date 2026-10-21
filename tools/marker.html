@@ -57,6 +57,20 @@
     button.primary { background: var(--primary); color: #412402; font-weight: 700; border-color: var(--primary); }
     button.success { background: var(--green); border-color: var(--green); color: #fff; font-weight: 700; }
     button.action { background: #2b4c7e; border-color: #3b629b; }
+    .nudge-btn {
+      background: #334155;
+      color: #cbd5e1;
+      border: 1px solid #475569;
+      border-radius: 4px;
+      padding: 4px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .nudge-btn:hover {
+      background: #475569;
+      color: #fff;
+    }
 
     .main {
       flex: 1;
@@ -628,10 +642,9 @@
 
           row.addEventListener('click', () => {
             selectedItemIndex = idx;
+            seekTo(seg[0]);
             renderItemsList();
             renderInspector();
-            seekTo(seg[0]);
-            drawWaveform();
           });
 
           itemsList.appendChild(row);
@@ -642,6 +655,47 @@
         if (selRow) {
           selRow.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
+      }
+
+      function updateItemRowText(idx) {
+        if (!itemsList) return;
+        const rowIndex = idx === -1 ? 0 : idx + 1;
+        const row = itemsList.children[rowIndex];
+        if (!row) return;
+        const timeSpan = row.querySelector('.item-time');
+        if (!timeSpan) return;
+        if (idx === -1 && rule && rule.length === 2) {
+          const rDur = (rule[1] - rule[0]).toFixed(2);
+          timeSpan.textContent = `${rule[0].toFixed(2)}s – ${rule[1].toFixed(2)}s (${rDur}s)`;
+        } else if (segments[idx]) {
+          const s = segments[idx];
+          const dur = (s[1] - s[0]).toFixed(2);
+          timeSpan.textContent = `${s[0].toFixed(2)}s – ${s[1].toFixed(2)}s (${dur}s)`;
+        }
+      }
+
+      function syncActiveInputs() {
+        const inpItemStart = document.getElementById('inpItemStart');
+        const inpItemEnd = document.getElementById('inpItemEnd');
+        if (inpItemStart && inpItemEnd && selectedItemIndex >= 0 && segments[selectedItemIndex]) {
+          const s = parseFloat(inpItemStart.value);
+          const e = parseFloat(inpItemEnd.value);
+          if (!isNaN(s) && !isNaN(e)) {
+            segments[selectedItemIndex][0] = Math.max(0, Math.round(s * 100) / 100);
+            segments[selectedItemIndex][1] = Math.max(segments[selectedItemIndex][0] + 0.05, Math.round(e * 100) / 100);
+          }
+        }
+        const inpRuleStart = document.getElementById('inpRuleStart');
+        const inpRuleEnd = document.getElementById('inpRuleEnd');
+        if (inpRuleStart && inpRuleEnd && rule && rule.length === 2) {
+          const rs = parseFloat(inpRuleStart.value);
+          const re = parseFloat(inpRuleEnd.value);
+          if (!isNaN(rs) && !isNaN(re)) {
+            rule[0] = Math.max(0, Math.round(rs * 100) / 100);
+            rule[1] = Math.max(rule[0] + 0.1, Math.round(re * 100) / 100);
+          }
+        }
+        saveLocalDraft();
       }
 
       function renderInspector() {
@@ -790,14 +844,58 @@
 
         const txt = trackData.items[selectedItemIndex];
         const seg = segments[selectedItemIndex] || [0, 2];
+        const dur = (seg[1] - seg[0]).toFixed(2);
         inspectTitle.textContent = `Item [${selectedItemIndex}]: ${txt}`;
 
         const parts = partsData[selectedItemIndex] || [];
         let html = `
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-            <span style="font-size:26px; font-family:'Noto Naskh Arabic', serif;" class="ar">${txt}</span>
-            <span>Duration: ${(seg[1] - seg[0]).toFixed(2)}s</span>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+            <span style="font-size:32px; font-family:'Noto Naskh Arabic', serif;" class="ar">${txt}</span>
+            <div style="text-align:right;">
+              <span id="inspectDurationBadge" style="background:#f59e0b; color:#0f172a; padding:3px 10px; border-radius:6px; font-family:monospace; font-size:13px; font-weight:700;">
+                ${dur}s
+              </span>
+            </div>
           </div>
+
+          <!-- Item Timing Controls -->
+          <div style="background: rgba(255,255,255,0.04); border: 1px solid #3e3e4a; border-radius: 8px; padding: 12px; margin-bottom: 16px;">
+            <div style="font-weight:700; color:#EF9F27; font-size:13px; margin-bottom:10px; display:flex; justify-content:space-between; align-items:center;">
+              <span>⏱️ Item Audio Timing</span>
+              <button id="btnPlayCurrentItem" style="background:#EF9F27; color:#412402; border:none; padding:4px 10px; border-radius:4px; font-weight:700; font-size:11px; cursor:pointer;">▶ Play Item</button>
+            </div>
+
+            <!-- Start Time -->
+            <div style="margin-bottom:10px;">
+              <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:4px; color:#cbd5e1;">
+                <span>Start (seconds):</span>
+                <button id="btnSnapStartCursor" style="background:none; border:none; color:#EF9F27; cursor:pointer; font-size:11px; text-decoration:underline;">⏮ Snap to Cursor</button>
+              </div>
+              <div style="display:flex; gap:4px; align-items:center;">
+                <input type="number" step="0.05" id="inpItemStart" value="${seg[0].toFixed(2)}" style="flex:1; padding:6px 8px; background:#1e1e24; border:1px solid #475569; color:#fff; border-radius:6px; font-family:monospace; font-size:13px;">
+                <button class="nudge-btn" data-t="start" data-d="-0.1">-0.1s</button>
+                <button class="nudge-btn" data-t="start" data-d="-0.05">-0.05s</button>
+                <button class="nudge-btn" data-t="start" data-d="0.05">+0.05s</button>
+                <button class="nudge-btn" data-t="start" data-d="0.1">+0.1s</button>
+              </div>
+            </div>
+
+            <!-- End Time -->
+            <div>
+              <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:4px; color:#cbd5e1;">
+                <span>End (seconds):</span>
+                <button id="btnSnapEndCursor" style="background:none; border:none; color:#EF9F27; cursor:pointer; font-size:11px; text-decoration:underline;">⏭ Snap to Cursor</button>
+              </div>
+              <div style="display:flex; gap:4px; align-items:center;">
+                <input type="number" step="0.05" id="inpItemEnd" value="${seg[1].toFixed(2)}" style="flex:1; padding:6px 8px; background:#1e1e24; border:1px solid #475569; color:#fff; border-radius:6px; font-family:monospace; font-size:13px;">
+                <button class="nudge-btn" data-t="end" data-d="-0.1">-0.1s</button>
+                <button class="nudge-btn" data-t="end" data-d="-0.05">-0.05s</button>
+                <button class="nudge-btn" data-t="end" data-d="0.05">+0.05s</button>
+                <button class="nudge-btn" data-t="end" data-d="0.1">+0.1s</button>
+              </div>
+            </div>
+          </div>
+
           <div style="font-weight:700; margin-bottom:8px;">Per-Letter Parts:</div>
         `;
 
@@ -819,6 +917,54 @@
         });
 
         inspectContent.innerHTML = html;
+
+        // Wire up timing inputs
+        const inpStart = inspectContent.querySelector('#inpItemStart');
+        const inpEnd = inspectContent.querySelector('#inpItemEnd');
+        const durBadge = inspectContent.querySelector('#inspectDurationBadge');
+
+        function applyItemTimeChange(newStart, newEnd) {
+          const s = Math.max(0, Math.round(newStart * 100) / 100);
+          const e = Math.max(s + 0.05, Math.round(newEnd * 100) / 100);
+          seg[0] = s;
+          seg[1] = e;
+          inpStart.value = s.toFixed(2);
+          inpEnd.value = e.toFixed(2);
+          durBadge.textContent = (e - s).toFixed(2) + 's';
+          saveLocalDraft();
+          drawWaveform();
+          updateItemRowText(selectedItemIndex);
+        }
+
+        inpStart.addEventListener('input', () => {
+          const val = parseFloat(inpStart.value);
+          if (!isNaN(val)) applyItemTimeChange(val, seg[1]);
+        });
+        inpEnd.addEventListener('input', () => {
+          const val = parseFloat(inpEnd.value);
+          if (!isNaN(val)) applyItemTimeChange(seg[0], val);
+        });
+
+        inspectContent.querySelectorAll('.nudge-btn').forEach(b => {
+          b.addEventListener('click', () => {
+            const delta = parseFloat(b.dataset.d);
+            if (b.dataset.t === 'start') {
+              applyItemTimeChange(seg[0] + delta, seg[1]);
+            } else {
+              applyItemTimeChange(seg[0], seg[1] + delta);
+            }
+          });
+        });
+
+        inspectContent.querySelector('#btnSnapStartCursor').addEventListener('click', () => {
+          applyItemTimeChange(currentPlayheadSec, seg[1]);
+        });
+        inspectContent.querySelector('#btnSnapEndCursor').addEventListener('click', () => {
+          applyItemTimeChange(seg[0], currentPlayheadSec);
+        });
+        inspectContent.querySelector('#btnPlayCurrentItem').addEventListener('click', () => {
+          btnPlayItem.click();
+        });
 
         inspectContent.querySelectorAll('.part-say-input').forEach(inp => {
           inp.addEventListener('input', (e) => {
@@ -965,31 +1111,50 @@
 
         let foundHandle = null;
 
-        // 1. Check Rule handles first
-        if (rule && rule.length === 2) {
+        // 1. If an item is already selected, check its handles FIRST with high priority!
+        if (selectedItemIndex >= 0 && segments[selectedItemIndex]) {
+          const [s, end] = segments[selectedItemIndex];
+          if (Math.abs(clickX - s * pxPerSec) < 14) {
+            foundHandle = { itemIndex: selectedItemIndex, type: 'start' };
+          } else if (Math.abs(clickX - end * pxPerSec) < 14) {
+            foundHandle = { itemIndex: selectedItemIndex, type: 'end' };
+          }
+        }
+
+        // 2. If Rule is selected (-1), check Rule handles with priority
+        if (!foundHandle && selectedItemIndex === -1 && rule && rule.length === 2) {
+          if (Math.abs(clickX - rule[0] * pxPerSec) < 14) {
+            foundHandle = { isRule: true, type: 'start' };
+          } else if (Math.abs(clickX - rule[1] * pxPerSec) < 14) {
+            foundHandle = { isRule: true, type: 'end' };
+          }
+        }
+
+        // 3. Otherwise check item handles
+        if (!foundHandle) {
+          for (let i = 0; i < segments.length; i++) {
+            const [s, end] = segments[i];
+            if (Math.abs(clickX - s * pxPerSec) < 12) {
+              foundHandle = { itemIndex: i, type: 'start' };
+              selectedItemIndex = i;
+              break;
+            }
+            if (Math.abs(clickX - end * pxPerSec) < 12) {
+              foundHandle = { itemIndex: i, type: 'end' };
+              selectedItemIndex = i;
+              break;
+            }
+          }
+        }
+
+        // 4. Check Rule handles if not yet found
+        if (!foundHandle && rule && rule.length === 2) {
           if (Math.abs(clickX - rule[0] * pxPerSec) < 12) {
             foundHandle = { isRule: true, type: 'start' };
             selectedItemIndex = -1;
           } else if (Math.abs(clickX - rule[1] * pxPerSec) < 12) {
             foundHandle = { isRule: true, type: 'end' };
             selectedItemIndex = -1;
-          }
-        }
-
-        // 2. Check Item segment handles
-        if (!foundHandle) {
-          for (let i = 0; i < segments.length; i++) {
-            const [s, end] = segments[i];
-            if (Math.abs(clickX - s * pxPerSec) < 10) {
-              foundHandle = { itemIndex: i, type: 'start' };
-              selectedItemIndex = i;
-              break;
-            }
-            if (Math.abs(clickX - end * pxPerSec) < 10) {
-              foundHandle = { itemIndex: i, type: 'end' };
-              selectedItemIndex = i;
-              break;
-            }
           }
         }
 
@@ -1054,6 +1219,11 @@
           } else if (draggingHandle.type === 'end') {
             rule[1] = Math.max(rule[0] + 0.1, curT);
           }
+          const inpRuleStart = document.getElementById('inpRuleStart');
+          const inpRuleEnd = document.getElementById('inpRuleEnd');
+          if (inpRuleStart) inpRuleStart.value = rule[0].toFixed(2);
+          if (inpRuleEnd) inpRuleEnd.value = rule[1].toFixed(2);
+          updateItemRowText(-1);
         } else {
           const seg = segments[draggingHandle.itemIndex];
           if (draggingHandle.type === 'start') {
@@ -1061,11 +1231,15 @@
           } else if (draggingHandle.type === 'end') {
             seg[1] = Math.max(curT, seg[0] + 0.05);
           }
+          const inpItemStart = document.getElementById('inpItemStart');
+          const inpItemEnd = document.getElementById('inpItemEnd');
+          const durBadge = document.getElementById('inspectDurationBadge');
+          if (inpItemStart) inpItemStart.value = seg[0].toFixed(2);
+          if (inpItemEnd) inpItemEnd.value = seg[1].toFixed(2);
+          if (durBadge) durBadge.textContent = (seg[1] - seg[0]).toFixed(2) + 's';
+          updateItemRowText(draggingHandle.itemIndex);
         }
 
-        saveLocalDraft();
-        renderItemsList();
-        renderInspector();
         drawWaveform();
       });
 
@@ -1073,6 +1247,8 @@
         if (draggingHandle) {
           draggingHandle = null;
           saveLocalDraft();
+          renderInspector();
+          renderItemsList();
         }
       });
 
@@ -1167,6 +1343,8 @@
 
       // Export JSON (Download)
       btnExportJson.addEventListener('click', () => {
+        syncActiveInputs();
+
         const out = {
           key: currentKey,
           auto: false,
@@ -1179,11 +1357,13 @@
         a.href = URL.createObjectURL(blob);
         a.download = `${currentKey}.json`;
         a.click();
-        showToast(`Downloaded ${currentKey}.json`);
+        showToast(`✓ Downloaded updated ${currentKey}.json (${segments.length} items)`);
       });
 
       // Direct Save & Apply
       btnSaveApply.addEventListener('click', async () => {
+        syncActiveInputs();
+
         const out = {
           key: currentKey,
           auto: false,
