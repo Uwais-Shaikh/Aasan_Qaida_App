@@ -167,9 +167,9 @@
       // Wire up Qayda Sunein button
       var btnRule = sideNotesContainer.querySelector('#btnPlayRule');
       if (btnRule) {
-        var ruleTrack = btnRule.getAttribute('data-track') || screenData.primaryTrack;
         btnRule.onclick = function(e) {
           e.stopPropagation();
+          var ruleTrack = getModeRuleTrack(screenData, currentMode) || btnRule.getAttribute('data-track');
           if (QaidaPlayer.isRulePlaying()) {
             QaidaPlayer.stop();
           } else {
@@ -194,6 +194,18 @@
 
     // 5. Footer info
     updateFooter();
+  }
+
+  function getModeRuleTrack(screenData, mode) {
+    if (!screenData) return null;
+    var items = screenData.items || [];
+    for (var i = 0; i < items.length; i++) {
+      var a = items[i].a;
+      if (a && a[mode] && a[mode][0]) {
+        return a[mode][0];
+      }
+    }
+    return screenData.primaryTrack || null;
   }
 
   function updateModeButtons() {
@@ -350,7 +362,7 @@
     var btnPlayPage = document.getElementById('btnPlayPage');
     btnPlayPage.addEventListener('click', function() {
       var screenData = getScreenData(currentScreenNumber);
-      var pTrack = screenData ? screenData.primaryTrack : null;
+      var pTrack = getModeRuleTrack(screenData, currentMode);
       QaidaPlayer.togglePlayPage(pagePlayableItems, currentMode, function() {
         markScreenCompleted(currentScreenNumber);
         showToast('Mashaa Allah! Sabaq mukammal hua ★');
@@ -372,20 +384,34 @@
       btnSpeed.textContent = 'Raftaar ' + newSpeed + 'x';
     });
 
+    function switchAndPlayMode(mode) {
+      var changed = currentMode !== mode;
+      currentMode = mode;
+      updateModeButtons();
+      var sheetContainer = document.getElementById('lessonSheet');
+      var screenData = getScreenData(currentScreenNumber);
+      if (changed && sheetContainer && screenData) {
+        pagePlayableItems = attachTiles(sheetContainer, screenData);
+      }
+      var pTrack = getModeRuleTrack(screenData, currentMode);
+      if (changed) {
+        QaidaPlayer.playPage(pagePlayableItems, currentMode, function() {
+          markScreenCompleted(currentScreenNumber);
+          showToast('Mashaa Allah! Sabaq mukammal hua ★');
+        }, pTrack);
+      } else {
+        QaidaPlayer.togglePlayPage(pagePlayableItems, currentMode, function() {
+          markScreenCompleted(currentScreenNumber);
+          showToast('Mashaa Allah! Sabaq mukammal hua ★');
+        }, pTrack);
+      }
+    }
+
     // Hijje button
     var btnHijje = document.getElementById('btnModeHijje');
     if (btnHijje) {
       btnHijje.addEventListener('click', function() {
-        if (currentMode !== 'hijje') {
-          currentMode = 'hijje';
-          updateModeButtons();
-          QaidaPlayer.stop();
-          var sheetContainer = document.getElementById('lessonSheet');
-          var screenData = getScreenData(currentScreenNumber);
-          if (sheetContainer && screenData) {
-            pagePlayableItems = attachTiles(sheetContainer, screenData);
-          }
-        }
+        switchAndPlayMode('hijje');
       });
     }
 
@@ -393,16 +419,7 @@
     var btnRawan = document.getElementById('btnModeRawan');
     if (btnRawan) {
       btnRawan.addEventListener('click', function() {
-        if (currentMode !== 'rawan') {
-          currentMode = 'rawan';
-          updateModeButtons();
-          QaidaPlayer.stop();
-          var sheetContainer = document.getElementById('lessonSheet');
-          var screenData = getScreenData(currentScreenNumber);
-          if (sheetContainer && screenData) {
-            pagePlayableItems = attachTiles(sheetContainer, screenData);
-          }
-        }
+        switchAndPlayMode('rawan');
       });
     }
 
