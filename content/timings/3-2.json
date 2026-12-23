@@ -2,29 +2,29 @@
  "key": "3-2",
  "auto": false,
  "rule": [
-  0.0,
+  0,
   69.34
  ],
  "segments": [
   [
-   76.95,
-   78.52
+   77.92,
+   79.14
   ],
   [
    79.43,
-   80.1
+   80.34
   ],
   [
    80.97,
-   81.45
+   81.76
   ],
   [
    82.44,
-   82.92
+   82.98
   ],
   [
    83.74,
-   84.44
+   84.51
   ],
   [
    85.35,
@@ -129,7 +129,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 1.15,
     "say": "alif zabar a",
     "whole": true
@@ -140,7 +140,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.67,
     "say": "be zabar ba",
     "whole": true
@@ -151,7 +151,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "te zabar ta",
     "whole": true
@@ -162,7 +162,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "se zabar sa",
     "whole": true
@@ -173,7 +173,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.7,
     "say": "jeem zabar ja",
     "whole": true
@@ -184,7 +184,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.7,
     "say": "haa zabar ha",
     "whole": true
@@ -195,7 +195,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.66,
     "say": "khaa zabar kha",
     "whole": true
@@ -206,7 +206,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.66,
     "say": "daal zabar da",
     "whole": true
@@ -217,7 +217,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.68,
     "say": "zaal zabar za",
     "whole": true
@@ -228,7 +228,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.91,
     "say": "re zabar ra",
     "whole": true
@@ -239,7 +239,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.76,
     "say": "ze zabar za",
     "whole": true
@@ -250,7 +250,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.72,
     "say": "seen zabar sa",
     "whole": true
@@ -261,7 +261,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.72,
     "say": "sheen zabar sha",
     "whole": true
@@ -272,7 +272,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.87,
     "say": "suaad zabar sa",
     "whole": true
@@ -283,7 +283,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.7,
     "say": "zuaad zabar za",
     "whole": true
@@ -294,7 +294,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.52,
     "say": "toe zabar ta",
     "whole": true
@@ -305,7 +305,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.77,
     "say": "zoe zabar za",
     "whole": true
@@ -316,7 +316,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.71,
     "say": "ain zabar aa",
     "whole": true
@@ -327,7 +327,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.65,
     "say": "ghain zabar gha",
     "whole": true
@@ -338,7 +338,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "fe zabar fa",
     "whole": true
@@ -349,7 +349,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.6,
     "say": "qaaf zabar qa",
     "whole": true
@@ -360,7 +360,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "kaaf zabar ka",
     "whole": true
@@ -371,7 +371,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.7,
     "say": "laam zabar la",
     "whole": true
@@ -382,7 +382,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.63,
     "say": "meem zabar ma",
     "whole": true
@@ -393,7 +393,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.59,
     "say": "noon zabar na",
     "whole": true
@@ -404,7 +404,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.8,
     "say": "waao zabar wa",
     "whole": true
@@ -415,7 +415,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.7,
     "say": "haa zabar ha",
     "whole": true
@@ -426,7 +426,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.53,
     "say": "hamza zabar a",
     "whole": true
@@ -437,7 +437,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.68,
     "say": "ye zabar aa",
     "whole": true
@@ -446,6 +446,6 @@
  },
  "intro": [
   71.34,
-  76.7
+  77.76
  ]
 }

@@ -254,6 +254,7 @@ def process_track(key, rec_path, tracks, force_auto=False):
         "file": rec_path.name,
         "duration": duration,
         "rule": rule,
+        "intro": intro,
         "segments": segs,
         "items": [it["t"] for it in items],
         "peaks": [round(float(p), 2) for p in peaks],

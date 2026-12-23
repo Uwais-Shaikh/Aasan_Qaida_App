@@ -142,6 +142,7 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                 data = json.loads(body)
                 key = data.get("key")
                 rule = data.get("rule", None)
+                intro = data.get("intro", None)
                 segments = data.get("segments", [])
                 parts = data.get("parts", {})
                 items_text = data.get("items", None)
@@ -168,6 +169,8 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                     "segments": segments,
                     "parts": parts
                 }
+                if intro is not None:
+                    out_data["intro"] = intro
                 out_file.write_text(json.dumps(out_data, ensure_ascii=False, indent=1), encoding="utf-8")
 
                 # 2. Re-slice clips for this track
@@ -182,14 +185,15 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                     self.send_json(404, {"ok": False, "error": f"Recording for {key} not found"})
                     return
 
-                counts, rules, timings, marker = split_audio.load_existing_data()
-                n, parts_out, marker_info, has_rule = split_audio.process_track(key, rec_path, tracks, force_auto=False)
+                counts, rules, intros, timings, marker = split_audio.load_existing_data()
+                n, parts_out, marker_info, has_rule, has_intro = split_audio.process_track(key, rec_path, tracks, force_auto=False)
                 if n is not None:
                     counts[key] = n
                     rules[key] = has_rule
+                    intros[key] = has_intro
                     timings[key] = parts_out
                     marker[key] = marker_info
-                    split_audio.save_data(counts, rules, timings, marker)
+                    split_audio.save_data(counts, rules, intros, timings, marker)
 
                 self.send_json(200, {
                     "ok": True,

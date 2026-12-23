@@ -530,6 +530,7 @@
       let currentKey = null;
       let trackData = null;
       let rule = null;
+      let intro = null;
       let segments = [];
       let partsData = {};
       let selectedItemIndex = 0;
@@ -570,6 +571,7 @@
           const draft = {
             key: currentKey,
             rule: rule,
+            intro: intro,
             segments: segments,
             parts: partsData,
             items: trackData ? trackData.items : null,
@@ -600,6 +602,7 @@
         let loadedSegments = null;
         let loadedParts = null;
         let loadedRule = null;
+        let loadedIntro = null;
 
         // 1. Try to fetch fresh content/timings/<key>.json directly
         try {
@@ -610,6 +613,7 @@
               loadedSegments = json.segments;
               loadedParts = json.parts || {};
               loadedRule = json.rule || null;
+              loadedIntro = json.intro || null;
               loadedSource = 'File (content/timings)';
             }
           }
@@ -627,6 +631,7 @@
                 loadedSegments = draft.segments;
                 loadedParts = draft.parts || {};
                 if (draft.rule !== undefined && draft.rule !== null) loadedRule = draft.rule;
+                if (draft.intro !== undefined) loadedIntro = draft.intro;
                 if (draft.items && Array.isArray(draft.items) && trackData) {
                   trackData.items = draft.items;
                 }
@@ -641,10 +646,12 @@
           loadedSegments = JSON.parse(JSON.stringify(trackData.segments || []));
           loadedParts = {};
           loadedRule = trackData.rule || null;
+          loadedIntro = trackData.intro || null;
           loadedSource = 'marker_data.js';
         }
 
         rule = loadedRule;
+        intro = loadedIntro;
         segments = loadedSegments;
         partsData = loadedParts;
 
@@ -748,6 +755,47 @@
           ctx.fillText(`📜 [Rule] Qayda`, rx1 + 10, 38);
           ctx.font = '11px monospace';
           ctx.fillText(`${(rule[1] - rule[0]).toFixed(2)}s`, rx1 + 10, 54);
+        }
+
+        // Draw Intro (Hijje / Rawaan) background if present
+        if (intro && intro.length === 2) {
+          const ix1 = intro[0] * pxPerSec;
+          const ix2 = intro[1] * pxPerSec;
+          const isIntroSel = (selectedItemIndex === -2);
+          if (isBW) {
+            ctx.fillStyle = isIntroSel ? 'rgba(0, 0, 0, 0.14)' : 'rgba(0, 0, 0, 0.06)';
+            ctx.fillRect(ix1, 0, ix2 - ix1, H);
+            ctx.strokeStyle = isIntroSel ? '#000000' : 'rgba(0, 0, 0, 0.45)';
+            ctx.lineWidth = isIntroSel ? 3 : 1.5;
+          } else {
+            ctx.fillStyle = isIntroSel ? 'rgba(16, 185, 129, 0.35)' : 'rgba(16, 185, 129, 0.18)';
+            ctx.fillRect(ix1, 0, ix2 - ix1, H);
+            ctx.strokeStyle = isIntroSel ? '#10b981' : 'rgba(16, 185, 129, 0.7)';
+            ctx.lineWidth = isIntroSel ? 3 : 1.5;
+          }
+          ctx.beginPath();
+          ctx.moveTo(ix1, 0); ctx.lineTo(ix1, H);
+          ctx.moveTo(ix2, 0); ctx.lineTo(ix2, H);
+          ctx.stroke();
+
+          ctx.fillStyle = isBW ? (isIntroSel ? '#000000' : '#475569') : (isIntroSel ? '#10b981' : '#059669');
+          ctx.beginPath();
+          ctx.arc(ix1, 20, 7, 0, Math.PI * 2);
+          ctx.arc(ix2, 20, 7, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.arc(ix1, 20, 7, 0, Math.PI * 2);
+          ctx.arc(ix2, 20, 7, 0, Math.PI * 2);
+          ctx.stroke();
+
+          const isHijjeMode = currentKey && (parseInt(currentKey.split('-')[1], 10) % 2 === 1) && currentKey !== '10-9';
+          ctx.fillStyle = isBW ? '#000000' : '#34d399';
+          ctx.font = 'bold 13px system-ui, sans-serif';
+          ctx.fillText(isHijjeMode ? `🎙️ [Hijje]` : `🎙️ [Rawaan]`, ix1 + 10, 38);
+          ctx.font = '11px monospace';
+          ctx.fillText(`${(intro[1] - intro[0]).toFixed(2)}s`, ix1 + 10, 54);
         }
 
         // Draw segments background
@@ -910,6 +958,79 @@
         }
         itemsList.appendChild(ruleRow);
 
+        // Render Hijje / Rawaan Intro row right after Rule
+        const isHijjeTrack = currentKey && (parseInt(currentKey.split('-')[1], 10) % 2 === 1) && currentKey !== '10-9';
+        const introLabel = isHijjeTrack ? 'Hijje Intro Audio' : 'Rawaan Intro Audio';
+        const introRow = document.createElement('div');
+        introRow.className = 'item-row' + (selectedItemIndex === -2 ? ' selected' : '');
+        introRow.style.cursor = 'pointer';
+
+        if (intro && intro.length === 2) {
+          if (isBW) {
+            introRow.style.background = selectedItemIndex === -2 ? '#f1f5f9' : '#ffffff';
+            introRow.style.borderLeft = selectedItemIndex === -2 ? '5px solid #000000' : '5px solid #64748b';
+          } else {
+            introRow.style.background = selectedItemIndex === -2 ? 'rgba(16, 185, 129, 0.22)' : 'rgba(16, 185, 129, 0.08)';
+            introRow.style.borderLeft = '5px solid #10b981';
+          }
+          const iDur = (intro[1] - intro[0]).toFixed(2);
+          const iColor = isBW ? '#000000' : '#34d399';
+          const iTimeColor = isBW ? '#475569' : '#6ee7b7';
+          const iBadge = isBW ? '#0f172a' : '#10b981';
+          introRow.innerHTML = `
+            <span class="item-idx" style="background:${iBadge}; color:#fff;">🎙️</span>
+            <span class="item-ar" style="color:${iColor}; font-weight:700;">${introLabel}</span>
+            <span class="item-time" style="color:${iTimeColor}; font-weight:600;">${intro[0].toFixed(2)}s – ${intro[1].toFixed(2)}s (${iDur}s)</span>
+            <button class="btn-play-mini" title="Play ${introLabel}">▶ Play</button>
+          `;
+          introRow.addEventListener('click', () => {
+            selectedItemIndex = -2;
+            renderItemsList();
+            renderInspector();
+            playRange(intro[0], intro[1]);
+          });
+          const introMiniBtn = introRow.querySelector('.btn-play-mini');
+          if (introMiniBtn) {
+            introMiniBtn.addEventListener('click', (e) => {
+              e.stopPropagation();
+              selectedItemIndex = -2;
+              renderItemsList();
+              renderInspector();
+              playRange(intro[0], intro[1]);
+            });
+          }
+        } else {
+          if (isBW) {
+            introRow.style.background = selectedItemIndex === -2 ? 'rgba(0,0,0,0.06)' : '#ffffff';
+            introRow.style.borderLeft = '5px dashed #64748b';
+          } else {
+            introRow.style.background = selectedItemIndex === -2 ? 'rgba(16, 185, 129, 0.15)' : 'rgba(255,255,255,0.03)';
+            introRow.style.borderLeft = '5px dashed #10b981';
+          }
+          const addIntroBtnStyle = isBW
+            ? 'background:#000000; color:#ffffff; border:none; padding:4px 10px; border-radius:6px; font-weight:700; font-size:11px; cursor:pointer; margin-left:auto;'
+            : 'background:#10b981; color:#0f172a; border:none; padding:4px 10px; border-radius:6px; font-weight:700; font-size:11px; cursor:pointer; margin-left:auto;';
+          introRow.innerHTML = `
+            <span class="item-idx" style="background:#64748b; color:#fff;">🎙️</span>
+            <span class="item-ar" style="color:${isBW ? '#475569' : '#94a3b8'}; font-size:14px;">${introLabel} (Set nahi hai)</span>
+            <button id="btnQuickAddIntroRow" style="${addIntroBtnStyle}">+ Add Intro</button>
+          `;
+          introRow.addEventListener('click', (e) => {
+            selectedItemIndex = -2;
+            if (e.target.id === 'btnQuickAddIntroRow' || !intro) {
+              const rEnd = (rule && rule.length === 2) ? rule[1] : 0.0;
+              const item0Start = (segments.length > 0 && segments[0][0] > rEnd + 0.5) ? segments[0][0] : (rEnd + 5.0);
+              intro = [Math.round(rEnd * 100) / 100, Math.round(item0Start * 100) / 100];
+              saveLocalDraft();
+            }
+            renderItemsList();
+            renderInspector();
+            seekTo(intro[0]);
+            drawWaveform();
+          });
+        }
+        itemsList.appendChild(introRow);
+
         trackData.items.forEach((txt, idx) => {
           const seg = segments[idx] || [0, 0];
           const dur = (seg[1] - seg[0]).toFixed(2);
@@ -945,7 +1066,8 @@
         });
 
         // Ensure selected row is scrolled into view
-        const selRow = itemsList.children[selectedItemIndex === -1 ? 0 : selectedItemIndex + 1];
+        const selRowIdx = selectedItemIndex === -1 ? 0 : (selectedItemIndex === -2 ? 1 : selectedItemIndex + 2);
+        const selRow = itemsList.children[selRowIdx];
         if (selRow) {
           selRow.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
@@ -953,7 +1075,7 @@
 
       function updateItemRowText(idx) {
         if (!itemsList) return;
-        const rowIndex = idx === -1 ? 0 : idx + 1;
+        const rowIndex = idx === -1 ? 0 : (idx === -2 ? 1 : idx + 2);
         const row = itemsList.children[rowIndex];
         if (!row) return;
         const arSpan = row.querySelector('.item-ar');
@@ -965,6 +1087,9 @@
         if (idx === -1 && rule && rule.length === 2) {
           const rDur = (rule[1] - rule[0]).toFixed(2);
           timeSpan.textContent = `${rule[0].toFixed(2)}s – ${rule[1].toFixed(2)}s (${rDur}s)`;
+        } else if (idx === -2 && intro && intro.length === 2) {
+          const iDur = (intro[1] - intro[0]).toFixed(2);
+          timeSpan.textContent = `${intro[0].toFixed(2)}s – ${intro[1].toFixed(2)}s (${iDur}s)`;
         } else if (segments[idx]) {
           const s = segments[idx];
           const dur = (s[1] - s[0]).toFixed(2);
@@ -993,11 +1118,148 @@
             rule[1] = Math.max(rule[0] + 0.1, Math.round(re * 100) / 100);
           }
         }
+        const inpIntroStart = document.getElementById('inpIntroStart');
+        const inpIntroEnd = document.getElementById('inpIntroEnd');
+        if (inpIntroStart && inpIntroEnd && intro && intro.length === 2) {
+          const is_ = parseFloat(inpIntroStart.value);
+          const ie_ = parseFloat(inpIntroEnd.value);
+          if (!isNaN(is_) && !isNaN(ie_)) {
+            intro[0] = Math.max(0, Math.round(is_ * 100) / 100);
+            intro[1] = Math.max(intro[0] + 0.1, Math.round(ie_ * 100) / 100);
+          }
+        }
         saveLocalDraft();
       }
 
       function renderInspector() {
         const isBW = document.body.classList.contains('theme-bw');
+
+        if (selectedItemIndex === -2) {
+          const isHijjeMode = currentKey && (parseInt(currentKey.split('-')[1], 10) % 2 === 1) && currentKey !== '10-9';
+          const introTitle = isHijjeMode ? 'Hijje Intro Audio' : 'Rawaan Intro Audio';
+          inspectTitle.textContent = `🎙️ ${introTitle} Inspector`;
+          if (!intro || intro.length !== 2) {
+            inspectContent.innerHTML = `
+              <div style="font-size:16px; font-weight:700; margin-bottom:10px; color:${isBW ? '#000000' : '#10b981'};">
+                ${introTitle} Set Nahi Hai
+              </div>
+              <p style="color:${isBW ? '#475569' : '#94a3b8'}; font-size:13px; line-height:1.6; margin-bottom:16px;">
+                Is track ke alfaaz shuru hone se pehle wala "${isHijjeMode ? 'hijje ke tareeqe se' : 'rawaan ke tareeqe se'}" intro set karein.
+              </p>
+              <button id="btnCreateIntro" style="background:${isBW ? '#000000' : '#10b981'}; color:${isBW ? '#ffffff' : '#0f172a'}; border:none; padding:12px 18px; border-radius:8px; font-weight:700; cursor:pointer; font-size:14px; width:100%;">
+                ➕ ${introTitle} Shamil Karein (+ Add Intro)
+              </button>
+            `;
+            document.getElementById('btnCreateIntro').addEventListener('click', () => {
+              const rEnd = (rule && rule.length === 2) ? rule[1] : 0.0;
+              const item0Start = (segments.length > 0 && segments[0][0] > rEnd + 0.5) ? segments[0][0] : (rEnd + 5.0);
+              intro = [Math.round(rEnd * 100) / 100, Math.round(item0Start * 100) / 100];
+              saveLocalDraft();
+              renderItemsList();
+              renderInspector();
+              drawWaveform();
+              seekTo(intro[0]);
+            });
+            return;
+          }
+
+          const iDur = (intro[1] - intro[0]).toFixed(2);
+          inspectContent.innerHTML = `
+            <div style="font-size:16px; font-weight:700; margin-bottom:6px; color:${isBW ? '#000000' : '#10b981'};">
+              ${introTitle}
+            </div>
+            <div style="margin-bottom:14px; font-size:14px; color:${isBW ? '#334155' : '#cbd5e1'};">
+              Duration: <b style="color:${isBW ? '#000000' : '#34d399'};">${iDur}s</b> (${intro[0].toFixed(2)}s – ${intro[1].toFixed(2)}s)
+            </div>
+            <div style="display:flex; gap:10px; margin-bottom:16px;">
+              <button id="btnPlayIntroPreview" style="background:${isBW ? '#000000' : '#10b981'}; color:${isBW ? '#ffffff' : '#0f172a'}; border:none; padding:10px 18px; border-radius:8px; font-weight:700; cursor:pointer; flex:1;">
+                ▶ Play Intro Audio
+              </button>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px;">
+              <label style="font-size:13px; font-weight:600; color:${isBW ? '#000000' : '#cbd5e1'};">
+                Intro Start (seconds):
+                <div style="display:flex; gap:6px; margin-top:4px;">
+                  <input type="number" step="0.05" id="inpIntroStart" value="${intro[0].toFixed(2)}" style="flex:1; padding:8px; border:1px solid ${isBW ? '#cbd5e1' : '#475569'}; background:${isBW ? '#ffffff' : '#0f172a'}; color:${isBW ? '#000000' : '#fff'}; border-radius:6px; font-size:14px;">
+                  <button id="btnIntroStartRule" style="background:${isBW ? '#f1f5f9' : '#334155'}; color:${isBW ? '#000000' : '#fff'}; border:${isBW ? '1px solid #cbd5e1' : 'none'}; padding:0 12px; border-radius:6px; font-size:12px; font-weight:600; cursor:pointer;" title="Snap to Rule End">Rule End</button>
+                </div>
+              </label>
+              <label style="font-size:13px; font-weight:600; color:${isBW ? '#000000' : '#cbd5e1'};">
+                Intro End (seconds):
+                <div style="display:flex; gap:6px; margin-top:4px;">
+                  <input type="number" step="0.05" id="inpIntroEnd" value="${intro[1].toFixed(2)}" style="flex:1; padding:8px; border:1px solid ${isBW ? '#cbd5e1' : '#475569'}; background:${isBW ? '#ffffff' : '#0f172a'}; color:${isBW ? '#000000' : '#fff'}; border-radius:6px; font-size:14px;">
+                  <button id="btnIntroEndItem0" style="background:${isBW ? '#f1f5f9' : '#334155'}; color:${isBW ? '#000000' : '#fff'}; border:${isBW ? '1px solid #cbd5e1' : 'none'}; padding:0 12px; border-radius:6px; font-size:12px; font-weight:600; cursor:pointer;" title="Snap to Item 0 start">Item 0</button>
+                </div>
+              </label>
+            </div>
+            <div style="border-top:1px solid ${isBW ? '#e2e8f0' : '#334155'}; padding-top:14px; margin-top:12px;">
+              <button id="btnRemoveIntro" style="background:#ef4444; color:#fff; border:none; padding:8px 14px; border-radius:6px; font-size:12px; font-weight:600; cursor:pointer; width:100%;">
+                🗑️ Intro Audio Hataein (Remove Intro)
+              </button>
+            </div>
+            <div style="margin-top:16px; padding:10px; background:${isBW ? '#f8fafc' : 'rgba(16, 185, 129, 0.1)'}; border:1px solid ${isBW ? '#e2e8f0' : 'transparent'}; border-left:3px solid ${isBW ? '#000000' : '#10b981'}; border-radius:4px; font-size:12px; color:${isBW ? '#0f172a' : '#cbd5e1'}; line-height:1.5;">
+              💡 <b>Tip:</b> Waveform par green circles drag karke intro set karein. App me Hijje/Rawaan play karne par pehle ye intro chalega aur phir alfaaz.
+            </div>
+          `;
+
+          let isIntroPlaying = false;
+          const playIntroBtn = document.getElementById('btnPlayIntroPreview');
+          playIntroBtn.addEventListener('click', () => {
+            if (isIntroPlaying && !audio.paused) {
+              stopPlayback();
+              isIntroPlaying = false;
+              playIntroBtn.textContent = '▶ Play Intro Audio';
+              return;
+            }
+            isIntroPlaying = true;
+            playIntroBtn.textContent = '⏸ Pause Intro Audio';
+            playRange(intro[0], intro[1], () => {
+              isIntroPlaying = false;
+              playIntroBtn.textContent = '▶ Play Intro Audio';
+            });
+          });
+
+          document.getElementById('inpIntroStart').addEventListener('change', (e) => {
+            intro[0] = Math.max(0, parseFloat(e.target.value) || 0);
+            renderItemsList();
+            drawWaveform();
+            saveLocalDraft();
+          });
+          document.getElementById('inpIntroEnd').addEventListener('change', (e) => {
+            intro[1] = Math.max(intro[0] + 0.2, parseFloat(e.target.value) || (intro[0] + 1));
+            renderItemsList();
+            drawWaveform();
+            saveLocalDraft();
+          });
+          document.getElementById('btnIntroStartRule').addEventListener('click', () => {
+            if (rule && rule.length === 2) {
+              intro[0] = rule[1];
+              renderItemsList();
+              renderInspector();
+              drawWaveform();
+              saveLocalDraft();
+            }
+          });
+          document.getElementById('btnIntroEndItem0').addEventListener('click', () => {
+            if (segments.length > 0 && segments[0][0] > intro[0]) {
+              intro[1] = segments[0][0];
+              renderItemsList();
+              renderInspector();
+              drawWaveform();
+              saveLocalDraft();
+            }
+          });
+          document.getElementById('btnRemoveIntro').addEventListener('click', () => {
+            if (confirm('Kya aap waqai Intro audio hatana chahte hain?')) {
+              intro = null;
+              saveLocalDraft();
+              renderItemsList();
+              renderInspector();
+              drawWaveform();
+            }
+          });
+          return;
+        }
 
         if (selectedItemIndex === -1) {
           inspectTitle.textContent = '📜 Qayda / Rule Audio Inspector';
@@ -1370,7 +1632,8 @@
         const safeEnd = Math.max(safeStart + 0.05, Math.round(endSec * 100) / 100);
 
         // Highlight the currently playing item row
-        const targetRow = itemsList.children[selectedItemIndex === -1 ? 0 : selectedItemIndex + 1];
+        const targetRowIdx = selectedItemIndex === -1 ? 0 : (selectedItemIndex === -2 ? 1 : selectedItemIndex + 2);
+        const targetRow = itemsList.children[targetRowIdx];
         if (targetRow) targetRow.classList.add('playing');
 
         // Immediately update visual playhead & time readout to segment start
@@ -1568,6 +1831,10 @@
           playRange(rule[0], rule[1]);
           return;
         }
+        if (selectedItemIndex === -2 && intro && intro.length === 2) {
+          playRange(intro[0], intro[1]);
+          return;
+        }
 
         if (!trackData || !segments[selectedItemIndex]) return;
         const seg = segments[selectedItemIndex];
@@ -1661,6 +1928,15 @@
           }
         }
 
+        // 2b. If Intro is selected (-2), check Intro handles with priority
+        if (!foundHandle && selectedItemIndex === -2 && intro && intro.length === 2) {
+          if (Math.abs(clickX - intro[0] * pxPerSec) < 14) {
+            foundHandle = { isIntro: true, type: 'start' };
+          } else if (Math.abs(clickX - intro[1] * pxPerSec) < 14) {
+            foundHandle = { isIntro: true, type: 'end' };
+          }
+        }
+
         // 3. Otherwise check item handles
         if (!foundHandle) {
           for (let i = 0; i < segments.length; i++) {
@@ -1678,7 +1954,7 @@
           }
         }
 
-        // 4. Check Rule handles if not yet found
+        // 4. Check Rule & Intro handles if not yet found
         if (!foundHandle && rule && rule.length === 2) {
           if (Math.abs(clickX - rule[0] * pxPerSec) < 12) {
             foundHandle = { isRule: true, type: 'start' };
@@ -1688,6 +1964,15 @@
             selectedItemIndex = -1;
           }
         }
+        if (!foundHandle && intro && intro.length === 2) {
+          if (Math.abs(clickX - intro[0] * pxPerSec) < 12) {
+            foundHandle = { isIntro: true, type: 'start' };
+            selectedItemIndex = -2;
+          } else if (Math.abs(clickX - intro[1] * pxPerSec) < 12) {
+            foundHandle = { isIntro: true, type: 'end' };
+            selectedItemIndex = -2;
+          }
+        }
 
         if (foundHandle) {
           draggingHandle = foundHandle;
@@ -1695,8 +1980,10 @@
           renderInspector();
           drawWaveform();
         } else {
-          // If clicked inside rule area: select rule
-          if (rule && rule.length === 2 && clickT >= rule[0] && clickT <= rule[1]) {
+          // If clicked inside intro or rule area: select intro/rule
+          if (intro && intro.length === 2 && clickT >= intro[0] && clickT <= intro[1]) {
+            selectedItemIndex = -2;
+          } else if (rule && rule.length === 2 && clickT >= rule[0] && clickT <= rule[1]) {
             selectedItemIndex = -1;
           } else {
             // If clicked inside an item segment: select item
@@ -1731,6 +2018,11 @@
               hovering = true;
             }
           }
+          if (!hovering && intro && intro.length === 2) {
+            if (Math.abs(curX - intro[0] * pxPerSec) < 12 || Math.abs(curX - intro[1] * pxPerSec) < 12) {
+              hovering = true;
+            }
+          }
           if (!hovering) {
             for (let i = 0; i < segments.length; i++) {
               if (Math.abs(curX - segments[i][0] * pxPerSec) < 10 || Math.abs(curX - segments[i][1] * pxPerSec) < 10) {
@@ -1756,6 +2048,17 @@
           if (inpRuleStart) inpRuleStart.value = rule[0].toFixed(2);
           if (inpRuleEnd) inpRuleEnd.value = rule[1].toFixed(2);
           updateItemRowText(-1);
+        } else if (draggingHandle.isIntro) {
+          if (draggingHandle.type === 'start') {
+            intro[0] = Math.max(0, Math.min(curT, intro[1] - 0.1));
+          } else if (draggingHandle.type === 'end') {
+            intro[1] = Math.max(intro[0] + 0.1, curT);
+          }
+          const inpIntroStart = document.getElementById('inpIntroStart');
+          const inpIntroEnd = document.getElementById('inpIntroEnd');
+          if (inpIntroStart) inpIntroStart.value = intro[0].toFixed(2);
+          if (inpIntroEnd) inpIntroEnd.value = intro[1].toFixed(2);
+          updateItemRowText(-2);
         } else {
           const seg = segments[draggingHandle.itemIndex];
           if (draggingHandle.type === 'start') {
@@ -1902,6 +2205,7 @@
           key: currentKey,
           auto: false,
           rule: rule,
+          intro: intro,
           segments: segments,
           parts: partsData
         };

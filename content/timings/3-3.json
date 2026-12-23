@@ -2,29 +2,29 @@
  "key": "3-3",
  "auto": false,
  "rule": [
-  0.0,
+  0,
   6.7
  ],
  "segments": [
   [
-   6.77,
-   9.99
+   7.06,
+   23.95
   ],
   [
-   10.66,
-   11.42
+   24,
+   40.91
   ],
   [
-   12.18,
-   22.01
+   41.01,
+   57.87
   ],
   [
-   22.69,
-   24.02
+   57.87,
+   75.05
   ],
   [
-   25.01,
-   40.97
+   75.05,
+   77.27
   ],
   [
    41.65,
@@ -32,7 +32,7 @@
   ],
   [
    58.62,
-   74.78
+   74.65
   ],
   [
    75.67,
@@ -43,8 +43,8 @@
    91.25
   ],
   [
-   92.01,
-   97.09
+   92.05,
+   94.14
   ],
   [
    97.82,
@@ -100,7 +100,7 @@
   ],
   [
    323.14,
-   407.26
+   332.93
   ],
   [
    408.56,
@@ -111,16 +111,16 @@
    428.12
   ],
   [
-   428.86,
-   438.03
+   428.61,
+   429.59
   ],
   [
-   438.97,
-   443.92
+   433.37,
+   438.3
   ],
   [
-   444.67,
-   453.7
+   438.7,
+   453.89
   ],
   [
    454.78,
@@ -128,10 +128,10 @@
   ],
   [
    469.08,
-   495.86
+   483.79
   ],
   [
-   496.54,
+   483.98,
    498.14
   ],
   [
@@ -140,10 +140,10 @@
   ],
   [
    513.72,
-   518.55
+   529.46
   ],
   [
-   519.25,
+   529.64,
    540.77
   ]
  ],
@@ -153,7 +153,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.77,
     "say": "waao zabar wa"
    },
@@ -190,7 +190,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.18,
     "say": "be zabar ba"
    },
@@ -227,7 +227,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 2.36,
     "say": "laam zabar la"
    },
@@ -264,7 +264,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.32,
     "say": "haa zabar ha"
    },
@@ -301,7 +301,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.83,
     "say": "fe zabar fa"
    },
@@ -338,7 +338,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.81,
     "say": "toe zabar ta"
    },
@@ -375,7 +375,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.88,
     "say": "haa zabar ha"
    },
@@ -412,7 +412,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.58,
     "say": "kaaf zabar ka"
    },
@@ -449,23 +449,23 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.0,
+    "start": 0,
+    "end": 3,
     "say": "ain zabar aa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.0,
-    "end": 6.0,
+    "start": 3,
+    "end": 6,
     "say": "re zabar ra"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.0,
+    "start": 6,
     "end": 8.99,
     "say": "fe zabar fa"
    },
@@ -486,7 +486,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 1.22,
     "say": "be zabar ba"
    },
@@ -523,7 +523,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 2.28,
     "say": "ain zabar aa"
    },
@@ -560,7 +560,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.96,
     "say": "ain zabar aa"
    },
@@ -597,7 +597,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 2.7,
     "say": "be zabar ba"
    },
@@ -634,7 +634,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 2.19,
     "say": "noon zabar na"
    },
@@ -671,7 +671,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.23,
     "say": "meem zabar ma"
    },
@@ -708,7 +708,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.26,
     "say": "noon zabar na"
    },
@@ -745,7 +745,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.56,
     "say": "suaad zabar sa"
    },
@@ -782,7 +782,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.24,
     "say": "jeem zabar ja"
    },
@@ -809,7 +809,7 @@
      2
     ],
     "start": 0.72,
-    "end": 1.0,
+    "end": 1,
     "say": "= jaaala",
     "whole": true
    }
@@ -819,7 +819,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 14.53,
     "say": "zuaad zabar za"
    },
@@ -856,7 +856,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 1.26,
     "say": "zaal zabar za"
    },
@@ -893,7 +893,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 9.46,
     "say": "kaaf zabar ka"
    },
@@ -930,7 +930,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.13,
     "say": "fe zabar fa"
    },
@@ -967,7 +967,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 13.14,
     "say": "kaaf zabar ka"
    },
@@ -1004,7 +1004,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 20.19,
     "say": "zoe zabar za"
    },
@@ -1041,7 +1041,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.35,
     "say": "ain zabar aa"
    },
@@ -1078,7 +1078,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 1.19,
     "say": "noon zabar na"
    },
@@ -1115,7 +1115,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 2.2,
     "say": "ghain zabar gha"
    },
@@ -1152,7 +1152,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 1.19,
     "say": "ain zabar aa"
    },
@@ -1189,7 +1189,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 2.17,
     "say": "haa zabar ha"
    },
@@ -1226,7 +1226,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.26,
     "say": "alif zabar a"
    },
@@ -1263,7 +1263,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 6.43,
     "say": "be zabar ba"
    },
@@ -1300,7 +1300,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.38,
     "say": "suaad zabar sa"
    },
@@ -1337,7 +1337,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 3.37,
     "say": "jeem zabar ja"
    },
@@ -1374,7 +1374,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 1.16,
     "say": "fe zabar fa"
    },
@@ -1411,7 +1411,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 5.16,
     "say": "ghain zabar gha"
    },
@@ -1445,7 +1445,7 @@
   ]
  },
  "intro": [
-  0.0,
+  0,
   6.7
  ]
 }
