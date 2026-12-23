@@ -1,11 +1,14 @@
 """Local development & audio marker server for Qaida TV.
 
-Provides static file serving and an API endpoint:
+Provides static file serving and API endpoints:
   POST /api/save-timings
-  Saves content/timings/<key>.json and immediately re-slices the audio for that track.
+  Saves content/timings/<key>.json, updates item texts if changed, and immediately re-slices the audio.
+
+  POST /api/save-item-text
+  Updates a single item's Arabic text directly in content/qaida.txt and rebuilds web/data/screens.js.
 
 Usage:
-  py tools/serve.py [port]   (default: 8080)
+  py tools/serve.py [port]   (default: 8000)
 """
 import http.server
 import io
@@ -92,7 +95,6 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
         except Exception:
             return super().send_head()
 
-
     def do_OPTIONS(self):
         self.send_response(200)
         self.end_headers()
@@ -106,6 +108,33 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
         super().do_GET()
 
     def do_POST(self):
+        if self.path == "/api/save-item-text":
+            content_length = int(self.headers.get("Content-Length", 0))
+            body = self.rfile.read(content_length).decode("utf-8")
+            try:
+                data = json.loads(body)
+                key = data.get("key")
+                index = data.get("index")
+                text = data.get("text")
+
+                if not key or index is None or text is None:
+                    self.send_json(400, {"ok": False, "error": "Missing key, index, or text"})
+                    return
+
+                import qaida_updater
+                changed = qaida_updater.update_item_text(key, int(index), str(text).strip())
+                self.send_json(200, {
+                    "ok": True,
+                    "changed": changed,
+                    "key": key,
+                    "index": index,
+                    "text": text,
+                    "message": f"Successfully updated item {index} to '{text}' in Qaida and rebuilt screens!"
+                })
+            except Exception as e:
+                self.send_json(500, {"ok": False, "error": str(e)})
+            return
+
         if self.path == "/api/save-timings":
             content_length = int(self.headers.get("Content-Length", 0))
             body = self.rfile.read(content_length).decode("utf-8")
@@ -115,10 +144,19 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                 rule = data.get("rule", None)
                 segments = data.get("segments", [])
                 parts = data.get("parts", {})
+                items_text = data.get("items", None)
 
                 if not key:
                     self.send_json(400, {"ok": False, "error": "Missing key in payload"})
                     return
+
+                # If items text was modified, update content/qaida.txt & rebuild screens
+                if items_text and isinstance(items_text, list):
+                    try:
+                        import qaida_updater
+                        qaida_updater.update_track_items(key, items_text)
+                    except Exception as err:
+                        print("Error updating track items in qaida.txt:", err)
 
                 # 1. Save content/timings/<key>.json
                 out_file = ROOT / "content" / "timings" / f"{key}.json"
@@ -157,7 +195,7 @@ class QaidaEditorHandler(http.server.SimpleHTTPRequestHandler):
                     "ok": True,
                     "count": n,
                     "key": key,
-                    "message": f"Successfully saved content/timings/{key}.json and sliced {n} clips!"
+                    "message": f"Successfully saved content/timings/{key}.json, updated screens and sliced {n} clips!"
                 })
             except Exception as e:
                 self.send_json(500, {"ok": False, "error": str(e)})

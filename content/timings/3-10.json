@@ -2,121 +2,121 @@
  "key": "3-10",
  "auto": false,
  "rule": [
-  0.51,
-  66.54
+  0,
+  74.91
  ],
  "segments": [
   [
-   68.49,
-   73.96
+   75.32,
+   76.28
   ],
   [
-   75.39,
-   75.72
+   76.39,
+   77.91
   ],
   [
-   76.44,
-   77.08
+   78.04,
+   79.01
   ],
   [
-   78.05,
-   78.53
+   79.12,
+   80.41
   ],
   [
-   79.4,
-   79.89
+   80.64,
+   81.88
   ],
   [
-   80.67,
-   81.35
+   82.15,
+   83.46
   ],
   [
-   82.21,
-   83.02
+   83.65,
+   85.04
   ],
   [
-   83.88,
-   84.52
+   85.16,
+   86.53
   ],
   [
-   85.23,
-   85.86
+   86.66,
+   87.91
   ],
   [
-   86.75,
-   87.29
+   88.04,
+   89.33
   ],
   [
-   88.23,
-   88.83
+   89.59,
+   90.84
   ],
   [
-   89.63,
-   90.37
+   91.07,
+   92.49
   ],
   [
-   91.19,
-   91.95
+   92.66,
+   93.99
   ],
   [
-   92.68,
-   93.49
+   94.16,
+   95.67
   ],
   [
-   94.31,
-   94.94
+   95.94,
+   97.51
   ],
   [
-   95.99,
-   96.61
+   97.61,
+   98.94
   ],
   [
-   97.68,
-   98.22
+   99.03,
+   100.33
   ],
   [
-   99.05,
-   99.66
+   100.51,
+   101.74
   ],
   [
-   100.57,
-   101.22
+   101.94,
+   103.21
   ],
   [
-   102.0,
-   102.67
+   103.39,
+   104.74
   ],
   [
-   103.64,
-   104.1
+   104.96,
+   106.21
   ],
   [
-   105.04,
-   105.61
+   106.37,
+   107.47
   ],
   [
-   106.4,
-   106.76
+   107.64,
+   109
   ],
   [
-   107.65,
-   108.27
+   109.16,
+   110.5
   ],
   [
-   109.22,
-   111.5
+   110.69,
+   111.96
   ],
   [
    112.27,
-   112.76
+   112.74
   ],
   [
-   113.73,
-   114.42
+   113.75,
+   114.19
   ],
   [
    115.13,
-   115.64
+   115.42
   ],
   [
    116.39,
@@ -129,8 +129,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 5.47,
+    "start": 0,
+    "end": 0.5,
     "say": "alif pesh u",
     "whole": true
    }
@@ -140,7 +140,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "be pesh bu",
     "whole": true
@@ -151,8 +151,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.64,
+    "start": 0,
+    "end": 0.53,
     "say": "te pesh tu",
     "whole": true
    }
@@ -162,7 +162,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "se pesh su",
     "whole": true
@@ -173,7 +173,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "jeem pesh ju",
     "whole": true
@@ -184,8 +184,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.68,
+    "start": 0,
+    "end": 0.5,
     "say": "haa pesh hu",
     "whole": true
    }
@@ -195,8 +195,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.81,
+    "start": 0,
+    "end": 0.79,
     "say": "khaa pesh khu",
     "whole": true
    }
@@ -206,8 +206,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.64,
+    "start": 0,
+    "end": 0.5,
     "say": "daal pesh du",
     "whole": true
    }
@@ -217,8 +217,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.63,
+    "start": 0,
+    "end": 0.6,
     "say": "zaal pesh zu",
     "whole": true
    }
@@ -228,8 +228,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.54,
+    "start": 0,
+    "end": 0.5,
     "say": "re pesh ru",
     "whole": true
    }
@@ -239,7 +239,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.6,
     "say": "ze pesh zu",
     "whole": true
@@ -250,8 +250,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.74,
+    "start": 0,
+    "end": 0.59,
     "say": "seen pesh su",
     "whole": true
    }
@@ -261,8 +261,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.76,
+    "start": 0,
+    "end": 0.57,
     "say": "sheen pesh shu",
     "whole": true
    }
@@ -272,8 +272,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.81,
+    "start": 0,
+    "end": 0.79,
     "say": "suaad pesh su",
     "whole": true
    }
@@ -283,8 +283,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.63,
+    "start": 0,
+    "end": 0.62,
     "say": "zuaad pesh zu",
     "whole": true
    }
@@ -294,8 +294,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.62,
+    "start": 0,
+    "end": 0.58,
     "say": "toe pesh tu",
     "whole": true
    }
@@ -305,8 +305,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.54,
+    "start": 0,
+    "end": 0.5,
     "say": "zoe pesh zu",
     "whole": true
    }
@@ -316,8 +316,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.61,
+    "start": 0,
+    "end": 0.5,
     "say": "ain pesh au",
     "whole": true
    }
@@ -327,8 +327,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.65,
+    "start": 0,
+    "end": 0.5,
     "say": "ghain pesh ghu",
     "whole": true
    }
@@ -338,7 +338,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.67,
     "say": "fe pesh fu",
     "whole": true
@@ -349,7 +349,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "qaaf pesh qu",
     "whole": true
@@ -360,8 +360,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.57,
+    "start": 0,
+    "end": 0.5,
     "say": "kaaf pesh ku",
     "whole": true
    }
@@ -371,7 +371,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "laam pesh lu",
     "whole": true
@@ -382,8 +382,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.62,
+    "start": 0,
+    "end": 0.56,
     "say": "meem pesh mu",
     "whole": true
    }
@@ -393,8 +393,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 2.28,
+    "start": 0,
+    "end": 2.12,
     "say": "noon pesh nu",
     "whole": true
    }
@@ -404,7 +404,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "waao pesh wu",
     "whole": true
@@ -415,8 +415,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.69,
+    "start": 0,
+    "end": 0.5,
     "say": "haa pesh hu",
     "whole": true
    }
@@ -426,8 +426,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.51,
+    "start": 0,
+    "end": 0.5,
     "say": "hamza pesh u",
     "whole": true
    }
@@ -437,7 +437,7 @@
     "letters": [
      0
     ],
-    "start": 0.0,
+    "start": 0,
     "end": 0.5,
     "say": "ye pesh yu",
     "whole": true

@@ -1,0 +1,18 @@
+"""Transcribe 1-4 to see what is inside SABAQ NO-1-4.mp3.
+"""
+import sys, subprocess, numpy as np
+from faster_whisper import WhisperModel
+
+sys.stdout.reconfigure(encoding='utf-8', line_buffering=True)
+model = WhisperModel("base", device="cpu", compute_type="int8")
+
+path = "recordings/SABAQ NO-1-4.mp3"
+raw = subprocess.run([
+    'ffmpeg', '-v', 'error', '-i', path,
+    '-ac', '1', '-ar', '16000', '-f', 's16le', '-'
+], capture_output=True).stdout
+x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
+
+segments, _ = model.transcribe(x, language='ur')
+for s in segments:
+    print(f"[{s.start:6.2f}s -> {s.end:6.2f}s] {s.text}")

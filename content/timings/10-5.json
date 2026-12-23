@@ -2,49 +2,49 @@
  "key": "10-5",
  "auto": false,
  "rule": [
-  0.44,
-  65.14
+  0.0,
+  36.2
  ],
  "segments": [
   [
-   65.67,
-   70.66
+   36.2,
+   46.21
   ],
   [
-   71.78,
-   84.19
+   46.21,
+   57.31
   ],
   [
-   85.84,
-   113.05
+   57.31,
+   69.14
   ],
   [
-   115.27,
-   132.55
+   69.14,
+   82.25
   ],
   [
-   133.51,
-   146.56
+   82.25,
+   99.53
   ],
   [
-   147.81,
-   150.81
+   99.53,
+   115.17
   ],
   [
-   151.79,
-   165.44
+   115.17,
+   133.36
   ],
   [
-   166.71,
-   170.13
+   133.36,
+   144.38
   ],
   [
-   171.16,
-   178.3
+   144.38,
+   166.5
   ],
   [
-   179.46,
-   185.72
+   166.5,
+   186.07
   ]
  ],
  "parts": {
@@ -54,17 +54,25 @@
      0
     ],
     "start": 0.0,
-    "end": 2.5,
-    "say": "jana",
-    "whole": false
+    "end": 3.6,
+    "say": "jeem zabar ja"
    },
    {
     "letters": [
      1
     ],
-    "start": 2.5,
-    "end": 4.99,
-    "say": "jana",
+    "start": 3.6,
+    "end": 7.21,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 7.21,
+    "end": 10.01,
+    "say": "= jana",
     "whole": true
    }
   ],
@@ -74,17 +82,25 @@
      0
     ],
     "start": 0.0,
-    "end": 6.21,
-    "say": "zana",
-    "whole": false
+    "end": 4.0,
+    "say": "zoe zabar za"
    },
    {
     "letters": [
      1
     ],
-    "start": 6.21,
-    "end": 12.41,
-    "say": "zana",
+    "start": 4.0,
+    "end": 7.99,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 7.99,
+    "end": 11.1,
+    "say": "= zana",
     "whole": true
    }
   ],
@@ -94,17 +110,25 @@
      0
     ],
     "start": 0.0,
-    "end": 13.61,
-    "say": "mana",
-    "whole": false
+    "end": 4.26,
+    "say": "meem zabar ma"
    },
    {
     "letters": [
      1
     ],
-    "start": 13.61,
-    "end": 27.21,
-    "say": "mana",
+    "start": 4.26,
+    "end": 8.52,
+    "say": "noon zabar tashdeed na"
+   },
+   {
+    "letters": [
+     0,
+     1
+    ],
+    "start": 8.52,
+    "end": 11.83,
+    "say": "= mana",
     "whole": true
    }
   ],
@@ -114,26 +138,34 @@
      0
     ],
     "start": 0.0,
-    "end": 5.76,
-    "say": "kuna",
-    "whole": false
+    "end": 3.15,
+    "say": "kaaf pesh ku"
    },
    {
     "letters": [
      1
     ],
-    "start": 5.76,
-    "end": 11.52,
-    "say": "kuna",
-    "whole": false
+    "start": 3.15,
+    "end": 6.29,
+    "say": "noon zabar tashdeed na"
    },
    {
     "letters": [
      2
     ],
-    "start": 11.52,
-    "end": 17.28,
-    "say": "kuna",
+    "start": 6.29,
+    "end": 9.44,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 9.44,
+    "end": 13.11,
+    "say": "= kuna",
     "whole": true
    }
   ],
@@ -143,26 +175,34 @@
      0
     ],
     "start": 0.0,
-    "end": 4.35,
-    "say": "iniy",
-    "whole": false
+    "end": 4.15,
+    "say": "alif zer i"
    },
    {
     "letters": [
      1
     ],
-    "start": 4.35,
-    "end": 8.7,
-    "say": "iniy",
-    "whole": false
+    "start": 4.15,
+    "end": 8.29,
+    "say": "noon zer tashdeed ni"
    },
    {
     "letters": [
      2
     ],
-    "start": 8.7,
-    "end": 13.05,
-    "say": "iniy",
+    "start": 8.29,
+    "end": 12.44,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 12.44,
+    "end": 17.28,
+    "say": "= iniy",
     "whole": true
    }
   ],
@@ -172,26 +212,34 @@
      0
     ],
     "start": 0.0,
-    "end": 1.0,
-    "say": "aaniy",
-    "whole": false
+    "end": 3.75,
+    "say": "ain zabar aa"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.0,
-    "end": 2.0,
-    "say": "aaniy",
-    "whole": false
+    "start": 3.75,
+    "end": 7.51,
+    "say": "noon zer tashdeed ni"
    },
    {
     "letters": [
      2
     ],
-    "start": 2.0,
-    "end": 3.0,
-    "say": "aaniy",
+    "start": 7.51,
+    "end": 11.26,
+    "say": "ye jazm"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 11.26,
+    "end": 15.64,
+    "say": "= aaniy",
     "whole": true
    }
   ],
@@ -201,35 +249,43 @@
      0
     ],
     "start": 0.0,
-    "end": 3.41,
-    "say": "zanuw",
-    "whole": false
+    "end": 3.27,
+    "say": "zoe zabar za"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.41,
-    "end": 6.83,
-    "say": "zanuw",
-    "whole": false
+    "start": 3.27,
+    "end": 6.55,
+    "say": "noon pesh tashdeed nu"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.83,
-    "end": 10.24,
-    "say": "zanuw",
-    "whole": false
+    "start": 6.55,
+    "end": 9.82,
+    "say": "waao jazm"
    },
    {
     "letters": [
      3
     ],
-    "start": 10.24,
-    "end": 13.65,
-    "say": "zanuw",
+    "start": 9.82,
+    "end": 13.1,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "start": 13.1,
+    "end": 18.19,
+    "say": "= zanuw",
     "whole": true
    }
   ],
@@ -239,26 +295,34 @@
      0
     ],
     "start": 0.0,
-    "end": 1.14,
-    "say": "yamunu",
-    "whole": false
+    "end": 2.64,
+    "say": "ye zabar ya"
    },
    {
     "letters": [
      1
     ],
-    "start": 1.14,
-    "end": 2.28,
-    "say": "yamunu",
-    "whole": false
+    "start": 2.64,
+    "end": 5.29,
+    "say": "meem pesh mu"
    },
    {
     "letters": [
      2
     ],
-    "start": 2.28,
-    "end": 3.42,
-    "say": "yamunu",
+    "start": 5.29,
+    "end": 7.93,
+    "say": "noon pesh tashdeed nu"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 7.93,
+    "end": 11.02,
+    "say": "= yamunu",
     "whole": true
    }
   ],
@@ -268,26 +332,34 @@
      0
     ],
     "start": 0.0,
-    "end": 2.38,
-    "say": "tukinu",
-    "whole": false
+    "end": 5.31,
+    "say": "te pesh tu"
    },
    {
     "letters": [
      1
     ],
-    "start": 2.38,
-    "end": 4.76,
-    "say": "tukinu",
-    "whole": false
+    "start": 5.31,
+    "end": 10.62,
+    "say": "kaaf zer ki"
    },
    {
     "letters": [
      2
     ],
-    "start": 4.76,
-    "end": 7.14,
-    "say": "tukinu",
+    "start": 10.62,
+    "end": 15.93,
+    "say": "noon pesh tashdeed nu"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 15.93,
+    "end": 22.12,
+    "say": "= tukinu",
     "whole": true
    }
   ],
@@ -297,26 +369,34 @@
      0
     ],
     "start": 0.0,
-    "end": 2.09,
-    "say": "yazunu",
-    "whole": false
+    "end": 4.7,
+    "say": "ye zabar ya"
    },
    {
     "letters": [
      1
     ],
-    "start": 2.09,
-    "end": 4.17,
-    "say": "yazunu",
-    "whole": false
+    "start": 4.7,
+    "end": 9.39,
+    "say": "zoe pesh zu"
    },
    {
     "letters": [
      2
     ],
-    "start": 4.17,
-    "end": 6.26,
-    "say": "yazunu",
+    "start": 9.39,
+    "end": 14.09,
+    "say": "noon pesh tashdeed nu"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2
+    ],
+    "start": 14.09,
+    "end": 19.57,
+    "say": "= yazunu",
     "whole": true
    }
   ]

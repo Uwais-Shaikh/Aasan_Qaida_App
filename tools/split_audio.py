@@ -149,16 +149,16 @@ def detect_item_parts(clip_audio, text, is_hijje, duration):
 
 
 def cut_clip(src, start, end, dst):
-    for attempt in range(5):
+    for attempt in range(6):
         try:
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", str(src),
                             "-ac", "1", "-ar", "44100", "-b:a", "64k",
                             "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse", str(dst)], check=True)
             return
         except subprocess.CalledProcessError as e:
-            if attempt == 4:
+            if attempt == 5:
                 raise e
-            time.sleep(0.3)
+            time.sleep(0.5 * (attempt + 1))
 
 
 def process_track(key, rec_path, tracks, force_auto=False):
@@ -173,7 +173,7 @@ def process_track(key, rec_path, tracks, force_auto=False):
     duration = round(len(x) / SR, 2)
     tfile = TIMINGS / f"{key}.json"
 
-    is_hijje = key.endswith("-1") or key.endswith("-3")
+    is_hijje = (int(key.split("-")[1]) % 2 == 1) and key not in ("10-9",)
 
     saved_data = {}
     if tfile.exists() and not force_auto:

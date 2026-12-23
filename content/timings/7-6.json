@@ -2,29 +2,121 @@
  "key": "7-6",
  "auto": false,
  "rule": [
-  0.22,
-  59.41
+  0.23,
+  18.0
  ],
  "segments": [
   [
-   60.3,
-   61.08
+   19.46,
+   20.4
+  ],
+  [
+   21.13,
+   21.81
+  ],
+  [
+   22.76,
+   23.2
+  ],
+  [
+   24.25,
+   24.75
+  ],
+  [
+   25.65,
+   26.32
+  ],
+  [
+   27.13,
+   27.81
+  ],
+  [
+   28.68,
+   29.27
+  ],
+  [
+   30.22,
+   30.9
+  ],
+  [
+   31.82,
+   32.39
+  ],
+  [
+   33.34,
+   33.97
+  ],
+  [
+   34.78,
+   35.42
+  ],
+  [
+   36.43,
+   37.12
+  ],
+  [
+   38.08,
+   38.77
+  ],
+  [
+   39.79,
+   40.46
+  ],
+  [
+   41.3,
+   42.04
+  ],
+  [
+   42.95,
+   43.51
+  ],
+  [
+   44.36,
+   45.06
+  ],
+  [
+   45.96,
+   46.65
+  ],
+  [
+   47.39,
+   48.06
+  ],
+  [
+   49.12,
+   49.53
+  ],
+  [
+   50.58,
+   51.02
+  ],
+  [
+   52.1,
+   52.56
+  ],
+  [
+   53.46,
+   54.11
+  ],
+  [
+   55.15,
+   55.83
+  ],
+  [
+   56.8,
+   57.48
+  ],
+  [
+   58.49,
+   59.25
+  ],
+  [
+   60.31,
+   61.01
   ],
   [
    61.82,
-   62.48
-  ],
-  [
-   62.49,
-   62.51
-  ],
-  [
-   62.52,
-   62.53
-  ],
-  [
-   62.54,
-   62.57
+   62.52
   ]
  ],
  "parts": {
@@ -34,7 +126,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.78,
+    "end": 0.94,
     "say": "alif do zer in",
     "whole": true
    }
@@ -45,7 +137,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.66,
+    "end": 0.68,
     "say": "be do zer bin",
     "whole": true
    }
@@ -78,8 +170,261 @@
      0
     ],
     "start": 0.0,
-    "end": 0.5,
+    "end": 0.67,
     "say": "jeem do zer jin",
+    "whole": true
+   }
+  ],
+  "5": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.68,
+    "say": "haa do zer hin",
+    "whole": true
+   }
+  ],
+  "6": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.59,
+    "say": "khaa do zer khin",
+    "whole": true
+   }
+  ],
+  "7": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.68,
+    "say": "daal do zer din",
+    "whole": true
+   }
+  ],
+  "8": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.57,
+    "say": "zaal do zer zin",
+    "whole": true
+   }
+  ],
+  "9": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.63,
+    "say": "re do zer rin",
+    "whole": true
+   }
+  ],
+  "10": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.64,
+    "say": "ze do zer zin",
+    "whole": true
+   }
+  ],
+  "11": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.69,
+    "say": "seen do zer sin",
+    "whole": true
+   }
+  ],
+  "12": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.69,
+    "say": "sheen do zer shin",
+    "whole": true
+   }
+  ],
+  "13": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.67,
+    "say": "suaad do zer sin",
+    "whole": true
+   }
+  ],
+  "14": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.74,
+    "say": "zuaad do zer zin",
+    "whole": true
+   }
+  ],
+  "15": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.56,
+    "say": "toe do zer tin",
+    "whole": true
+   }
+  ],
+  "16": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.7,
+    "say": "zoe do zer zin",
+    "whole": true
+   }
+  ],
+  "17": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.69,
+    "say": "ain do zer ain",
+    "whole": true
+   }
+  ],
+  "18": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.67,
+    "say": "ghain do zer ghin",
+    "whole": true
+   }
+  ],
+  "19": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.5,
+    "say": "fe do zer fin",
+    "whole": true
+   }
+  ],
+  "20": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.5,
+    "say": "qaaf do zer qin",
+    "whole": true
+   }
+  ],
+  "21": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.5,
+    "say": "kaaf do zer kin",
+    "whole": true
+   }
+  ],
+  "22": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.65,
+    "say": "laam do zer lin",
+    "whole": true
+   }
+  ],
+  "23": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.68,
+    "say": "meem do zer min",
+    "whole": true
+   }
+  ],
+  "24": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.68,
+    "say": "noon do zer nin",
+    "whole": true
+   }
+  ],
+  "25": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.76,
+    "say": "waao do zer win",
+    "whole": true
+   }
+  ],
+  "26": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.7,
+    "say": "haa do zer hin",
+    "whole": true
+   }
+  ],
+  "27": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.7,
+    "say": "ye do zer yin",
     "whole": true
    }
   ]

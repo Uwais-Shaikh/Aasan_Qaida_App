@@ -286,9 +286,57 @@
   }
 
   /* ============================================================
+     THEME MANAGEMENT (Rangeen Mode vs B&W Mode)
+     ============================================================ */
+  function applyTheme(isBW) {
+    var btnHome = document.getElementById('btnThemeHome');
+    var btnLesson = document.getElementById('btnThemeLesson');
+    if (isBW) {
+      document.body.classList.add('theme-bw');
+      if (btnHome) {
+        btnHome.textContent = '🎨 Rangeen';
+        btnHome.title = 'Switch to Color Mode (Shortcut: B)';
+      }
+      if (btnLesson) {
+        btnLesson.textContent = '🎨 Rangeen';
+        btnLesson.title = 'Switch to Color Mode (Shortcut: B)';
+      }
+    } else {
+      document.body.classList.remove('theme-bw');
+      if (btnHome) {
+        btnHome.textContent = '🌓 B&W Mode';
+        btnHome.title = 'Switch to B&W Mode (Shortcut: B)';
+      }
+      if (btnLesson) {
+        btnLesson.textContent = '🌓 B&W Mode';
+        btnLesson.title = 'Switch to B&W Mode (Shortcut: B)';
+      }
+    }
+    try {
+      localStorage.setItem('qaida_app_theme', isBW ? 'bw' : 'color');
+    } catch (e) {}
+  }
+
+  function toggleTheme() {
+    var isCurrentBW = document.body.classList.contains('theme-bw');
+    applyTheme(!isCurrentBW);
+    showToast(!isCurrentBW ? 'B&W Mode chalu kiya gaya' : 'Rangeen Mode chalu kiya gaya');
+  }
+
+  /* ============================================================
      EVENT LISTENERS & BINDINGS
      ============================================================ */
   function setupEvents() {
+    // Theme toggle buttons (Home & Lesson screen)
+    var btnThemeHome = document.getElementById('btnThemeHome');
+    if (btnThemeHome) {
+      btnThemeHome.addEventListener('click', toggleTheme);
+    }
+    var btnThemeLesson = document.getElementById('btnThemeLesson');
+    if (btnThemeLesson) {
+      btnThemeLesson.addEventListener('click', toggleTheme);
+    }
+
     // Top bar Wapas button
     document.getElementById('btnBack').addEventListener('click', function() {
       QaidaPlayer.stop();
@@ -420,7 +468,12 @@
       if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) {
         return;
       }
-      if (e.key === 'Backspace' || e.key === 'Escape') {
+      if (e.key === 'b' || e.key === 'B') {
+        if (!e.ctrlKey && !e.metaKey && !e.altKey) {
+          e.preventDefault();
+          toggleTheme();
+        }
+      } else if (e.key === 'Backspace' || e.key === 'Escape') {
         var lessonScreen = document.getElementById('screenLesson');
         if (lessonScreen && lessonScreen.classList.contains('active')) {
           QaidaPlayer.stop();
@@ -437,6 +490,16 @@
      APPLICATION INIT
      ============================================================ */
   function init() {
+    // Restore Theme Preference
+    try {
+      var savedTheme = localStorage.getItem('qaida_app_theme');
+      if (savedTheme === 'bw') {
+        applyTheme(true);
+      } else {
+        applyTheme(false);
+      }
+    } catch (e) {}
+
     renderHomeCards();
     setupEvents();
     showScreen('screenHome');
@@ -449,6 +512,8 @@
   window.QaidaApp = {
     init: init,
     openScreen: openScreen,
+    applyTheme: applyTheme,
+    toggleTheme: toggleTheme,
     getCurrentScreen: function() { return currentScreenNumber; },
     getCurrentMode: function() { return currentMode; }
   };

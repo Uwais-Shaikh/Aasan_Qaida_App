@@ -6,6 +6,18 @@
   var audio = new Audio();
   audio.preload = 'auto';
 
+  var GITHUB_AUDIO_BASE = 'https://raw.githubusercontent.com/Uwais-Shaikh/Aasan_Qaida_App/main/web/audio/';
+
+  function getAudioBase() {
+    if (window.QAIDA_AUDIO_BASE) return window.QAIDA_AUDIO_BASE;
+    var proto = window.location && window.location.protocol;
+    var host = (window.location && window.location.hostname) || '';
+    if (proto === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '::1') {
+      return 'audio/';
+    }
+    return GITHUB_AUDIO_BASE;
+  }
+
   // Loop modes: 0 = off, 1 = item, 2 = page
   var LOOP_MODES = ['off', 'ek lafz', 'poora page'];
   var loopModeIndex = 0;
@@ -62,7 +74,7 @@
       nowSay.textContent = 'Qayda sun rahe hain...';
     }
 
-    audio.src = 'audio/' + key + '/rule.mp3';
+    audio.src = getAudioBase() + key + '/rule.mp3';
     setSpeed(SPEEDS[speedIndex]);
 
     audio.onended = function() {
@@ -135,7 +147,7 @@
     if (!item || !item.a) return null;
     var trackInfo = (item.a && item.a[mode]) || (item.a && (item.a['rawan'] || item.a['hijje']));
     if (!trackInfo) return null;
-    return 'audio/' + trackInfo[0] + '/' + trackInfo[1] + '.mp3';
+    return getAudioBase() + trackInfo[0] + '/' + trackInfo[1] + '.mp3';
   }
 
   function stop() {

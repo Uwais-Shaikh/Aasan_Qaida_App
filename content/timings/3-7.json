@@ -2,161 +2,97 @@
  "key": "3-7",
  "auto": false,
  "rule": [
-  0.49,
-  68.01
+  0.0,
+  6.5
  ],
  "segments": [
   [
-   68.65,
-   69.41
+   6.6,
+   17.3
   ],
   [
-   70.03,
-   73.56
+   17.3,
+   27.5
   ],
   [
-   75.2,
-   77.37
+   27.5,
+   43.88
   ],
   [
-   77.97,
-   78.52
+   43.88,
+   60.34
   ],
   [
-   79.2,
-   82.7
+   60.34,
+   74.46
   ],
   [
-   83.38,
-   84.18
+   74.46,
+   90.36
   ],
   [
-   84.92,
-   89.95
+   90.36,
+   104.63
   ],
   [
-   90.67,
-   97.44
+   104.63,
+   113.78
   ],
   [
-   98.13,
-   98.71
+   113.78,
+   128.16
   ],
   [
-   99.41,
-   104.09
+   128.16,
+   141.78
   ],
   [
-   105.04,
-   113.31
+   141.78,
+   152.97
   ],
   [
-   113.93,
-   123.79
+   152.97,
+   166.5
   ],
   [
-   124.44,
-   126.39
+   166.5,
+   176.96
   ],
   [
-   127.01,
-   127.73
+   176.96,
+   190.7
   ],
   [
-   128.5,
-   133.43
+   190.7,
+   207.72
   ],
   [
-   134.23,
-   141.44
+   207.72,
+   219.36
   ],
   [
-   142.12,
-   142.88
+   219.36,
+   233.04
   ],
   [
-   143.52,
-   144.24
+   233.04,
+   245.5
   ],
   [
-   144.9,
-   148.28
+   245.5,
+   263.2
   ],
   [
-   149.65,
-   152.55
+   263.2,
+   273.44
   ],
   [
-   153.33,
-   162.58
+   273.44,
+   291.1
   ],
   [
-   163.23,
-   166.14
-  ],
-  [
-   166.8,
-   174.75
-  ],
-  [
-   175.41,
-   176.33
-  ],
-  [
-   177.51,
-   178.21
-  ],
-  [
-   178.86,
-   190.39
-  ],
-  [
-   191.0,
-   207.37
-  ],
-  [
-   207.98,
-   212.14
-  ],
-  [
-   213.22,
-   245.16
-  ],
-  [
-   245.77,
-   258.22
-  ],
-  [
-   258.9,
-   262.87
-  ],
-  [
-   263.47,
-   282.96
-  ],
-  [
-   283.56,
-   285.61
-  ],
-  [
-   286.3,
-   293.25
-  ],
-  [
-   293.84,
-   294.45
-  ],
-  [
-   295.07,
-   300.91
-  ],
-  [
-   301.59,
-   302.39
-  ],
-  [
-   303.04,
-   312.49
+   291.1,
+   312.0
   ]
  ],
  "parts": {
@@ -166,7 +102,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.38,
+    "end": 5.35,
     "say": "waqi",
     "whole": false
    },
@@ -174,8 +110,8 @@
     "letters": [
      1
     ],
-    "start": 0.38,
-    "end": 0.76,
+    "start": 5.35,
+    "end": 10.7,
     "say": "waqi",
     "whole": true
    }
@@ -186,7 +122,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.76,
+    "end": 5.1,
     "say": "lima",
     "whole": false
    },
@@ -194,8 +130,8 @@
     "letters": [
      1
     ],
-    "start": 1.76,
-    "end": 3.53,
+    "start": 5.1,
+    "end": 10.2,
     "say": "lima",
     "whole": true
    }
@@ -206,7 +142,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.72,
+    "end": 5.46,
     "say": "waliya",
     "whole": false
    },
@@ -214,8 +150,8 @@
     "letters": [
      1
     ],
-    "start": 0.72,
-    "end": 1.45,
+    "start": 5.46,
+    "end": 10.92,
     "say": "waliya",
     "whole": false
    },
@@ -223,8 +159,8 @@
     "letters": [
      2
     ],
-    "start": 1.45,
-    "end": 2.17,
+    "start": 10.92,
+    "end": 16.38,
     "say": "waliya",
     "whole": true
    }
@@ -235,7 +171,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.18,
+    "end": 5.49,
     "say": "fahiya",
     "whole": false
    },
@@ -243,8 +179,8 @@
     "letters": [
      1
     ],
-    "start": 0.18,
-    "end": 0.37,
+    "start": 5.49,
+    "end": 10.97,
     "say": "fahiya",
     "whole": false
    },
@@ -252,8 +188,8 @@
     "letters": [
      2
     ],
-    "start": 0.37,
-    "end": 0.55,
+    "start": 10.97,
+    "end": 16.46,
     "say": "fahiya",
     "whole": true
    }
@@ -264,7 +200,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.17,
+    "end": 4.71,
     "say": "aalima",
     "whole": false
    },
@@ -272,8 +208,8 @@
     "letters": [
      1
     ],
-    "start": 1.17,
-    "end": 2.33,
+    "start": 4.71,
+    "end": 9.41,
     "say": "aalima",
     "whole": false
    },
@@ -281,8 +217,8 @@
     "letters": [
      2
     ],
-    "start": 2.33,
-    "end": 3.5,
+    "start": 9.41,
+    "end": 14.12,
     "say": "aalima",
     "whole": true
    }
@@ -293,7 +229,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.27,
+    "end": 5.3,
     "say": "raziya",
     "whole": false
    },
@@ -301,8 +237,8 @@
     "letters": [
      1
     ],
-    "start": 0.27,
-    "end": 0.53,
+    "start": 5.3,
+    "end": 10.6,
     "say": "raziya",
     "whole": false
    },
@@ -310,8 +246,8 @@
     "letters": [
      2
     ],
-    "start": 0.53,
-    "end": 0.8,
+    "start": 10.6,
+    "end": 15.9,
     "say": "raziya",
     "whole": true
    }
@@ -322,7 +258,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.68,
+    "end": 4.76,
     "say": "kaziba",
     "whole": false
    },
@@ -330,8 +266,8 @@
     "letters": [
      1
     ],
-    "start": 1.68,
-    "end": 3.35,
+    "start": 4.76,
+    "end": 9.51,
     "say": "kaziba",
     "whole": false
    },
@@ -339,8 +275,8 @@
     "letters": [
      2
     ],
-    "start": 3.35,
-    "end": 5.03,
+    "start": 9.51,
+    "end": 14.27,
     "say": "kaziba",
     "whole": true
    }
@@ -351,7 +287,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.26,
+    "end": 3.05,
     "say": "nakira",
     "whole": false
    },
@@ -359,8 +295,8 @@
     "letters": [
      1
     ],
-    "start": 2.26,
-    "end": 4.51,
+    "start": 3.05,
+    "end": 6.1,
     "say": "nakira",
     "whole": false
    },
@@ -368,8 +304,8 @@
     "letters": [
      2
     ],
-    "start": 4.51,
-    "end": 6.77,
+    "start": 6.1,
+    "end": 9.15,
     "say": "nakira",
     "whole": true
    }
@@ -380,7 +316,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.19,
+    "end": 4.79,
     "say": "nasiya",
     "whole": false
    },
@@ -388,8 +324,8 @@
     "letters": [
      1
     ],
-    "start": 0.19,
-    "end": 0.39,
+    "start": 4.79,
+    "end": 9.59,
     "say": "nasiya",
     "whole": false
    },
@@ -397,8 +333,8 @@
     "letters": [
      2
     ],
-    "start": 0.39,
-    "end": 0.58,
+    "start": 9.59,
+    "end": 14.38,
     "say": "nasiya",
     "whole": true
    }
@@ -409,7 +345,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.56,
+    "end": 4.54,
     "say": "rahima",
     "whole": false
    },
@@ -417,8 +353,8 @@
     "letters": [
      1
     ],
-    "start": 1.56,
-    "end": 3.12,
+    "start": 4.54,
+    "end": 9.08,
     "say": "rahima",
     "whole": false
    },
@@ -426,8 +362,8 @@
     "letters": [
      2
     ],
-    "start": 3.12,
-    "end": 4.68,
+    "start": 9.08,
+    "end": 13.62,
     "say": "rahima",
     "whole": true
    }
@@ -438,7 +374,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.76,
+    "end": 3.73,
     "say": "irami",
     "whole": false
    },
@@ -446,8 +382,8 @@
     "letters": [
      1
     ],
-    "start": 2.76,
-    "end": 5.51,
+    "start": 3.73,
+    "end": 7.46,
     "say": "irami",
     "whole": false
    },
@@ -455,8 +391,8 @@
     "letters": [
      2
     ],
-    "start": 5.51,
-    "end": 8.27,
+    "start": 7.46,
+    "end": 11.19,
     "say": "irami",
     "whole": true
    }
@@ -467,7 +403,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.29,
+    "end": 4.51,
     "say": "ibili",
     "whole": false
    },
@@ -475,8 +411,8 @@
     "letters": [
      1
     ],
-    "start": 3.29,
-    "end": 6.57,
+    "start": 4.51,
+    "end": 9.02,
     "say": "ibili",
     "whole": false
    },
@@ -484,8 +420,8 @@
     "letters": [
      2
     ],
-    "start": 6.57,
-    "end": 9.86,
+    "start": 9.02,
+    "end": 13.53,
     "say": "ibili",
     "whole": true
    }
@@ -496,7 +432,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.65,
+    "end": 3.49,
     "say": "maliki",
     "whole": false
    },
@@ -504,8 +440,8 @@
     "letters": [
      1
     ],
-    "start": 0.65,
-    "end": 1.3,
+    "start": 3.49,
+    "end": 6.97,
     "say": "maliki",
     "whole": false
    },
@@ -513,8 +449,8 @@
     "letters": [
      2
     ],
-    "start": 1.3,
-    "end": 1.95,
+    "start": 6.97,
+    "end": 10.46,
     "say": "maliki",
     "whole": true
    }
@@ -525,7 +461,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.24,
+    "end": 4.58,
     "say": "radifa",
     "whole": false
    },
@@ -533,8 +469,8 @@
     "letters": [
      1
     ],
-    "start": 0.24,
-    "end": 0.48,
+    "start": 4.58,
+    "end": 9.16,
     "say": "radifa",
     "whole": false
    },
@@ -542,8 +478,8 @@
     "letters": [
      2
     ],
-    "start": 0.48,
-    "end": 0.72,
+    "start": 9.16,
+    "end": 13.74,
     "say": "radifa",
     "whole": true
    }
@@ -554,7 +490,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.64,
+    "end": 5.67,
     "say": "qibala",
     "whole": false
    },
@@ -562,8 +498,8 @@
     "letters": [
      1
     ],
-    "start": 1.64,
-    "end": 3.29,
+    "start": 5.67,
+    "end": 11.35,
     "say": "qibala",
     "whole": false
    },
@@ -571,8 +507,8 @@
     "letters": [
      2
     ],
-    "start": 3.29,
-    "end": 4.93,
+    "start": 11.35,
+    "end": 17.02,
     "say": "qibala",
     "whole": true
    }
@@ -583,7 +519,7 @@
      0
     ],
     "start": 0.0,
-    "end": 2.4,
+    "end": 3.88,
     "say": "ghaziba",
     "whole": false
    },
@@ -591,8 +527,8 @@
     "letters": [
      1
     ],
-    "start": 2.4,
-    "end": 4.81,
+    "start": 3.88,
+    "end": 7.76,
     "say": "ghaziba",
     "whole": false
    },
@@ -600,8 +536,8 @@
     "letters": [
      2
     ],
-    "start": 4.81,
-    "end": 7.21,
+    "start": 7.76,
+    "end": 11.64,
     "say": "ghaziba",
     "whole": true
    }
@@ -612,7 +548,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.25,
+    "end": 4.56,
     "say": "khashiya",
     "whole": false
    },
@@ -620,8 +556,8 @@
     "letters": [
      1
     ],
-    "start": 0.25,
-    "end": 0.51,
+    "start": 4.56,
+    "end": 9.12,
     "say": "khashiya",
     "whole": false
    },
@@ -629,8 +565,8 @@
     "letters": [
      2
     ],
-    "start": 0.51,
-    "end": 0.76,
+    "start": 9.12,
+    "end": 13.68,
     "say": "khashiya",
     "whole": true
    }
@@ -641,7 +577,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.24,
+    "end": 4.15,
     "say": "bakhila",
     "whole": false
    },
@@ -649,8 +585,8 @@
     "letters": [
      1
     ],
-    "start": 0.24,
-    "end": 0.48,
+    "start": 4.15,
+    "end": 8.31,
     "say": "bakhila",
     "whole": false
    },
@@ -658,8 +594,8 @@
     "letters": [
      2
     ],
-    "start": 0.48,
-    "end": 0.72,
+    "start": 8.31,
+    "end": 12.46,
     "say": "bakhila",
     "whole": true
    }
@@ -670,7 +606,7 @@
      0
     ],
     "start": 0.0,
-    "end": 1.13,
+    "end": 5.9,
     "say": "samiaa",
     "whole": false
    },
@@ -678,8 +614,8 @@
     "letters": [
      1
     ],
-    "start": 1.13,
-    "end": 2.25,
+    "start": 5.9,
+    "end": 11.8,
     "say": "samiaa",
     "whole": false
    },
@@ -687,8 +623,8 @@
     "letters": [
      2
     ],
-    "start": 2.25,
-    "end": 3.38,
+    "start": 11.8,
+    "end": 17.7,
     "say": "samiaa",
     "whole": true
    }
@@ -699,7 +635,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.97,
+    "end": 3.41,
     "say": "aahdi",
     "whole": false
    },
@@ -707,8 +643,8 @@
     "letters": [
      1
     ],
-    "start": 0.97,
-    "end": 1.93,
+    "start": 3.41,
+    "end": 6.83,
     "say": "aahdi",
     "whole": false
    },
@@ -716,8 +652,8 @@
     "letters": [
      2
     ],
-    "start": 1.93,
-    "end": 2.9,
+    "start": 6.83,
+    "end": 10.24,
     "say": "aahdi",
     "whole": true
    }
@@ -728,7 +664,7 @@
      0
     ],
     "start": 0.0,
-    "end": 3.08,
+    "end": 5.89,
     "say": "khasira",
     "whole": false
    },
@@ -736,8 +672,8 @@
     "letters": [
      1
     ],
-    "start": 3.08,
-    "end": 6.17,
+    "start": 5.89,
+    "end": 11.77,
     "say": "khasira",
     "whole": false
    },
@@ -745,8 +681,8 @@
     "letters": [
      2
     ],
-    "start": 6.17,
-    "end": 9.25,
+    "start": 11.77,
+    "end": 17.66,
     "say": "khasira",
     "whole": true
    }
@@ -757,7 +693,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.97,
+    "end": 6.97,
     "say": "kariha",
     "whole": false
    },
@@ -765,8 +701,8 @@
     "letters": [
      1
     ],
-    "start": 0.97,
-    "end": 1.94,
+    "start": 6.97,
+    "end": 13.93,
     "say": "kariha",
     "whole": false
    },
@@ -774,572 +710,9 @@
     "letters": [
      2
     ],
-    "start": 1.94,
-    "end": 2.91,
+    "start": 13.93,
+    "end": 20.9,
     "say": "kariha",
-    "whole": true
-   }
-  ],
-  "22": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 1.99,
-    "say": "bighazabin",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 1.99,
-    "end": 3.98,
-    "say": "bighazabin",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 3.98,
-    "end": 5.96,
-    "say": "bighazabin",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 5.96,
-    "end": 7.95,
-    "say": "bighazabin",
-    "whole": true
-   }
-  ],
-  "23": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.23,
-    "say": "fatafiqa",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.23,
-    "end": 0.46,
-    "say": "fatafiqa",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 0.46,
-    "end": 0.69,
-    "say": "fatafiqa",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 0.69,
-    "end": 0.92,
-    "say": "fatafiqa",
-    "whole": true
-   }
-  ],
-  "24": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.17,
-    "say": "fasaaiqa",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.17,
-    "end": 0.35,
-    "say": "fasaaiqa",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 0.35,
-    "end": 0.52,
-    "say": "fasaaiqa",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 0.52,
-    "end": 0.7,
-    "say": "fasaaiqa",
-    "whole": true
-   }
-  ],
-  "25": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 2.88,
-    "say": "lanafida",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 2.88,
-    "end": 5.76,
-    "say": "lanafida",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 5.76,
-    "end": 8.65,
-    "say": "lanafida",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 8.65,
-    "end": 11.53,
-    "say": "lanafida",
-    "whole": true
-   }
-  ],
-  "26": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 4.09,
-    "say": "lalabisa",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 4.09,
-    "end": 8.19,
-    "say": "lalabisa",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 8.19,
-    "end": 12.28,
-    "say": "lalabisa",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 12.28,
-    "end": 16.37,
-    "say": "lalabisa",
-    "whole": true
-   }
-  ],
-  "27": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.83,
-    "say": "warijlika",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.83,
-    "end": 1.66,
-    "say": "warijlika",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.66,
-    "end": 2.5,
-    "say": "warijlika",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 2.5,
-    "end": 3.33,
-    "say": "warijlika",
-    "whole": false
-   },
-   {
-    "letters": [
-     4
-    ],
-    "start": 3.33,
-    "end": 4.16,
-    "say": "warijlika",
-    "whole": true
-   }
-  ],
-  "28": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 7.99,
-    "say": "waaamila",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 7.99,
-    "end": 15.97,
-    "say": "waaamila",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 15.97,
-    "end": 23.96,
-    "say": "waaamila",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 23.96,
-    "end": 31.94,
-    "say": "waaamila",
-    "whole": true
-   }
-  ],
-  "29": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 4.15,
-    "say": "sakhita",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 4.15,
-    "end": 8.3,
-    "say": "sakhita",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 8.3,
-    "end": 12.45,
-    "say": "sakhita",
-    "whole": true
-   }
-  ],
-  "30": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.99,
-    "say": "kamasali",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.99,
-    "end": 1.99,
-    "say": "kamasali",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.99,
-    "end": 2.98,
-    "say": "kamasali",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 2.98,
-    "end": 3.97,
-    "say": "kamasali",
-    "whole": true
-   }
-  ],
-  "31": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 4.87,
-    "say": "biyadika",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 4.87,
-    "end": 9.74,
-    "say": "biyadika",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 9.74,
-    "end": 14.62,
-    "say": "biyadika",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 14.62,
-    "end": 19.49,
-    "say": "biyadika",
-    "whole": true
-   }
-  ],
-  "32": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.51,
-    "say": "shajaratin",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.51,
-    "end": 1.02,
-    "say": "shajaratin",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.02,
-    "end": 1.54,
-    "say": "shajaratin",
-    "whole": false
-   },
-   {
-    "letters": [
-     3
-    ],
-    "start": 1.54,
-    "end": 2.05,
-    "say": "shajaratin",
-    "whole": true
-   }
-  ],
-  "33": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 2.32,
-    "say": "ghashiya",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 2.32,
-    "end": 4.63,
-    "say": "ghashiya",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 4.63,
-    "end": 6.95,
-    "say": "ghashiya",
-    "whole": true
-   }
-  ],
-  "34": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.2,
-    "say": "shahida",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.2,
-    "end": 0.41,
-    "say": "shahida",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 0.41,
-    "end": 0.61,
-    "say": "shahida",
-    "whole": true
-   }
-  ],
-  "35": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 1.95,
-    "say": "khatifa",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 1.95,
-    "end": 3.89,
-    "say": "khatifa",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 3.89,
-    "end": 5.84,
-    "say": "khatifa",
-    "whole": true
-   }
-  ],
-  "36": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.27,
-    "say": "saqima",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.27,
-    "end": 0.53,
-    "say": "saqima",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 0.53,
-    "end": 0.8,
-    "say": "saqima",
-    "whole": true
-   }
-  ],
-  "37": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 3.15,
-    "say": "baaida",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 3.15,
-    "end": 6.3,
-    "say": "baaida",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 6.3,
-    "end": 9.45,
-    "say": "baaida",
     "whole": true
    }
   ]

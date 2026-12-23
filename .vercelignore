@@ -1,0 +1,11 @@
+web/audio/
+recordings/
+android/
+content/
+design/
+tools/
+*.mp3
+*.py
+*.png
+*.md
+.git/

@@ -32,6 +32,10 @@ SABAQ_NAMES = {
 }
 
 
+# Home cards after the 22 sabaq cards: (name, book page)
+EXTRA_CARDS = [("Mashq 1–2", 8), ("Umoomi Mashq 4", 35), ("Mashq 7", 71), ("Mashq 8", 74), ("Aakhri Imtihaan", 75)]
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -64,6 +68,8 @@ def grid_layout(sec, scale):
     cols = max(1, min(n, 10, cols))
     if sec["cols"] and n <= sec["cols"] and (SHEET_W - GAP * (n - 1)) / n >= need:
         cols = n
+    elif sec["cols"] and n <= 2 * sec["cols"] and cols > sec["cols"]:
+        cols = sec["cols"]  # small sections keep the book's columns (e.g. hamza words under the 4 forms)
     w = (SHEET_W - GAP * (cols - 1)) / cols
     font = int(min(base, (w - 44) / (K * typical + 0.5)))
     row_h = int(max(font * 1.3 + 12, 80))
@@ -94,6 +100,10 @@ def sheet_parts(page, scale=1.0):
                     parts.append({"type": "shapes", "sec": b, "items": r, "cols": cols, "card_h": card_h,
                                   "h": card_h + 10, "head": k == 0})
                 continue
+            if b["kind"] == "questions":
+                half = (len(b["items"]) + 1) // 2
+                parts.append({"type": "questions", "sec": b, "items": b["items"], "h": half * 74, "head": True})
+                continue
             if b["kind"] == "groups":
                 cell = 92
                 lines, cur, used = [], [], 0
@@ -121,8 +131,10 @@ def sheet_parts(page, scale=1.0):
                                   "head": k == 0})
             else:
                 cols, font, row_h, w = grid_layout(b, scale)
+                if b["kind"] == "labeled":
+                    row_h += 44  # room for the Roman label above the Arabic
                 rows = [b["items"][i:i + cols] for i in range(0, len(b["items"]), cols)]
-                if len(rows) == 1:
+                if len(rows) == 1 and b["kind"] != "labeled" and "color" not in b:
                     # small one-row section: a fixed-width box that can sit beside its neighbours
                     longest = max(letters(i["t"]) for i in b["items"])
                     tw = int(font * (K * longest + 0.5) + 44)
@@ -152,11 +164,42 @@ def fit_parts(page):
     return sheet_parts(page, 0.72)  # too much for one screen: split, keep letters readable
 
 
+def page_screens(page):
+    """Split a page into screens; every screen gets the largest scale at which its own sections fit."""
+    has_break = any(b.get("break") for b in page.get("blocks", []) if b.get("type") == "section")
+    parts = fit_parts(page)
+    if not has_break and sum(p["h"] + (52 if p.get("head") else 0) for p in parts) <= SHEET_H:
+        return [parts]
+    screens = []
+    # decide the screen breaks at the smallest scale (whole sections stay together when they can),
+    # then every screen is re-fitted as large as it allows
+    for group in paginate(sheet_parts(page, 0.6)):
+        secs = []
+        for q in group:
+            sec = q.get("sec") or (q["boxes"][0]["sec"] if q["type"] == "boxes" else None)
+            if q["type"] == "boxes":
+                secs.extend(bx["sec"] for bx in q["boxes"])
+            elif sec is not None and all(sec is not x for x in secs):
+                secs.append(sec)
+        whole = all(sum(1 for q in parts if q.get("sec") is sec) == sum(1 for q in group if q.get("sec") is sec)
+                    for sec in secs)
+        if not whole or not secs:
+            screens.append(group)
+            continue
+        sub = {"page": page["page"], "blocks": [b for b in page["blocks"] if any(b is x for x in secs)]}
+        screens.append(fit_parts(sub))
+    return screens
+
+
 def paginate(parts):
     screens, cur, used = [], [], 0
     for i, p in enumerate(parts):
         h = p["h"] + (52 if p.get("head") else 0)
-        if p.get("head") and cur:
+        is_break = bool(p.get("break") or (p.get("sec") and p["sec"].get("break") and p.get("head")))
+        if is_break and cur:
+            screens.append(cur)
+            cur, used = [], 0
+        elif p.get("head") and cur:
             sec_h = h + sum(q["h"] for q in parts[i + 1:] if q.get("sec") is p.get("sec") and not q.get("head"))
             if used + sec_h > SHEET_H and sec_h <= SHEET_H:
                 screens.append(cur)
@@ -176,12 +219,17 @@ def paginate(parts):
 
 # ---------- html ----------
 
+def label_html(item):
+    return f'<small class="lbl">{esc(item["label"])}</small>' if item.get("label") else ""
+
+
 def tile_html(item, color, font, kind="tile"):
+    color = item.get("color") or color
     t = esc(item["t"])
     has_audio = bool(item.get("a"))
-    cls = kind + ("" if has_audio else " mute")
+    cls = kind + ("" if has_audio else " mute") + (" labeled" if item.get("label") else "")
     return (f'<div class="{cls}" style="background:var(--{color});color:var(--{color}-t)">'
-            f'<span class="ar" style="font-size:{font}px">{t}</span></div>')
+            f'{label_html(item)}<span class="ar" style="font-size:{font}px">{t}</span></div>')
 
 
 FORM_LABELS = ["Shuru", "Beech", "Aakhir"]
@@ -198,6 +246,32 @@ def shape_html(item, color, card_h):
     mute = "" if item.get("a") else " nosnd"
     return (f'<div class="shp{mute}" style="--c:var(--{color});--t:var(--{color}-t);height:{card_h}px">'
             f'<div class="m ar">{esc(item["t"])}</div><div class="fs">{forms}</div></div>')
+
+
+def special_part_html(p, ci):
+    """HTML for the non-audio layouts: letter-family strips (groups) and letter-form cards (shapes)."""
+    if p["type"] == "questions":
+        half = (len(p["items"]) + 1) // 2
+        qs = "".join(f'<li style="--c:var(--{PALETTE[(ci + k) % 6]});--t:var(--{PALETTE[(ci + k) % 6]}-t)">'
+                     f'<b>{it["q"]}</b><span>{esc(it["t"])}</span></li>' for k, it in enumerate(p["items"]))
+        return f'<ol class="qs" style="grid-template-rows:repeat({half},auto)">{qs}</ol>'
+    if p["type"] == "groups":
+        strips = []
+        for k, it in enumerate(p["items"]):
+            c = PALETTE[(ci + k) % 6]
+            cells = "".join(f'<span class="ar">{esc(x)}</span>' for x in it["letters"])
+            strips.append(f'<div class="grp" style="--c:var(--{c});--t:var(--{c}-t);--w:{p["cell"]}px">{cells}</div>')
+        return '<div class="grps">' + "".join(strips) + "</div>"
+    if len(p["items"]) < p["cols"]:
+        n_items = len(p["items"])
+        cols = p["cols"]
+        col_w = f'calc((100% - {cols - 1} * {GAP}px) / {cols})'
+        shapes_style = f'grid-template-columns:repeat({n_items},{col_w});justify-content:center'
+    else:
+        shapes_style = f'grid-template-columns:repeat({p["cols"]},1fr)'
+    return (f'<div class="shapes" style="{shapes_style}">'
+            + "".join(shape_html(it, PALETTE[(ci + k) % 6], p["card_h"]) for k, it in enumerate(p["items"]))
+            + "</div>")
 
 
 def side_html(page):
@@ -244,19 +318,10 @@ def screen_html(page, parts, idx, total, n_pages_book, color_start):
         if p.get("head"):
             h = esc(p["sec"]["heading"]) + (" <i>(jaari)</i>" if p.get("cont") else "")
             body.append(f'<div class="sec">{h}</div>')
-        if p["type"] == "groups":
-            strips = []
-            for k, it in enumerate(p["items"]):
-                c = PALETTE[(ci + k) % 6]
-                cells = "".join(f'<span class="ar">{esc(x)}</span>' for x in it["letters"])
-                strips.append(f'<div class="grp" style="--c:var(--{c});--t:var(--{c}-t);--w:{p["cell"]}px">{cells}</div>')
-            ci += len(p["items"])
-            body.append('<div class="grps">' + "".join(strips) + "</div>")
-            continue
-        if p["type"] == "shapes":
-            body.append(f'<div class="shapes" style="grid-template-columns:repeat({p["cols"]},1fr)">'
-                        + "".join(shape_html(it, PALETTE[(ci + k) % 6], p["card_h"]) for k, it in enumerate(p["items"]))
-                        + "</div>")
+        if p["type"] in ("groups", "shapes", "questions"):
+            if p["type"] == "questions":
+                body.append(f'<div class="sec">{esc(p["sec"]["heading"])}</div>')
+            body.append(special_part_html(p, ci))
             ci += len(p["items"])
             continue
         if p["type"] == "line":
@@ -266,8 +331,14 @@ def screen_html(page, parts, idx, total, n_pages_book, color_start):
             cells = "".join(tile_html(it, PALETTE[(ci + k) % 6], item_font(it["t"], p["w"], p["font"]))
                             for k, it in enumerate(p["items"]))
             ci += len(p["items"])
-            body.append(f'<div class="grid" style="grid-template-columns:repeat({p["cols"]},1fr);'
-                        f'min-height:{p["h"] - GAP}px">{cells}</div>')
+            if len(p["items"]) < p["cols"]:
+                n_items = len(p["items"])
+                cols = p["cols"]
+                col_w = f'calc((100% - {cols - 1} * {GAP}px) / {cols})'
+                grid_style = f'grid-template-columns:repeat({n_items},{col_w});justify-content:center;min-height:{p["h"] - GAP}px'
+            else:
+                grid_style = f'grid-template-columns:repeat({p["cols"]},1fr);min-height:{p["h"] - GAP}px'
+            body.append(f'<div class="grid" style="{grid_style}">{cells}</div>')
     prog = round(100 * page["page"] / n_pages_book)
     return f'''<div class="s">
   <div class="bar"><span class="btn">&#8592; Wapas</span><span class="title">{esc(title)}{cont}</span>{seg}
@@ -294,7 +365,7 @@ def home_html(pages):
         cards.append(f'<div class="card{focus}" style="background:var(--{c});color:var(--{c}-t)">{star}'
                      f'<span class="ar">{esc(sample)}</span><span class="n">Sabaq {n} · page {first_page.get(n, "")}</span>'
                      f'<span class="t">{esc(name)}</span></div>')
-    for j, (name, page_no) in enumerate([("Mashq 1–2", 8), ("Umoomi Mashq 4", 35), ("Mashq 7", 71), ("Mashq 8", 74)]):
+    for j, (name, page_no) in enumerate(EXTRA_CARDS):
         c = PALETTE[(len(cards)) % 6]
         cards.append(f'<div class="card" style="background:var(--{c});color:var(--{c}-t)"><span class="ar">✎</span>'
                      f'<span class="n">page {page_no}</span><span class="t">{name}</span></div>')
@@ -308,6 +379,8 @@ def home_html(pages):
 CSS = r"""
 @font-face{font-family:Ubu;src:url(../web/fonts/Ubuntu-Bold.ttf);font-weight:700}
 @font-face{font-family:Ubu;src:url(../web/fonts/Ubuntu-Regular.ttf);font-weight:400}
+@font-face{font-family:'Muhammadi Quranic Font';src:url(../web/fonts/fnt.ttf) format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'fnt';src:url(../web/fonts/fnt.ttf) format('truetype');font-weight:400;font-style:normal}
 :root{--cream:#FFF6E0;--sand:#FAEEDA;--orange:#EF9F27;--coral:#D85A30;--green:#1D9E75;
  --pink:#F4C0D1;--pink-t:#72243E;--mint:#9FE1CB;--mint-t:#085041;--sky:#B5D4F4;--sky-t:#0C447C;
  --sun:#FAC775;--sun-t:#633806;--lav:#CECBF6;--lav-t:#3C3489;--leaf:#C0DD97;--leaf-t:#27500A;
@@ -323,7 +396,7 @@ h1{font-size:28px;margin:0 0 4px}
 .toc a{background:var(--card);color:var(--ink);text-decoration:none;border-radius:999px;padding:5px 11px;font-size:13px;border:1px solid #0001}
 .cap{font-size:15px;font-weight:700;margin:30px 0 8px;display:flex;gap:10px;align-items:baseline}
 .cap small{font-weight:400;color:var(--muted)}
-.ar{font-family:"Noto Naskh Arabic","Traditional Arabic","Sakkal Majalla","Arabic Typesetting",serif;direction:rtl;font-weight:400}
+.ar{font-family:'Muhammadi Quranic Font','fnt',"Noto Naskh Arabic","Traditional Arabic","Sakkal Majalla","Arabic Typesetting",serif;direction:rtl;font-weight:400}
 .tv{background:#222;border-radius:18px;padding:12px 12px 22px;position:relative}
 .tv:after{content:"";position:absolute;left:50%;bottom:6px;width:60px;height:5px;margin-left:-30px;border-radius:3px;background:#444}
 .fit{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;container-type:inline-size}
@@ -364,6 +437,12 @@ h1{font-size:28px;margin:0 0 4px}
 .grp{display:flex;direction:rtl;background:var(--c);color:var(--t);border-radius:22px;overflow:hidden;border:4px solid var(--c)}
 .grp .ar{width:var(--w);height:var(--w);display:flex;align-items:center;justify-content:center;font-size:58px;background:#ffffffa6;line-height:1}
 .grp .ar+.ar{border-right:4px solid var(--c)}
+.tile.labeled{flex-direction:column;justify-content:flex-start;padding-top:0}
+.tile .lbl{align-self:stretch;text-align:center;font:700 22px Ubu,sans-serif;direction:ltr;background:#ffffff8c;padding:8px 6px;margin-bottom:auto;white-space:nowrap}
+.tile.labeled .ar{margin:auto 0}
+.qs{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-template-columns:1fr 1fr;gap:9px 20px;flex:none}
+.qs li{display:flex;align-items:center;gap:14px;background:var(--c);color:var(--t);border-radius:18px;padding:6px 16px;font-size:21px;font-weight:700;line-height:1.25;min-height:56px}
+.qs li b{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
 .grid{display:grid;gap:16px;direction:rtl;margin-bottom:16px;flex:none}
 .tile{border-radius:28px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 .tile .ar,.line .ar{line-height:1.35;white-space:nowrap}
@@ -415,7 +494,7 @@ def main():
     toc = []
     color = 0
     for p in pages:
-        groups = paginate(fit_parts(p))
+        groups = page_screens(p)
         lesson = next((b for b in p["blocks"] if b["type"] == "lesson"), None)
         label = lesson["pills"][0] if lesson else ""
         toc.append((len(screens), p["page"]))

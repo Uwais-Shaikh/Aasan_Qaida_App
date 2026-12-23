@@ -2,125 +2,125 @@
  "key": "3-5",
  "auto": false,
  "rule": [
-  0.51,
-  66.79
+  0,
+  75.79
  ],
  "segments": [
   [
-   68.44,
-   70.52
+   75.87,
+   79.7
   ],
   [
-   71.65,
-   74.86
+   79.79,
+   83.82
   ],
   [
-   76.0,
-   79.11
+   83.71,
+   87.56
   ],
   [
-   79.88,
-   83.03
+   87.49,
+   91.26
   ],
   [
-   83.8,
-   86.96
+   91.37,
+   95.01
   ],
   [
-   87.74,
-   90.76
+   95.12,
+   99.02
   ],
   [
-   91.42,
-   98.64
+   103.04,
+   103.09
   ],
   [
-   99.34,
-   106.77
+   103.27,
+   107.21
   ],
   [
-   107.44,
-   110.87
+   107.33,
+   111.49
   ],
   [
-   111.6,
-   114.79
+   111.51,
+   115.1
   ],
   [
-   115.43,
-   118.92
+   115.35,
+   119.48
   ],
   [
-   120.1,
-   120.76
+   119.81,
+   123.76
   ],
   [
-   121.42,
-   123.34
+   123.76,
+   128.16
   ],
   [
-   124.19,
-   125.11
+   128.16,
+   132.6
   ],
   [
-   125.86,
-   127.78
+   132.6,
+   136.86
   ],
   [
-   128.54,
-   132.24
+   136.86,
+   140.88
   ],
   [
-   133.02,
-   136.5
+   140.88,
+   145.01
   ],
   [
-   137.25,
-   140.54
+   145.01,
+   149.28
   ],
   [
-   141.24,
-   148.87
+   149.28,
+   153.83
   ],
   [
-   149.71,
-   150.7
+   153.83,
+   157.86
   ],
   [
-   151.41,
-   153.46
+   157.86,
+   162.07
   ],
   [
-   154.26,
-   157.57
+   162.07,
+   166.68
   ],
   [
-   158.21,
-   161.43
+   166.68,
+   170.85
   ],
   [
-   163.11,
-   166.42
+   170.85,
+   174.92
   ],
   [
-   167.14,
-   170.51
+   174.92,
+   178.94
   ],
   [
-   171.21,
-   176.06
+   179.26,
+   183
   ],
   [
-   176.79,
-   178.65
+   183.32,
+   186.84
   ],
   [
-   179.29,
-   190.17
+   187.08,
+   190.58
   ],
   [
-   190.79,
-   193.85
+   190.74,
+   193.5
   ]
  ],
  "parts": {
@@ -129,8 +129,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 2.08,
+    "start": 0,
+    "end": 3.96,
     "say": "alif zer i",
     "whole": true
    }
@@ -140,8 +140,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.21,
+    "start": 0,
+    "end": 3.95,
     "say": "be zer tashdeed bi",
     "whole": true
    }
@@ -151,8 +151,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.11,
+    "start": 0,
+    "end": 3.89,
     "say": "te zer ti",
     "whole": true
    }
@@ -162,8 +162,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.15,
+    "start": 0,
+    "end": 3.78,
     "say": "se zer si",
     "whole": true
    }
@@ -173,8 +173,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.16,
+    "start": 0,
+    "end": 3.84,
     "say": "jeem zer ji",
     "whole": true
    }
@@ -184,8 +184,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.02,
+    "start": 0,
+    "end": 4.06,
     "say": "haa zer hi",
     "whole": true
    }
@@ -195,8 +195,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 7.22,
+    "start": 0,
+    "end": 4,
     "say": "khaa zer khi",
     "whole": true
    }
@@ -206,8 +206,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 7.43,
+    "start": 0,
+    "end": 4.09,
     "say": "daal zer di",
     "whole": true
    }
@@ -217,8 +217,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.43,
+    "start": 0,
+    "end": 4.13,
     "say": "zaal zer zi",
     "whole": true
    }
@@ -228,8 +228,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.19,
+    "start": 0,
+    "end": 3.9,
     "say": "re zer ri",
     "whole": true
    }
@@ -239,8 +239,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.49,
+    "start": 0,
+    "end": 4.38,
     "say": "ze zer zi",
     "whole": true
    }
@@ -250,8 +250,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.66,
+    "start": 0,
+    "end": 4.28,
     "say": "seen zer si",
     "whole": true
    }
@@ -261,8 +261,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 1.92,
+    "start": 0,
+    "end": 4.4,
     "say": "sheen zer shi",
     "whole": true
    }
@@ -272,8 +272,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.92,
+    "start": 0,
+    "end": 4.44,
     "say": "suaad zer si",
     "whole": true
    }
@@ -283,8 +283,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 1.92,
+    "start": 0,
+    "end": 4.26,
     "say": "zuaad zer zi",
     "whole": true
    }
@@ -294,8 +294,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.7,
+    "start": 0,
+    "end": 4.02,
     "say": "toe zer ti",
     "whole": true
    }
@@ -305,8 +305,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.48,
+    "start": 0,
+    "end": 4.13,
     "say": "zoe zer zi",
     "whole": true
    }
@@ -316,8 +316,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.29,
+    "start": 0,
+    "end": 4.27,
     "say": "ain zer ai",
     "whole": true
    }
@@ -327,8 +327,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 7.63,
+    "start": 0,
+    "end": 4.55,
     "say": "ghain zer ghi",
     "whole": true
    }
@@ -338,8 +338,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 0.99,
+    "start": 0,
+    "end": 4.03,
     "say": "fe zer fi",
     "whole": true
    }
@@ -349,8 +349,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 2.05,
+    "start": 0,
+    "end": 4.21,
     "say": "qaaf zer qi",
     "whole": true
    }
@@ -360,8 +360,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.31,
+    "start": 0,
+    "end": 4.61,
     "say": "kaaf zer ki",
     "whole": true
    }
@@ -371,8 +371,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.22,
+    "start": 0,
+    "end": 4.17,
     "say": "laam zer li",
     "whole": true
    }
@@ -382,8 +382,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.31,
+    "start": 0,
+    "end": 4.07,
     "say": "meem zer mi",
     "whole": true
    }
@@ -393,8 +393,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.37,
+    "start": 0,
+    "end": 4.02,
     "say": "noon zer ni",
     "whole": true
    }
@@ -404,8 +404,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 4.85,
+    "start": 0,
+    "end": 4.06,
     "say": "waao zer wi",
     "whole": true
    }
@@ -415,8 +415,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 1.86,
+    "start": 0,
+    "end": 3.76,
     "say": "haa zer hi",
     "whole": true
    }
@@ -426,8 +426,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 10.88,
+    "start": 0,
+    "end": 3.7,
     "say": "hamza zer i",
     "whole": true
    }
@@ -437,8 +437,8 @@
     "letters": [
      0
     ],
-    "start": 0.0,
-    "end": 3.06,
+    "start": 0,
+    "end": 3.04,
     "say": "ye zer yi",
     "whole": true
    }

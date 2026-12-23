@@ -10,6 +10,13 @@
   font-weight: 400;
   font-style: normal;
 }
+@font-face {
+  font-family: 'Muhammadi Quranic Font';
+  src: url('../fonts/fnt.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --cream: #FFF6E0;
@@ -60,7 +67,7 @@ html, body {
 }
 
 .ar {
-  font-family: "Noto Naskh Arabic", "Traditional Arabic", "Sakkal Majalla", "Arabic Typesetting", serif;
+  font-family: 'Muhammadi Quranic Font', "Noto Naskh Arabic", "Traditional Arabic", "Sakkal Majalla", "Arabic Typesetting", serif;
   direction: rtl;
   font-weight: 400;
   text-rendering: optimizeLegibility;
@@ -226,40 +233,27 @@ html, body {
   min-height: 0;
 }
 
-@media (max-width: 1400px) {
-  .cards {
-    grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: auto;
-    overflow-y: auto;
-  }
-}
-
-@media (max-width: 900px) {
-  .cards {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
 .card {
   border-radius: 28px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 4px;
   border: 6px solid transparent;
   position: relative;
   cursor: pointer;
   outline: none;
-  padding: 10px 8px;
+  padding: 12px 10px;
   transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
   min-height: 120px;
 }
 
 .card .ar {
-  font-size: 64px;
-  line-height: 1.2;
+  font-size: 52px;
+  line-height: 1.5;
   white-space: nowrap;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
 }
 
 .card .n {
@@ -776,6 +770,194 @@ html, body {
 }
 
 /* ============================================================
+   SPECIAL SCREEN LAYOUTS (Shapes, Groups, Labeled Tiles, Questions)
+   ============================================================ */
+
+/* Tile with a Roman caption above the Arabic (e.g. Sabaq 2/3 Hamza ki shaklen) */
+.tile.labeled {
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.tile.labeled .lbl,
+.tile .lbl {
+  align-self: stretch;
+  text-align: center;
+  font: 700 20px 'Ubu', sans-serif;
+  direction: ltr;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 8px 6px;
+  margin-bottom: auto;
+  white-space: nowrap;
+  width: 100%;
+  box-sizing: border-box;
+  flex: none;
+}
+
+.tile.labeled .ar {
+  margin: auto 0;
+  line-height: 1.15;
+}
+
+/* Letter families: joined strip of letter boxes (Sabaq 1/4) */
+.grps {
+  display: flex;
+  direction: rtl;
+  gap: 28px;
+  margin-bottom: 18px;
+  flex: none;
+}
+
+.grp {
+  display: flex;
+  direction: rtl;
+  background: var(--c);
+  color: var(--t);
+  border-radius: 22px;
+  overflow: hidden;
+  border: 4px solid var(--c);
+}
+
+.grp .ar {
+  width: var(--w, 92px);
+  height: var(--w, 92px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 58px;
+  background: rgba(255, 255, 255, 0.65);
+  line-height: 1;
+}
+
+.grp .ar + .ar {
+  border-right: 4px solid var(--c);
+}
+
+/* Letter-form cards: alone form on top, start / middle / end forms below (Sabaq 1/4) */
+.shapes {
+  display: grid;
+  gap: 10px 16px;
+  direction: rtl;
+  margin-bottom: 12px;
+  flex: none;
+}
+
+.shp {
+  background: var(--c);
+  color: var(--t);
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 10px 8px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.shp .m {
+  background: #ffffff;
+  border: 4px solid var(--c);
+  border-top: none;
+  border-radius: 0 0 18px 18px;
+  min-width: 84px;
+  height: 60px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+  line-height: 1;
+  padding: 0 14px;
+  margin-bottom: 6px;
+}
+
+.shp .fs {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  direction: rtl;
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.shp .f {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.shp .f + .f {
+  border-right: 3px dashed rgba(65, 36, 2, 0.2);
+}
+
+.shp .f .ar {
+  font-size: 52px;
+  line-height: 1.15;
+}
+
+.shp .f small {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.2;
+  opacity: 0.75;
+  direction: ltr;
+}
+
+.shp.nosnd:after,
+.nosnd:after {
+  content: "🔇";
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  font-size: 18px;
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+/* Questions (Aakhri Imtihaan) */
+.qs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  flex: none;
+}
+
+.qs li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--c);
+  color: var(--t);
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  min-height: 62px;
+}
+
+.qs li b {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+/* ============================================================
    RESPONSIVE DESIGN (Mobile & Portrait / Small Screens)
    ============================================================ */
 /* Keep in sync with isCompact() in js/fit.js: phones in portrait and very short windows.
@@ -871,7 +1053,9 @@ html, body {
     transform: scale(1.02);
   }
   .card .ar {
-    font-size: 36px;
+    font-size: 34px;
+    line-height: 1.45;
+    margin-bottom: 2px;
   }
   .card .n {
     font-size: 12px;
@@ -978,4 +1162,489 @@ html, body {
     padding: 8px 16px;
     bottom: 54px;
   }
+}
+
+/* ============================================================
+   THEME BUTTON
+   ============================================================ */
+.theme-btn {
+  background: var(--sand);
+  color: #633806;
+  border: 3px solid rgba(99, 56, 6, 0.25);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background: var(--cream);
+  border-color: #633806;
+}
+
+/* ============================================================
+   BLACK & WHITE (B&W) THEME
+   High-contrast Pure White Background with Solid Black Text & Borders
+   ============================================================ */
+body.theme-bw {
+  --cream: #ffffff;
+  --sand: #ffffff;
+  --orange: #ffffff;
+  --orange-d: #000000;
+  --coral: #000000;
+  --green: #000000;
+
+  --pink: #ffffff;
+  --pink-t: #000000;
+  --mint: #ffffff;
+  --mint-t: #000000;
+  --sky: #ffffff;
+  --sky-t: #000000;
+  --sun: #ffffff;
+  --sun-t: #000000;
+  --lav: #ffffff;
+  --lav-t: #000000;
+  --leaf: #ffffff;
+  --leaf-t: #000000;
+
+  --ink: #000000;
+  --page: #ffffff;
+  --card: #ffffff;
+  --muted: #334155;
+
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+body.theme-bw #app,
+body.theme-bw .screen,
+body.theme-bw .home,
+body.theme-bw .body,
+body.theme-bw .sheet {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* Header Bars */
+body.theme-bw .bar {
+  background: #ffffff !important;
+  border-bottom: 2px solid #000000 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+}
+
+body.theme-bw .logo,
+body.theme-bw .logo-ar,
+body.theme-bw .title {
+  color: #000000 !important;
+}
+
+/* Buttons */
+body.theme-bw .btn {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+body.theme-bw .btn:hover {
+  background: #f1f5f9 !important;
+}
+
+body.theme-bw .btn.on {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+}
+
+body.theme-bw .btn.go {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+}
+
+body.theme-bw .btn.focus,
+body.theme-bw .btn:focus-visible {
+  border-color: #000000 !important;
+  box-shadow: 0 0 0 4px #000000 !important;
+}
+
+body.theme-bw .theme-btn {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+}
+
+body.theme-bw .theme-btn:hover {
+  background: #27272a !important;
+}
+
+body.theme-bw .seg {
+  background: #f1f5f9 !important;
+  border: 2px solid #000000 !important;
+}
+
+body.theme-bw .seg .btn.inactive {
+  background: transparent !important;
+  color: #000000 !important;
+  border: none !important;
+}
+
+body.theme-bw .seg .btn.on {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+
+/* Home Screen */
+body.theme-bw .hello {
+  color: #000000 !important;
+}
+
+body.theme-bw .card {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06) !important;
+}
+
+body.theme-bw .card .ar,
+body.theme-bw .card .n,
+body.theme-bw .card .t {
+  color: #000000 !important;
+}
+
+body.theme-bw .card.focus,
+body.theme-bw .card:focus-visible {
+  border-color: #000000 !important;
+  box-shadow: 0 0 0 5px #000000 !important;
+  transform: scale(1.06);
+}
+
+body.theme-bw .star {
+  color: #000000 !important;
+}
+
+/* Left Sidebar */
+body.theme-bw .side {
+  background: #ffffff !important;
+  border-right: 2px solid #000000 !important;
+  color: #000000 !important;
+}
+
+body.theme-bw .side h3 {
+  color: #000000 !important;
+}
+
+body.theme-bw .side-notes,
+body.theme-bw .side-content,
+body.theme-bw .nt {
+  color: #000000 !important;
+}
+
+body.theme-bw .rule-card {
+  background: #ffffff !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+body.theme-bw .rule-card.playing {
+  background: #f8fafc !important;
+  border: 3px solid #000000 !important;
+  box-shadow: 0 0 0 4px #000000 !important;
+}
+
+body.theme-bw .btn-rule-play {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+body.theme-bw .btn-rule-play:hover,
+body.theme-bw .btn-rule-play:focus-visible {
+  background: #27272a !important;
+  color: #ffffff !important;
+}
+
+body.theme-bw .now {
+  background: #ffffff !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+body.theme-bw .now .prompt-text {
+  color: #475569 !important;
+}
+
+body.theme-bw .now .big,
+body.theme-bw .now .big .ar,
+body.theme-bw #bigW,
+body.theme-bw #bigW .ar {
+  color: #000000 !important;
+}
+
+body.theme-bw .now .say {
+  color: #000000 !important;
+}
+
+/* Sections & Dividing Lines */
+body.theme-bw .sec {
+  color: #000000 !important;
+}
+
+body.theme-bw .sec:after {
+  background: #000000 !important;
+}
+
+/* Tiles & Lines */
+body.theme-bw .tile {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+}
+
+body.theme-bw .tile .ar,
+body.theme-bw .ar {
+  color: #000000 !important;
+}
+
+body.theme-bw .tile.focus,
+body.theme-bw .tile:focus-visible {
+  border-color: #000000 !important;
+  box-shadow: 0 0 0 5px #000000 !important;
+  transform: scale(1.05);
+  z-index: 5 !important;
+}
+
+body.theme-bw .tile.play {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+  box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.25) !important;
+  transform: scale(1.08) !important;
+  z-index: 6 !important;
+}
+
+body.theme-bw .tile.play .ar {
+  color: #ffffff !important;
+}
+
+body.theme-bw .tile.play:before {
+  color: #ffffff !important;
+}
+
+body.theme-bw .tile.mute {
+  opacity: 0.5 !important;
+  border-style: dashed !important;
+}
+
+body.theme-bw .line {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+body.theme-bw .line .ar {
+  color: #000000 !important;
+}
+
+body.theme-bw .line.focus,
+body.theme-bw .line:focus-visible {
+  border-color: #000000 !important;
+  box-shadow: 0 0 0 5px #000000 !important;
+}
+
+body.theme-bw .line.play {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+  box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.25) !important;
+}
+
+body.theme-bw .line.play .ar {
+  color: #ffffff !important;
+}
+
+body.theme-bw .line.play:before {
+  color: #ffffff !important;
+}
+
+/* Per-letter highlight in words */
+body.theme-bw .tile:not(.play) .hw .L,
+body.theme-bw .line:not(.play) .hw .L {
+  color: #000000 !important;
+}
+
+body.theme-bw .tile.play .hw .L {
+  color: #94a3b8 !important;
+}
+
+body.theme-bw .tile.play .hw .L.d {
+  color: #cbd5e1 !important;
+}
+
+body.theme-bw .tile.play .hw .L.c {
+  color: #ffffff !important;
+  text-shadow: 0 0 4px #ffffff !important;
+  font-weight: 700;
+}
+
+body.theme-bw .tile.play .hw.all .L {
+  color: #ffffff !important;
+}
+
+/* Special shapes, groups, questions */
+body.theme-bw .tile.labeled {
+  background: #ffffff !important;
+  border: 2px solid #000000 !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+body.theme-bw .tile.labeled .lbl,
+body.theme-bw .tile .lbl {
+  background: #f1f5f9 !important;
+  color: #000000 !important;
+  border-bottom: 2px solid #000000 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.theme-bw .tile.labeled .ar {
+  margin: auto 0 !important;
+  color: #000000 !important;
+}
+
+body.theme-bw .grps {
+  display: flex !important;
+  direction: rtl !important;
+  gap: 28px !important;
+}
+
+body.theme-bw .grp {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  border-radius: 22px !important;
+  display: flex !important;
+  direction: rtl !important;
+  overflow: hidden !important;
+}
+
+body.theme-bw .grp .ar {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: none !important;
+  width: var(--w, 92px) !important;
+  height: var(--w, 92px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body.theme-bw .grp .ar + .ar {
+  border-right: 3px solid #000000 !important;
+}
+
+body.theme-bw .shapes {
+  display: grid !important;
+  gap: 10px 16px !important;
+  direction: rtl !important;
+}
+
+body.theme-bw .shp {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  border-radius: 26px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+}
+
+body.theme-bw .shp .m {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  border-top: none !important;
+  border-radius: 0 0 18px 18px !important;
+}
+
+body.theme-bw .shp .fs {
+  background: #f8fafc !important;
+  border: 2px solid #000000 !important;
+  border-radius: 18px !important;
+  display: flex !important;
+  direction: rtl !important;
+  overflow: hidden !important;
+}
+
+body.theme-bw .shp .f {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body.theme-bw .shp .f .ar {
+  color: #000000 !important;
+}
+
+body.theme-bw .shp .f small {
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+body.theme-bw .shp .f + .f {
+  border-right: 2px dashed #000000 !important;
+}
+
+body.theme-bw .pills span {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+body.theme-bw .now-hint {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px dashed #000000 !important;
+}
+
+body.theme-bw .qs li {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+body.theme-bw .qs li b {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Footer Bar */
+body.theme-bw .foot {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-top: 2px solid #000000 !important;
+}
+
+body.theme-bw #footText {
+  color: #000000 !important;
+}
+
+body.theme-bw .prog {
+  background: #f1f5f9 !important;
+  border: 1px solid #000000 !important;
+}
+
+body.theme-bw .prog i {
+  background: #000000 !important;
+}
+
+/* Toast */
+body.theme-bw .toast {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
 }

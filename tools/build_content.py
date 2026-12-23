@@ -13,8 +13,12 @@ Section options:
   cols   tiles per row (default 4)
   kind   grid (default) | lines (one wide tile per line, for phrases/ayaat)
          | groups (one joined strip of letter boxes per line, e.g. letter families; '/' = new row)
+         | questions (one Roman question per line, shown as a numbered list; no audio)
+         | labeled (one tile per line: "Roman label | arabic", label shown above the Arabic)
          | shapes (one card per line: "mufrad | ibtidaai | darmiyaani | aakhiri" letter forms)
   size   s | m | l | xl  Arabic font size of the tiles
+  color  pink | mint | sky | sun | lav | leaf  one colour for every tile of the section
+         (e.g. laam pur = sun, laam baareek = sky), instead of the rotating palette
   hijje / rawan   recording key (recordings/SABAQ NO-<key>.mp3). Items of all sections that
                   share a key are numbered in book order; that order must match the recording.
 """
@@ -77,6 +81,10 @@ def parse(src_text):
                     "tracks": {k: opts[k] for k in ("hijje", "rawan") if k in opts},
                     "items": [],
                 }
+                if "color" in opts:
+                    section["color"] = opts["color"]
+                if "break" in opts:
+                    section["break"] = True
                 page["blocks"].append(section)
             else:
                 sys.exit(f"line {lineno}: unknown directive @{cmd}")
@@ -88,6 +96,13 @@ def parse(src_text):
                 section["items"].append({"t": "/", "letters": [], "br": True})
                 continue
             section["items"].append({"t": line, "letters": line.split()})
+            continue
+        if section["kind"] == "questions":
+            section["items"].append({"t": line, "q": len(section["items"]) + 1})
+            continue
+        if section["kind"] == "labeled":
+            label, _, ar = line.partition("|")
+            section["items"].append({"t": ar.strip(), "label": label.strip()})
             continue
         if section["kind"] == "shapes":
             cells = [c.strip() for c in line.split("|")]
@@ -101,7 +116,10 @@ def parse(src_text):
             cells = line.split()
         for c in cells:
             if c:
-                section["items"].append({"t": c})
+                item = {"t": c}
+                if "color" in section:
+                    item["color"] = section["color"]
+                section["items"].append(item)
     return pages
 
 

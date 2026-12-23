@@ -1,315 +1,50 @@
 {
- "key": "10-8",
- "auto": false,
- "rule": [
-  0.09,
-  9.29
- ],
- "segments": [
-  [
-   10.3,
-   12.15
+  "key": "10-8",
+  "auto": false,
+  "rule": [
+    0.0,
+    6.9
   ],
-  [
-   13.02,
-   15.21
-  ],
-  [
-   16.02,
-   18.23
-  ],
-  [
-   18.99,
-   21.43
-  ],
-  [
-   22.21,
-   24.46
-  ],
-  [
-   25.31,
-   27.27
-  ],
-  [
-   28.12,
-   30.2
-  ],
-  [
-   31.05,
-   33.37
-  ],
-  [
-   34.24,
-   34.45
-  ],
-  [
-   34.55,
-   36.44
+  "segments": [
+    [
+      6.9,
+      9.79
+    ],
+    [
+      9.79,
+      12.55
+    ],
+    [
+      12.55,
+      15.62
+    ],
+    [
+      15.62,
+      18.61
+    ],
+    [
+      18.61,
+      21.78
+    ],
+    [
+      21.78,
+      24.88
+    ],
+    [
+      24.88,
+      27.67
+    ],
+    [
+      27.67,
+      30.63
+    ],
+    [
+      30.63,
+      33.8
+    ],
+    [
+      33.8,
+      36.65
+    ]
   ]
- ],
- "parts": {
-  "0": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.93,
-    "say": "suma",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.93,
-    "end": 1.85,
-    "say": "suma",
-    "whole": true
-   }
-  ],
-  "1": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 1.09,
-    "say": "aama",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 1.09,
-    "end": 2.19,
-    "say": "aama",
-    "whole": true
-   }
-  ],
-  "2": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 1.1,
-    "say": "hama",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 1.1,
-    "end": 2.21,
-    "say": "hama",
-    "whole": true
-   }
-  ],
-  "3": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.81,
-    "say": "lama",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.81,
-    "end": 1.63,
-    "say": "lama",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.63,
-    "end": 2.44,
-    "say": "lama",
-    "whole": true
-   }
-  ],
-  "4": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.75,
-    "say": "mima",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.75,
-    "end": 1.5,
-    "say": "mima",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.5,
-    "end": 2.25,
-    "say": "mima",
-    "whole": true
-   }
-  ],
-  "5": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.65,
-    "say": "yutimu",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.65,
-    "end": 1.31,
-    "say": "yutimu",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.31,
-    "end": 1.96,
-    "say": "yutimu",
-    "whole": true
-   }
-  ],
-  "6": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.69,
-    "say": "damara",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.69,
-    "end": 1.39,
-    "say": "damara",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.39,
-    "end": 2.08,
-    "say": "damara",
-    "whole": true
-   }
-  ],
-  "7": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.77,
-    "say": "asama",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.77,
-    "end": 1.55,
-    "say": "asama",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.55,
-    "end": 2.32,
-    "say": "asama",
-    "whole": true
-   }
-  ],
-  "8": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.17,
-    "say": "haluma",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.17,
-    "end": 0.33,
-    "say": "haluma",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 0.33,
-    "end": 0.5,
-    "say": "haluma",
-    "whole": true
-   }
-  ],
-  "9": [
-   {
-    "letters": [
-     0
-    ],
-    "start": 0.0,
-    "end": 0.63,
-    "say": "atama",
-    "whole": false
-   },
-   {
-    "letters": [
-     1
-    ],
-    "start": 0.63,
-    "end": 1.26,
-    "say": "atama",
-    "whole": false
-   },
-   {
-    "letters": [
-     2
-    ],
-    "start": 1.26,
-    "end": 1.89,
-    "say": "atama",
-    "whole": true
-   }
-  ]
- }
 }

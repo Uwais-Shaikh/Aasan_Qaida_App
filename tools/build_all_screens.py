@@ -59,7 +59,7 @@ def main():
                     if m:
                         sabaq_to_first_screen.setdefault(int(m.group(1)), screen_num)
 
-        groups = build_design.paginate(build_design.fit_parts(p))
+        groups = build_design.page_screens(p)
         total_screens_in_page = len(groups)
         lesson_block = next((b for b in p["blocks"] if b["type"] == "lesson"), None)
         lesson_title = " · ".join(lesson_block["pills"]) if lesson_block else f"Kitab page {p['page']}"
@@ -84,7 +84,47 @@ def main():
             # Build Sidebar HTML
             side_parts = []
             chars = 0
-            for b in p["blocks"]:
+
+            # Determine relevant blocks for this screen
+            screen_secs = []
+            for part in g:
+                sec = part.get("sec")
+                if sec and sec not in screen_secs:
+                    screen_secs.append(sec)
+
+            has_multiple_titles = len([b for b in p["blocks"] if b["type"] in ("title", "lesson")]) > 1
+            if total_screens_in_page > 1 and has_multiple_titles:
+                current_prefix = []
+                sec_to_prefix = {}
+                for b in p["blocks"]:
+                    if b["type"] in ("title", "note", "lesson"):
+                        current_prefix.append(b)
+                    elif b["type"] == "section":
+                        sec_to_prefix[id(b)] = list(current_prefix)
+                        current_prefix = []
+
+                screen_blocks = []
+                for s in screen_secs:
+                    for b in sec_to_prefix.get(id(s), []):
+                        if b not in screen_blocks:
+                            screen_blocks.append(b)
+
+                blocks_to_render = screen_blocks if screen_blocks else [b for b in p["blocks"] if b["type"] in ("title", "note", "lesson")]
+            else:
+                blocks_to_render = [b for b in p["blocks"] if b["type"] in ("title", "note", "lesson")]
+
+            screen_lesson = next((b for b in blocks_to_render if b["type"] == "lesson"), None)
+            if screen_lesson and total_screens_in_page > 1 and len([b for b in p["blocks"] if b["type"] == "lesson"]) > 1:
+                curr_lesson_title = " · ".join(screen_lesson["pills"])
+                full_title = curr_lesson_title
+            else:
+                curr_lesson_title = lesson_title
+                sub_title = f" ({gi + 1}/{total_screens_in_page})" if total_screens_in_page > 1 else ""
+                full_title = f"{lesson_title}{sub_title}"
+
+            curr_modes = sorted(list({m for part in g if part.get("sec") for m in part["sec"].get("tracks", {})}))
+
+            for b in [x for x in blocks_to_render if x["type"] in ("title", "note")]:
                 if b["type"] == "title":
                     side_parts.append(f'<h3>{esc(b["text"])}</h3>')
                     chars += len(b["text"]) + 40
@@ -127,7 +167,7 @@ def main():
                     for bx in part["boxes"]:
                         cells = []
                         for it in bx["items"]:
-                            color = PALETTE[ci % 6]
+                            color = it.get("color") or PALETTE[ci % 6]
                             ci += 1
                             t_esc = esc(it["t"])
                             a_info = it.get("a", {})
@@ -152,13 +192,20 @@ def main():
                     body_html_parts.append(f'<div class="boxes">{"".join(boxes_out)}</div>')
                     continue
 
+                if part["type"] in ("groups", "shapes", "questions"):
+                    if part.get("head"):
+                        body_html_parts.append(f'<div class="sec">{esc(part["sec"]["heading"])}</div>')
+                    body_html_parts.append(build_design.special_part_html(part, ci))
+                    ci += len(part["items"])
+                    continue
+
                 if part.get("head"):
                     h_text = esc(part["sec"]["heading"]) + (" <i>(jaari)</i>" if part.get("cont") else "")
                     body_html_parts.append(f'<div class="sec">{h_text}</div>')
 
                 if part["type"] == "line":
                     it = part["item"]
-                    color = PALETTE[ci % 6]
+                    color = it.get("color") or PALETTE[ci % 6]
                     ci += 1
                     t_esc = esc(it["t"])
                     a_info = it.get("a", {})
@@ -175,24 +222,33 @@ def main():
                 else: # row
                     cells = []
                     for it in part["items"]:
-                        color = PALETTE[ci % 6]
+                        color = it.get("color") or PALETTE[ci % 6]
                         ci += 1
                         t_esc = esc(it["t"])
                         font_size = build_design.item_font(it["t"], part["w"], part["font"])
                         a_info = it.get("a", {})
                         has_a = bool(a_info)
-                        cls = "tile" + ("" if has_a else " mute")
+                        cls = "tile" + ("" if has_a else " mute") + (" labeled" if it.get("label") else "")
                         attrs = [f'class="{cls}"', f'style="background:var(--{color});color:var(--{color}-t)"', 'tabindex="0"', f'data-t="{t_esc}"']
                         for m_name, ref in a_info.items():
                             attrs.append(f'data-audio-{m_name}="{ref[0]}/{ref[1]}"')
                             attrs.append(f'data-track="{ref[0]}"')
                             attrs.append(f'data-idx="{ref[1]}"')
-                        cells.append(f'<div {" ".join(attrs)}><span class="ar" style="font-size:{font_size}px">{t_esc}</span></div>')
+                        cells.append(f'<div {" ".join(attrs)}>{build_design.label_html(it)}'
+                                     f'<span class="ar" style="font-size:{font_size}px">{t_esc}</span></div>')
                         if has_a:
                             screen_items.append({"t": it["t"], "a": a_info})
 
+                    if len(part["items"]) < part["cols"]:
+                        n_items = len(part["items"])
+                        cols = part["cols"]
+                        col_w = f'calc((100% - {cols - 1} * {build_design.GAP}px) / {cols})'
+                        grid_style = f'grid-template-columns:repeat({n_items},{col_w});justify-content:center;min-height:{part["h"] - build_design.GAP}px'
+                    else:
+                        grid_style = f'grid-template-columns:repeat({part["cols"]},1fr);min-height:{part["h"] - build_design.GAP}px'
+
                     body_html_parts.append(
-                        f'<div class="grid" style="grid-template-columns:repeat({part["cols"]},1fr);min-height:{part["h"] - build_design.GAP}px">'
+                        f'<div class="grid" style="{grid_style}">'
                         f'{"".join(cells)}</div>'
                     )
 
@@ -202,8 +258,8 @@ def main():
                 "screenIndex": screen_num,
                 "bookPage": p["page"],
                 "title": full_title,
-                "lesson": lesson_title,
-                "modes": modes_available,
+                "lesson": curr_lesson_title,
+                "modes": curr_modes,
                 "primaryTrack": primary_track,
                 "hasRule": has_rule,
                 "sideHtml": side_html,
@@ -231,7 +287,7 @@ def main():
         })
         card_idx += 1
 
-    for name, pno in [("Mashq 1–2", 8), ("Umoomi Mashq 4", 35), ("Mashq 7", 71), ("Mashq 8", 74)]:
+    for name, pno in build_design.EXTRA_CARDS:
         color = PALETTE[card_idx % 6]
         target_screen = page_to_first_screen.get(pno, 1)
         home_cards.append({

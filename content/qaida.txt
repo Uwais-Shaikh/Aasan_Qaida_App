@@ -122,6 +122,8 @@
 
 @page 7
 @lesson Sabaq 2/3 · Murakkabaat
+@title Murakkabaat
+@note Mile hue huroof ko murakkabaat kehte hain. Alag alag huroof ki shakal pehchaan kar sahi talaffuz ke saath padhein.
 @section Murakkabaat {cols=4 size=l rawan=2-3}
 تف | وهن | حرم | كرم
 كتب | جعل | عسل | نظر
@@ -133,8 +135,13 @@
 فبهت | حطبة | فطبع | باسطون
 @title Hamza ki mukhtalif shaklen
 @note Hamza kabhi apni shakal mein aata hai, kabhi alif ki shakal mein, kabhi waw ki shakal mein aur kabhi ya ki shakal mein.
-@section Hamza {cols=4 size=xl rawan=2-3}
-ء | أ | ؤ | ئ
+@section Hamza ki shaklen {cols=4 size=xl kind=labeled break=1 rawan=2-3}
+# Roman label | harf  (book order, right to left)
+Apni shakl mein | ء
+Alif ki shakl mein | أ
+Waw ki shakl mein | ؤ
+Ya ki shakl mein | ئ
+@section Hamza wale alfaaz {cols=4 size=xl rawan=2-3}
 أذن | سأل | قرأ | يؤمن
 يؤتون | قرئ | سيئ
 
@@ -197,7 +204,7 @@
 عَبَسَ نَظَرَ غَرَقَ عَشَرَ
 حَسَدَ اَمَرَ بَلَغَ صَدَقَ
 جَمَعَ فَعَلَ غَفَرَ
-@section Imtihaan {cols=4 size=l hijje=3-3 rawan=3-4}
+@section Imtihaan {cols=4 size=l}
 حَضَرَ كَتَبَ وَنَفَخَ وَذَكَرَ
 وَقَتَلَ وَدَعَكَ ظَلَمَكَ فَجَمَعَ
 فَخَلَفَ فَوَجَدَ وَمَنَعَ فَحَشَرَ
@@ -226,7 +233,7 @@
 خَشِيَ بَخِلَ سَمِعَ عَهْدِ
 خَسِرَ كَرِهَ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=3-7 rawan=3-8}
+@section Imtihaan {cols=4 size=l}
 بِغَضَبٍ فَطَفِقَ فَصَعِقَ لَنَفِدَ
 لَلَبِثَ وَرِجْلِكَ وَعَمِلَ سَخِطَ
 كَمَثَلِ بِيَدِكَ شَجَرَةٍ غَشِيَ
@@ -257,7 +264,7 @@
 جُرُزَ عُرِضَ سُبُلَ مَثَلُ
 قُضِيَ عُلِمَ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=3-11 rawan=3-12}
+@section Imtihaan {cols=4 size=l}
 وَحَسُنَ عَضُدَكَ وَنُرِىَ فَطُبِعَ
 وَيَرِثُ فَعُلِمَ حُطَمَةِ وَوُضِعَ
 لَنُبِذَ فَبُهِتَ وَنُفِخَ لَقُضِىَ
@@ -288,7 +295,7 @@
 مِهَادُ عِبَادُ طَعَامُ صِيَامُ يَخَافُ
 فَتَابَ غَمَامَ يُحَاسَبُ شَانِئَكَ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=4-3 rawan=4-4}
+@section Imtihaan {cols=4 size=l}
 تَعَالَ جُنَاحُ قَاتَلَ شَارِبَ
 اَرَادَ كَانَتَا عِبَادِنَا رَفَعَهَا
 تَكَادُ رَحِمَنَا اَنَامٍ وَضَعَهَا
@@ -319,7 +326,7 @@
 لَقُوْا قَفُوْا كُلُوْا نُهُوْا
 عَمُوْا لَذُوْا جَمَعُوْا مَجُوْسَ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=4-7 rawan=4-8}
+@section Imtihaan {cols=4 size=l}
 يُوْسُفُ يُوْنُસُ يَقُوْلُ يَقُوْمُ
 تَكُوْنُ ثَمُوْદُ صُدُوْرُ قُرُوْنٍ
 سَمِعُوْا يَصْلُوْنَ يُوْعُوْنَ فَذُوْقُوْا
@@ -352,7 +359,7 @@
 بِرُسُلِيْ فَطَرَنِيْ عَمَلِيْ وَرَزَقَنِيْ
 خَلَقَنِيْ سَتَجِدُنِيْ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=4-11 rawan=4-12}
+@section Imtihaan {cols=4 size=l}
 يُمِيْتُ يَطِيْرُ تُثِيْرُ اُجِيْبُ
 اُنِيْبُ بَنِيْنَ سَبِيْلَ عَزِيْزُ
 يُرِيْدُ شَدِيْدُ طِيْنَ تَمَاثِيْلُ
@@ -371,7 +378,7 @@
 اُوْتُوْا نُوْمُوْا مُوْتُوْا يُوْعُوْنَ
 يَقُوْلُوْنَ يَصُوْمُوْنَ لِيَكُوْنُوْا
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=4-13 rawan=4-14}
+@section Imtihaan {cols=4 size=l}
 لِيَكُوْنُوْا يَقُوْلُوْنَ يَصُوْمُوْنَ تَزِيْدُوْنَنِيْ
 اَبَابِيْلَ بِرَسُوْلِيْ شَيَاطِيْنَ مُنَافِقِيْنَ
 نَسِيْنَا قَوَارِيْرَ مَسَاكِيْنَ مَوَاقِيْتُ
@@ -399,7 +406,7 @@
 اٰمَنُوْا اٰتٰكَ يَدَهٗ رَاٰهُ
 اِلٰهَ مَسٰجِدَ صَلٰوةُ طَغٰى
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=5-3 rawan=5-4}
+@section Imtihaan {cols=4 size=l}
 صٰلِحٰتِ تَلٰهَا كُتُبُ اٰيٰتِنَا
 يُنَارُ بَنٰهَا ثَمٰنِيَةَ يُضْعِفُ
 قٰدِرِيْنَ سٰلِمُوْنَ رَاٰهَا هٰهُنَا
@@ -428,7 +435,7 @@
 طَعَامِهٖ جُنُوْદِهٖ فِيْهِ بِكَلِمَاتِهٖ
 بِاٰيَاتِهٖ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=5-7 rawan=5-8}
+@section Imtihaan {cols=4 size=l}
 صَاحِبَتِهٖ شِمَالِهٖ سَبِيْلِهٖ نِعَاجِهٖ
 مِيْثَاقِهٖ بَصَرِهٖ سُوْقِهٖ ظُهُوْرِهٖ
 شِيْعَتِهٖ بِجَانِبِهٖ عَمَلِهٖ
@@ -455,7 +462,7 @@
 وَرِثَهٗ جَعَلَهٗ جُنُوْدُهٗ كِتَابَهٗ
 مَالَهٗ اَمَتَهٗ مَعَهٗ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=5-11 rawan=5-12}
+@section Imtihaan {cols=4 size=l}
 يُحَاوِرُهٗ تَنَالُهٗ خَتْمُهٗ سَنَسِمُهٗ
 مِزَاجُهٗ جَاوَزَهٗ وَلَدُهٗ تَدْرَكَهٗ
 فَيُضَاعِفَهٗ رَسُوْلُهٗ فَأَقَامَهٗ نَادِيَهٗ
@@ -483,7 +490,7 @@
 مَشَوْا عَصَوْا شَرَوْهُ يُقَوْمِ
 كَوْثَرَ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=6-3 rawan=6-4}
+@section Imtihaan {cols=4 size=l}
 دَعَوْتُ نَجَوْتَ عَصَوْنِيْ قَوْمَكَ
 يَرَوْنَ مَوْءٗدَةُ نَوْمَ اَتَوْا
 رَعَوْهَا فَوْقَهَا تَوَاصَوْا رَاَوْكَ
@@ -510,7 +517,7 @@
 ضَيْفٍ غَيْبَ بَيْنَ اَرَئَيْتَ
 بَكَيْنَ شَفَتَيْنِ عَيْنَيْنِ اَبَوَيْهِ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=6-7 rawan=6-8}
+@section Imtihaan {cols=4 size=l}
 مَيْسَرَ فَهَدَيْنَا مَلَكَيْنِ اَوْحَيْنَا
 اِلٰهَيْنِ رَجُلَيْنِ خُيِّرَتِ سُلَيْمٰنَ
 بِاَيْدِيْ لَدَيْنَا سَقَيْتَ قَضَيْتُ
@@ -554,7 +561,7 @@
 حَسَدًا نَكِدًا عِجَبًا فَرَشًا حَسَنَةً
 قِرَدَةً مُتَشَابِهًا جَسَدًا
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=7-3 rawan=7-4}
+@section Imtihaan {cols=4 size=l}
 مَرَحًا حِجَابًا نُفُوْرًا سَبِيْلًا
 عِظَامًا حِجَارَةً زَبُوْرًا خَلِيْلًا
 مَوْعِدًا مِهٰدًا مَـَٔابًا كَفُوْرًا
@@ -583,7 +590,7 @@
 نَخِرٍ فُرُشٍ ذُكُرٍ نُصُبٍ
 ثَمَرَةٍ بِغَضَبٍ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=7-7 rawan=7-8}
+@section Imtihaan {cols=4 size=l}
 حِسَابٍ صِرَاطٍ غَاسِقٍ ثَمَرٰتٍ
 جُوْعٍ خَوْفٍ ظِلَلٍ عِيْشَةٍ
 كَشَجَرَةٍ خَبِيْثَةٍ حَاسِدٍ بَحِيْرَةٍ
@@ -617,7 +624,7 @@
 مَطَرٌ نَفَرٌ نَفْخٌ عَرَضٌ
 غُرَفٌ مَثَلٌ لُبَدٌ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=7-11 rawan=7-12}
+@section Imtihaan {cols=4 size=l}
 غَفُوْرٌ شَهِيْدٌ حَافِظٌ لَقَادِرٌ
 طَعَامٌ اٰلِهَةٌ حَامِيَةٌ سَلٰمٌ
 اُنَاسٌ مُبَارَكٌ وَازِرَةٌ هَاوِيَةٌ
@@ -712,7 +719,7 @@
 لِكُلٍّ لِحُبِّ فَصَبَّ تَتَنَزَّلُ تُحَدِّثُ
 وَدَّعَكَ وَنَعَّمَهُ يَسَّرَهُ عِلِّيِّيْنَ
 @title Imtihaan
-@section Imtihaan {cols=4 size=l hijje=10-3 rawan=10-4}
+@section Imtihaan {cols=4 size=l}
 لَيَمَسَّنَّ ذُرِّيَّةً زَيَّنَّهَا مَكَّنَّا
 قُدَّتْ غَرَّتْ صَكَّتْ حُدِّثُ
 سُهِّلَ اِيَّاكَ نُفِّثَتِ سِجِّيْلٍ
@@ -816,6 +823,7 @@
 عَامِلَةٌ نَّاصِبَةٌ | مِنْ مَّسَدٍ
 وَيْلٌ يَّوْمَئِذٍ | مِنْ مَّطَرٍ
 حَبًّا وَّنَبَاتًا | لَنْ يَّقْدِرَ
+@section Mashq {cols=2 size=l}
 فَمَنْ نَّكَثَ | بَرْدًا وَّلَا شَرَابًا
 مِنْ وَّرَائِهِمْ | فَلَنْ نَّزِيْدَكُمْ
 
@@ -828,8 +836,9 @@
 اَشْتَاتًا لِّيُرَوْا | لَعِبْرَةً لِّمَنْ
 يَكُنْ لَّهٗ | وَيْلٌ لِّكُلِّ
 لَئِنْ لَّمْ | مَتَاعًا لَّكُمْ
-هُمَزَةٍ لُّمَزَةٍ | كُلٌّ لَّهٗ
-مِنْ لَّدُنْهُ | مِنْ لَّبَنٍ
+هُمَزَةٍ لُّمَزَةٍ |
+@section Mashq {cols=3 size=l}
+كُلٌّ لَّهٗ | مِنْ لَّدُنْهُ | مِنْ لَّبَنٍ
 
 @page 58
 @lesson Sabaq 14/1 Hijje | Sabaq 14/2 Rawaan
@@ -955,12 +964,15 @@
 @page 67
 @lesson Sabaq 20/1 Rawaan
 @title Lafz-e-Allah ke Laam ke Qaide
-@note Lafz-e-Allah (اللہ) ke laam (ل) se pehle zabar ya pesh ho to lafz-e-Allah ka laam pur hoga. Zer ho to bareek hoga. Iske ilaawah ke tamaam laam bareek honge.
-@section Lafz-e-Allah Misaalen {cols=3 size=l rawan=20-1}
-قَالَ اللّٰهُ | زَيَّنَ اللّٰهُ | سَمِعَ اللّٰهُ
+@note Lafz-e-Allah (اللّٰه) ke laam (ل) se pehle zabar ya pesh ho to lafz-e-Allah ka laam pur (moti awaaz se) hoga.
+@note Lafz-e-Allah ke laam se pehle zer ho to lafz-e-Allah ka laam baareek hoga.
+@note Iske ilaawah tamaam laam baareek honge.
+@section 1. Laam pur — Allah se pehle zabar ya pesh {cols=3 size=l color=sun rawan=20-1}
+قَالَ اللّٰهُ | زِيْنَةَ اللّٰهِ | سَمِعَ اللّٰهُ
 رَسُوْلُ اللّٰهِ | يُرِيْدُ اللّٰهُ | فَاعْبُدُوا اللّٰهَ
+@section 2. Laam baareek — Allah se pehle zer {cols=3 size=l color=sky rawan=20-1}
 بِسْمِ اللّٰهِ | اَلْحَمْدُ لِلّٰهِ | قُلِ اللّٰهُ
-@section Lafz-e-Allah Ayaat {kind=lines size=l rawan=20-1}
+@section 3. Aayaat mein mashq {kind=lines size=l rawan=20-1}
 ذٰلِكَ مِنْ اٰيَاتِ اللّٰهِ
 اَنْ تَقُوْلُوْا عَلَى اللّٰهِ مَا لَا تَعْلَمُوْنَ
 قَالُوْۤا اِنَّ اللّٰهَ حَرَّمَهُمَا عَلَى الْكَافِرِيْنَ
@@ -1074,3 +1086,28 @@
 اِنَّ لِلْمُتَّقِيْنَ حُسْنَ مَاٰبٍ | فَاصْبِرْ اِنَّ وَعْدَ اللّٰهِ حَقٌّ
 اِنَّ هٰذَا لَشَيْءٌ عُجَابٌ | يَوْمَئِذٍ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ
 وَاسْجُدُوْا لِلّٰهِ الَّذِيْ خَلَقَهُنَّ |
+
+@page 75
+@lesson Aakhri Imtihaan
+@title Aakhri Imtihaan (Marks 40)
+@section Sawaalaat {kind=questions}
+Khadi zer wale harf par aayat karne ka tareeqa?
+Raa ke baareek hone ki kitni shaklen hain?
+Noon saakin aur tanween ke kul kitne qaaide hain?
+Hamzah saakinah ko kaise padha jaata hai?
+Huroof-e-Shamsi aur Huroof-e-Qamari mein kya farq hai?
+Gol taa (ة) wale harf par aayat karne ka tareeqa?
+Qalqala ke huroof kitne hain?
+Huroof-e-Maddah ko kitne alif ke baraabar kheench kar padhenge?
+Allah ka laam kab pur aur kab baareek hoga?
+Meem saakin ke kitne qaaide hain?
+Noon mushaddad aur meem mushaddad mein kya hoga?
+Madd ke kitne qaaide hain?
+Zer, zabar, pesh wale harf par aayat kaise karen?
+Tanween wale harf par aayat karne ka tareeqa bataaen?
+Khade zabar wale harf par aayat kaise karen?
+Madd-e-Muttasil, Madd-e-Munfasil aur Madd-e-Laazim kise kehte hain?
+Huroof-e-Leen kitne hain aur unko kaise padhenge?
+Waao maddah aur waao-e-leen, ya maddah aur ya-e-leen ke darmiyaan kya farq hai?
+Huroof-e-Maddah aur Harakaat-e-Maddah mein kya farq hai?
+Tashdeed wala harf kitni baar padha jaayega?
