@@ -167,9 +167,9 @@
       // Wire up Qayda Sunein button
       var btnRule = sideNotesContainer.querySelector('#btnPlayRule');
       if (btnRule) {
+        var ruleTrack = btnRule.getAttribute('data-track') || screenData.primaryTrack;
         btnRule.onclick = function(e) {
           e.stopPropagation();
-          var ruleTrack = getModeRuleTrack(screenData, currentMode) || btnRule.getAttribute('data-track');
           if (QaidaPlayer.isRulePlaying()) {
             QaidaPlayer.stop();
           } else {

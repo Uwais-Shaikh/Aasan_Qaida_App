@@ -45,7 +45,13 @@
     return !!rules[key];
   }
 
-  function playRule(key, onEndedCallback) {
+  function hasIntro(key) {
+    if (!key) return false;
+    var intros = window.QAIDA_INTROS || {};
+    return !!intros[key];
+  }
+
+  function playRule(key, onEndedCallback, fileName, promptLabel) {
     if (!key) return;
     var keepPagePlaying = isPagePlaying;
     stop();
@@ -71,10 +77,10 @@
       bigW.innerHTML = '<span class="ar" style="font-size:36px;color:#993C1D">قاعدہ / ہدایت</span>';
     }
     if (nowSay) {
-      nowSay.textContent = 'Qayda sun rahe hain...';
+      nowSay.textContent = promptLabel || 'Qayda sun rahe hain...';
     }
 
-    audio.src = getAudioBase() + key + '/rule.mp3';
+    audio.src = getAudioBase() + key + '/' + (fileName || 'rule.mp3');
     setSpeed(SPEEDS[speedIndex]);
 
     audio.onended = function() {
@@ -422,11 +428,20 @@
       });
     }
 
-    if (ruleKey && hasRule(ruleKey)) {
+    if (ruleKey && hasIntro(ruleKey)) {
       playRule(ruleKey, function() {
         if (!isPagePlaying) return;
         pageDelayTimer = setTimeout(nextItem, 600);
-      });
+      }, 'intro.mp3', mode === 'hijje' ? 'Hijje shuru ho rahe hain...' : 'Rawaan shuru ho raha hai...');
+      notifyState();
+      return;
+    }
+
+    if (mode === 'rawan' && ruleKey && hasRule(ruleKey)) {
+      playRule(ruleKey, function() {
+        if (!isPagePlaying) return;
+        pageDelayTimer = setTimeout(nextItem, 600);
+      }, 'rule.mp3', 'Rawaan shuru ho raha hai...');
       notifyState();
       return;
     }

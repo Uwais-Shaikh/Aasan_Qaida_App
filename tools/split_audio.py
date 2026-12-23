@@ -197,7 +197,9 @@ def process_track(key, rec_path, tracks, force_auto=False):
 
     parts_per_item = saved_data.get("parts", {})
     rule = saved_data.get("rule", None)
+    intro = saved_data.get("intro", None)
     has_rule = bool(rule and len(rule) == 2 and rule[1] > rule[0])
+    has_intro = bool(intro and len(intro) == 2 and intro[1] > intro[0])
     n = min(len(segs), len(items))
 
     for i in range(n):
@@ -217,6 +219,8 @@ def process_track(key, rec_path, tracks, force_auto=False):
         "segments": segs,
         "parts": parts_per_item
     }
+    if intro is not None:
+        out_json["intro"] = intro
     tfile.write_text(json.dumps(out_json, ensure_ascii=False, indent=1), encoding="utf-8")
 
     out = OUT_AUDIO / key
@@ -224,6 +228,8 @@ def process_track(key, rec_path, tracks, force_auto=False):
 
     if has_rule:
         cut_clip(rec_path, max(0, rule[0] - PAD), min(duration, rule[1] + PAD), out / "rule.mp3")
+    if has_intro:
+        cut_clip(rec_path, max(0, intro[0] - PAD), min(duration, intro[1] + PAD), out / "intro.mp3")
 
     for i in range(n):
         s, e = segs[i]
@@ -232,6 +238,8 @@ def process_track(key, rec_path, tracks, force_auto=False):
     valid_names = {f"{i}.mp3" for i in range(n)}
     if has_rule:
         valid_names.add("rule.mp3")
+    if has_intro:
+        valid_names.add("intro.mp3")
     for extra in out.glob("*.mp3"):
         if extra.name not in valid_names:
             try:
@@ -252,14 +260,16 @@ def process_track(key, rec_path, tracks, force_auto=False):
         "peakRate": 1 / (HOP * step)
     }
     rule_msg = " [has rule]" if has_rule else ""
-    print(f"{key}: {n}/{len(items)} clips{rule_msg} ({source} timings, {duration}s)")
-    return n, parts_per_item, marker_info, has_rule
+    intro_msg = " [has intro]" if has_intro else ""
+    print(f"{key}: {n}/{len(items)} clips{rule_msg}{intro_msg} ({source} timings, {duration}s)")
+    return n, parts_per_item, marker_info, has_rule, has_intro
 
 
 def load_existing_data():
     """Load existing data files if present so single-track update doesn't erase other tracks."""
     counts = {}
     rules = {}
+    intros = {}
     timings = {}
     marker = {}
 
@@ -269,10 +279,13 @@ def load_existing_data():
             raw = audio_file.read_text(encoding="utf-8").strip()
             m_c = re.search(r"window\.QAIDA_AUDIO\s*=\s*(\{.*?\});", raw, re.DOTALL)
             m_r = re.search(r"window\.QAIDA_RULES\s*=\s*(\{.*?\});", raw, re.DOTALL)
+            m_i = re.search(r"window\.QAIDA_INTROS\s*=\s*(\{.*?\});", raw, re.DOTALL)
             if m_c:
                 counts = json.loads(m_c.group(1))
             if m_r:
                 rules = json.loads(m_r.group(1))
+            if m_i:
+                intros = json.loads(m_i.group(1))
         except Exception:
             pass
 
@@ -294,13 +307,14 @@ def load_existing_data():
         except Exception:
             pass
 
-    return counts, rules, timings, marker
+    return counts, rules, intros, timings, marker
 
 
-def save_data(counts, rules, timings, marker):
+def save_data(counts, rules, intros, timings, marker):
     (ROOT / "web" / "data" / "audio.js").write_text(
         "window.QAIDA_AUDIO = " + json.dumps(counts) + ";\n" +
-        "window.QAIDA_RULES = " + json.dumps(rules) + ";\n", encoding="utf-8")
+        "window.QAIDA_RULES = " + json.dumps(rules) + ";\n" +
+        "window.QAIDA_INTROS = " + json.dumps(intros) + ";\n", encoding="utf-8")
     (ROOT / "web" / "data" / "timings.js").write_text(
         "window.QAIDA_TIMINGS = " + json.dumps(timings, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8")
@@ -330,33 +344,35 @@ def main():
             print(f"ERROR: Recording for track {single_track} not found in recordings/")
             sys.exit(1)
 
-        counts, rules, timings, marker = load_existing_data()
-        n, parts, marker_info, has_rule = process_track(single_track, rec_path, tracks, force_auto=(single_track in force_auto))
+        counts, rules, intros, timings, marker = load_existing_data()
+        n, parts, marker_info, has_rule, has_intro = process_track(single_track, rec_path, tracks, force_auto=(single_track in force_auto))
         if n is not None:
             counts[single_track] = n
             rules[single_track] = has_rule
+            intros[single_track] = has_intro
             timings[single_track] = parts
             marker[single_track] = marker_info
-            save_data(counts, rules, timings, marker)
+            save_data(counts, rules, intros, timings, marker)
             print(f"Track {single_track} successfully updated in all data files and sliced.")
         return
 
     # Full batch processing
-    counts, rules, marker = {}, {}, {}
+    counts, rules, intros, marker = {}, {}, {}, {}
     all_timings_data = {}
 
     for rec in sorted(REC.glob("*.mp3")):
         key = key_of(rec)
         if not key or key not in tracks:
             continue
-        n, parts, marker_info, has_rule = process_track(key, rec, tracks, force_auto=(key in force_auto))
+        n, parts, marker_info, has_rule, has_intro = process_track(key, rec, tracks, force_auto=(key in force_auto))
         if n is not None:
             counts[key] = n
             rules[key] = has_rule
+            intros[key] = has_intro
             all_timings_data[key] = parts
             marker[key] = marker_info
 
-    save_data(counts, rules, all_timings_data, marker)
+    save_data(counts, rules, intros, all_timings_data, marker)
     print("Generated web/data/audio.js, web/data/timings.js, and tools/marker_data.js successfully.")
 
 
