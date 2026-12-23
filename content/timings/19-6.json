@@ -3,12 +3,12 @@
  "auto": false,
  "rule": [
   0.81,
-  8.86
+  8.44
  ],
  "segments": [
   [
-   9.75,
-   14.78
+   9.74,
+   14.79
   ],
   [
    16.15,
@@ -16,23 +16,23 @@
   ],
   [
    21.7,
-   26.09
+   26.1
   ],
   [
    27.22,
-   32.18
+   32.19
   ],
   [
    33.08,
-   37.98
+   37.99
   ],
   [
    39.0,
-   44.24
+   44.25
   ],
   [
    45.14,
-   49.66
+   49.7
   ],
   [
    50.89,
@@ -64,7 +64,7 @@
      2
     ],
     "start": 2.52,
-    "end": 3.77,
+    "end": 3.79,
     "say": "khasatan",
     "whole": false
    },
@@ -72,8 +72,8 @@
     "letters": [
      3
     ],
-    "start": 3.77,
-    "end": 5.03,
+    "start": 3.79,
+    "end": 5.05,
     "say": "khasatan",
     "whole": true
    }
@@ -131,7 +131,7 @@
      1
     ],
     "start": 1.1,
-    "end": 2.19,
+    "end": 2.2,
     "say": "muzarin",
     "whole": false
    },
@@ -139,8 +139,8 @@
     "letters": [
      2
     ],
-    "start": 2.19,
-    "end": 3.29,
+    "start": 2.2,
+    "end": 3.3,
     "say": "muzarin",
     "whole": false
    },
@@ -148,8 +148,8 @@
     "letters": [
      3
     ],
-    "start": 3.29,
-    "end": 4.39,
+    "start": 3.3,
+    "end": 4.4,
     "say": "muzarin",
     "whole": true
    }
@@ -169,7 +169,7 @@
      1
     ],
     "start": 0.83,
-    "end": 1.65,
+    "end": 1.66,
     "say": "alhaqatu",
     "whole": false
    },
@@ -177,7 +177,7 @@
     "letters": [
      2
     ],
-    "start": 1.65,
+    "start": 1.66,
     "end": 2.48,
     "say": "alhaqatu",
     "whole": false
@@ -196,7 +196,7 @@
      4
     ],
     "start": 3.31,
-    "end": 4.13,
+    "end": 4.14,
     "say": "alhaqatu",
     "whole": false
    },
@@ -204,8 +204,8 @@
     "letters": [
      5
     ],
-    "start": 4.13,
-    "end": 4.96,
+    "start": 4.14,
+    "end": 4.97,
     "say": "alhaqatu",
     "whole": true
    }
@@ -234,7 +234,7 @@
      2
     ],
     "start": 1.96,
-    "end": 2.94,
+    "end": 2.95,
     "say": "laraduka",
     "whole": false
    },
@@ -242,8 +242,8 @@
     "letters": [
      3
     ],
-    "start": 2.94,
-    "end": 3.92,
+    "start": 2.95,
+    "end": 3.93,
     "say": "laraduka",
     "whole": false
    },
@@ -251,8 +251,8 @@
     "letters": [
      4
     ],
-    "start": 3.92,
-    "end": 4.9,
+    "start": 3.93,
+    "end": 4.91,
     "say": "laraduka",
     "whole": true
    }
@@ -263,7 +263,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.87,
+    "end": 0.88,
     "say": "yatamasa",
     "whole": false
    },
@@ -271,7 +271,7 @@
     "letters": [
      1
     ],
-    "start": 0.87,
+    "start": 0.88,
     "end": 1.75,
     "say": "yatamasa",
     "whole": false
@@ -290,7 +290,7 @@
      3
     ],
     "start": 2.62,
-    "end": 3.49,
+    "end": 3.5,
     "say": "yatamasa",
     "whole": false
    },
@@ -298,8 +298,8 @@
     "letters": [
      4
     ],
-    "start": 3.49,
-    "end": 4.37,
+    "start": 3.5,
+    "end": 4.38,
     "say": "yatamasa",
     "whole": false
    },
@@ -307,8 +307,8 @@
     "letters": [
      5
     ],
-    "start": 4.37,
-    "end": 5.24,
+    "start": 4.38,
+    "end": 5.25,
     "say": "yatamasa",
     "whole": true
    }
@@ -319,7 +319,7 @@
      0
     ],
     "start": 0.0,
-    "end": 0.9,
+    "end": 0.91,
     "say": "zaluwna",
     "whole": false
    },
@@ -327,8 +327,8 @@
     "letters": [
      1
     ],
-    "start": 0.9,
-    "end": 1.81,
+    "start": 0.91,
+    "end": 1.82,
     "say": "zaluwna",
     "whole": false
    },
@@ -336,8 +336,8 @@
     "letters": [
      2
     ],
-    "start": 1.81,
-    "end": 2.71,
+    "start": 1.82,
+    "end": 2.74,
     "say": "zaluwna",
     "whole": false
    },
@@ -345,8 +345,8 @@
     "letters": [
      3
     ],
-    "start": 2.71,
-    "end": 3.62,
+    "start": 2.74,
+    "end": 3.65,
     "say": "zaluwna",
     "whole": false
    },
@@ -354,8 +354,8 @@
     "letters": [
      4
     ],
-    "start": 3.62,
-    "end": 4.52,
+    "start": 3.65,
+    "end": 4.56,
     "say": "zaluwna",
     "whole": true
    }

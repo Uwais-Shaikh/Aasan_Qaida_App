@@ -2,41 +2,41 @@
  "key": "19-5",
  "auto": false,
  "rule": [
-  0.81,
-  62.77
+  0.66,
+  57.24
  ],
  "segments": [
   [
-   63.43,
-   158.67
+   58.71,
+   94.16
+  ],
+  [
+   95.42,
+   117.5
+  ],
+  [
+   118.23,
+   158.82
   ],
   [
    160.93,
-   177.44
-  ],
-  [
-   179.29,
-   188.42
+   188.45
   ],
   [
    190.54,
-   208.01
+   236.91
   ],
   [
-   211.57,
-   285.09
+   238.67,
+   270.17
   ],
   [
-   287.82,
+   271.67,
    314.9
   ],
   [
    317.16,
-   321.56
-  ],
-  [
-   324.28,
-   370.49
+   366.88
   ]
  ],
  "parts": {
@@ -46,35 +46,43 @@
      0
     ],
     "start": 0.0,
-    "end": 23.81,
-    "say": "khasatan",
-    "whole": false
+    "end": 6.38,
+    "say": "khaa zabar kha"
    },
    {
     "letters": [
      1
     ],
-    "start": 23.81,
-    "end": 47.62,
-    "say": "khasatan",
-    "whole": false
+    "start": 6.38,
+    "end": 12.76,
+    "say": "alif madd"
    },
    {
     "letters": [
      2
     ],
-    "start": 47.62,
-    "end": 71.43,
-    "say": "khasatan",
-    "whole": false
+    "start": 12.76,
+    "end": 19.14,
+    "say": "suaad zabar tashdeed sa"
    },
    {
     "letters": [
      3
     ],
-    "start": 71.43,
-    "end": 95.24,
-    "say": "khasatan",
+    "start": 19.14,
+    "end": 25.52,
+    "say": "te do zabar tan"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "start": 25.52,
+    "end": 35.45,
+    "say": "= khasatan",
     "whole": true
    }
   ],
@@ -84,35 +92,43 @@
      0
     ],
     "start": 0.0,
-    "end": 4.13,
-    "say": "kafatan",
-    "whole": false
+    "end": 3.97,
+    "say": "kaaf zabar ka"
    },
    {
     "letters": [
      1
     ],
-    "start": 4.13,
-    "end": 8.26,
-    "say": "kafatan",
-    "whole": false
+    "start": 3.97,
+    "end": 7.95,
+    "say": "alif madd"
    },
    {
     "letters": [
      2
     ],
-    "start": 8.26,
-    "end": 12.38,
-    "say": "kafatan",
-    "whole": false
+    "start": 7.95,
+    "end": 11.92,
+    "say": "fe zabar tashdeed fa"
    },
    {
     "letters": [
      3
     ],
-    "start": 12.38,
-    "end": 16.51,
-    "say": "kafatan",
+    "start": 11.92,
+    "end": 15.9,
+    "say": "te do zabar tan"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "start": 15.9,
+    "end": 22.08,
+    "say": "= kafatan",
     "whole": true
    }
   ],
@@ -122,35 +138,43 @@
      0
     ],
     "start": 0.0,
-    "end": 2.28,
-    "say": "muzarin",
-    "whole": false
+    "end": 7.31,
+    "say": "meem pesh mu"
    },
    {
     "letters": [
      1
     ],
-    "start": 2.28,
-    "end": 4.57,
-    "say": "muzarin",
-    "whole": false
+    "start": 7.31,
+    "end": 14.61,
+    "say": "zuaad zabar za"
    },
    {
     "letters": [
      2
     ],
-    "start": 4.57,
-    "end": 6.85,
-    "say": "muzarin",
-    "whole": false
+    "start": 14.61,
+    "end": 21.92,
+    "say": "alif madd"
    },
    {
     "letters": [
      3
     ],
-    "start": 6.85,
-    "end": 9.13,
-    "say": "muzarin",
+    "start": 21.92,
+    "end": 29.22,
+    "say": "re do zer tashdeed rin"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "start": 29.22,
+    "end": 40.59,
+    "say": "= muzarin",
     "whole": true
    }
   ],
@@ -160,53 +184,61 @@
      0
     ],
     "start": 0.0,
-    "end": 2.91,
-    "say": "alhaqatu",
-    "whole": false
+    "end": 3.3,
+    "say": "alif zabar a"
    },
    {
     "letters": [
      1
     ],
-    "start": 2.91,
-    "end": 5.82,
-    "say": "alhaqatu",
-    "whole": false
+    "start": 3.3,
+    "end": 6.6,
+    "say": "laam jazm"
    },
    {
     "letters": [
      2
     ],
-    "start": 5.82,
-    "end": 8.73,
-    "say": "alhaqatu",
-    "whole": false
+    "start": 6.6,
+    "end": 9.91,
+    "say": "haa zabar ha"
    },
    {
     "letters": [
      3
     ],
-    "start": 8.73,
-    "end": 11.65,
-    "say": "alhaqatu",
-    "whole": false
+    "start": 9.91,
+    "end": 13.21,
+    "say": "alif madd"
    },
    {
     "letters": [
      4
     ],
-    "start": 11.65,
-    "end": 14.56,
-    "say": "alhaqatu",
-    "whole": false
+    "start": 13.21,
+    "end": 16.51,
+    "say": "qaaf zabar tashdeed qa"
    },
    {
     "letters": [
      5
     ],
-    "start": 14.56,
-    "end": 17.47,
-    "say": "alhaqatu",
+    "start": 16.51,
+    "end": 19.81,
+    "say": "te pesh tu"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "start": 19.81,
+    "end": 27.52,
+    "say": "= alhaqatu",
     "whole": true
    }
   ],
@@ -216,44 +248,52 @@
      0
     ],
     "start": 0.0,
-    "end": 14.7,
-    "say": "laraduka",
-    "whole": false
+    "end": 6.68,
+    "say": "laam zabar la"
    },
    {
     "letters": [
      1
     ],
-    "start": 14.7,
-    "end": 29.41,
-    "say": "laraduka",
-    "whole": false
+    "start": 6.68,
+    "end": 13.35,
+    "say": "re zabar ra"
    },
    {
     "letters": [
      2
     ],
-    "start": 29.41,
-    "end": 44.11,
-    "say": "laraduka",
-    "whole": false
+    "start": 13.35,
+    "end": 20.03,
+    "say": "alif madd"
    },
    {
     "letters": [
      3
     ],
-    "start": 44.11,
-    "end": 58.82,
-    "say": "laraduka",
-    "whole": false
+    "start": 20.03,
+    "end": 26.71,
+    "say": "daal pesh tashdeed du"
    },
    {
     "letters": [
      4
     ],
-    "start": 58.82,
-    "end": 73.52,
-    "say": "laraduka",
+    "start": 26.71,
+    "end": 33.39,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 33.39,
+    "end": 46.37,
+    "say": "= laraduka",
     "whole": true
    }
   ],
@@ -263,53 +303,61 @@
      0
     ],
     "start": 0.0,
-    "end": 4.51,
-    "say": "yatamasa",
-    "whole": false
+    "end": 3.78,
+    "say": "ye zabar ya"
    },
    {
     "letters": [
      1
     ],
-    "start": 4.51,
-    "end": 9.03,
-    "say": "yatamasa",
-    "whole": false
+    "start": 3.78,
+    "end": 7.56,
+    "say": "te zabar ta"
    },
    {
     "letters": [
      2
     ],
-    "start": 9.03,
-    "end": 13.54,
-    "say": "yatamasa",
-    "whole": false
+    "start": 7.56,
+    "end": 11.34,
+    "say": "meem zabar ma"
    },
    {
     "letters": [
      3
     ],
-    "start": 13.54,
-    "end": 18.05,
-    "say": "yatamasa",
-    "whole": false
+    "start": 11.34,
+    "end": 15.12,
+    "say": "alif madd"
    },
    {
     "letters": [
      4
     ],
-    "start": 18.05,
-    "end": 22.57,
-    "say": "yatamasa",
-    "whole": false
+    "start": 15.12,
+    "end": 18.9,
+    "say": "seen zabar tashdeed sa"
    },
    {
     "letters": [
      5
     ],
-    "start": 22.57,
-    "end": 27.08,
-    "say": "yatamasa",
+    "start": 18.9,
+    "end": 22.68,
+    "say": "alif"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "start": 22.68,
+    "end": 31.5,
+    "say": "= yatamasa",
     "whole": true
    }
   ],
@@ -319,44 +367,52 @@
      0
     ],
     "start": 0.0,
-    "end": 0.88,
-    "say": "zaluwna",
-    "whole": false
+    "end": 6.23,
+    "say": "zuaad zabar za"
    },
    {
     "letters": [
      1
     ],
-    "start": 0.88,
-    "end": 1.76,
-    "say": "zaluwna",
-    "whole": false
+    "start": 6.23,
+    "end": 12.45,
+    "say": "alif madd"
    },
    {
     "letters": [
      2
     ],
-    "start": 1.76,
-    "end": 2.64,
-    "say": "zaluwna",
-    "whole": false
+    "start": 12.45,
+    "end": 18.68,
+    "say": "laam pesh tashdeed lu"
    },
    {
     "letters": [
      3
     ],
-    "start": 2.64,
-    "end": 3.52,
-    "say": "zaluwna",
-    "whole": false
+    "start": 18.68,
+    "end": 24.9,
+    "say": "waao jazm"
    },
    {
     "letters": [
      4
     ],
-    "start": 3.52,
-    "end": 4.4,
-    "say": "zaluwna",
+    "start": 24.9,
+    "end": 31.13,
+    "say": "noon zabar na"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 31.13,
+    "end": 43.23,
+    "say": "= zaluwna",
     "whole": true
    }
   ],
@@ -366,44 +422,52 @@
      0
     ],
     "start": 0.0,
-    "end": 9.24,
-    "say": "hajuwka",
-    "whole": false
+    "end": 7.16,
+    "say": "haa zabar ha"
    },
    {
     "letters": [
      1
     ],
-    "start": 9.24,
-    "end": 18.48,
-    "say": "hajuwka",
-    "whole": false
+    "start": 7.16,
+    "end": 14.32,
+    "say": "alif madd"
    },
    {
     "letters": [
      2
     ],
-    "start": 18.48,
-    "end": 27.73,
-    "say": "hajuwka",
-    "whole": false
+    "start": 14.32,
+    "end": 21.48,
+    "say": "jeem pesh tashdeed ju"
    },
    {
     "letters": [
      3
     ],
-    "start": 27.73,
-    "end": 36.97,
-    "say": "hajuwka",
-    "whole": false
+    "start": 21.48,
+    "end": 28.64,
+    "say": "waao jazm"
    },
    {
     "letters": [
      4
     ],
-    "start": 36.97,
-    "end": 46.21,
-    "say": "hajuwka",
+    "start": 28.64,
+    "end": 35.8,
+    "say": "kaaf zabar ka"
+   },
+   {
+    "letters": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 35.8,
+    "end": 49.72,
+    "say": "= hajuwka",
     "whole": true
    }
   ]
