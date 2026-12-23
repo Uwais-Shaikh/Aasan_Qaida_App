@@ -609,13 +609,15 @@ html, body {
 }
 
 .tile.play:before {
-  content: "♫";
+  content: "";
   position: absolute;
-  top: 6px;
+  top: 8px;
   left: 12px;
-  font-size: 24px;
-  color: var(--coral);
-  direction: ltr;
+  width: 24px;
+  height: 24px;
+  background-color: var(--coral);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='11 5 6 9 2 9 2 15 6 15 11 19 11 5' fill='black'/%3E%3Cpath d='M15.54 8.46a5 5 0 0 1 0 7.07'/%3E%3Cpath d='M19.07 4.93a10 10 0 0 1 0 14.14'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='11 5 6 9 2 9 2 15 6 15 11 19 11 5' fill='black'/%3E%3Cpath d='M15.54 8.46a5 5 0 0 1 0 7.07'/%3E%3Cpath d='M19.07 4.93a10 10 0 0 1 0 14.14'/%3E%3C/svg%3E") no-repeat center / contain;
 }
 
 /* Per-letter highlight inside Arabic text */
@@ -695,12 +697,15 @@ html, body {
 }
 
 .line.play:before {
-  content: "♫";
+  content: "";
   position: absolute;
-  top: 6px;
+  top: 8px;
   left: 14px;
-  font-size: 22px;
-  color: var(--coral);
+  width: 22px;
+  height: 22px;
+  background-color: var(--coral);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='11 5 6 9 2 9 2 15 6 15 11 19 11 5' fill='black'/%3E%3Cpath d='M15.54 8.46a5 5 0 0 1 0 7.07'/%3E%3Cpath d='M19.07 4.93a10 10 0 0 1 0 14.14'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='11 5 6 9 2 9 2 15 6 15 11 19 11 5' fill='black'/%3E%3Cpath d='M15.54 8.46a5 5 0 0 1 0 7.07'/%3E%3Cpath d='M19.07 4.93a10 10 0 0 1 0 14.14'/%3E%3C/svg%3E") no-repeat center / contain;
 }
 
 /* Footer bar */
@@ -1428,7 +1433,7 @@ body.theme-bw .tile.play .ar {
 }
 
 body.theme-bw .tile.play:before {
-  color: #ffffff !important;
+  background-color: #ffffff !important;
 }
 
 body.theme-bw .tile.mute {
@@ -1464,7 +1469,7 @@ body.theme-bw .line.play .ar {
 }
 
 body.theme-bw .line.play:before {
-  color: #ffffff !important;
+  background-color: #ffffff !important;
 }
 
 /* Per-letter highlight in words */
