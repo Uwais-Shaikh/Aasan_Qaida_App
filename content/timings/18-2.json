@@ -71,6 +71,10 @@
    59.33
   ],
   [
+   59.35,
+   59.5
+  ],
+  [
    59.81,
    62.78
   ],
@@ -1340,6 +1344,53 @@
     "start": 1.19,
     "end": 1.49,
     "say": "fafiruw",
+    "whole": true
+   }
+  ],
+  "29": [
+   {
+    "letters": [
+     0
+    ],
+    "start": 0.0,
+    "end": 0.3,
+    "say": "asaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     1
+    ],
+    "start": 0.3,
+    "end": 0.6,
+    "say": "asaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     2
+    ],
+    "start": 0.6,
+    "end": 0.89,
+    "say": "asaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     3
+    ],
+    "start": 0.89,
+    "end": 1.19,
+    "say": "asaruw",
+    "whole": false
+   },
+   {
+    "letters": [
+     4
+    ],
+    "start": 1.19,
+    "end": 1.49,
+    "say": "asaruw",
     "whole": true
    }
   ]
