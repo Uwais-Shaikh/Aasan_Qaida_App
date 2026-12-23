@@ -16,14 +16,14 @@
   ],
   [
    96.61,
-   137.36
+   129.47
   ],
   [
-   139.39,
-   181.68
+   130.37,
+   166.79
   ],
   [
-   183.25,
+   167.5,
    202.11
   ],
   [
@@ -138,31 +138,31 @@
      0
     ],
     "start": 0.0,
-    "end": 7.33,
+    "end": 5.91,
     "say": "jeem zabar ja"
    },
    {
     "letters": [
      1
     ],
-    "start": 7.33,
-    "end": 14.67,
+    "start": 5.91,
+    "end": 11.83,
     "say": "alif madd"
    },
    {
     "letters": [
      2
     ],
-    "start": 14.67,
-    "end": 22.0,
+    "start": 11.83,
+    "end": 17.74,
     "say": "hamza zabar a"
    },
    {
     "letters": [
      3
     ],
-    "start": 22.0,
-    "end": 29.34,
+    "start": 17.74,
+    "end": 23.66,
     "say": "te jazm"
    },
    {
@@ -172,8 +172,8 @@
      2,
      3
     ],
-    "start": 29.34,
-    "end": 40.75,
+    "start": 23.66,
+    "end": 32.86,
     "say": "= jaat",
     "whole": true
    }
@@ -184,39 +184,39 @@
      0
     ],
     "start": 0.0,
-    "end": 6.09,
+    "end": 5.24,
     "say": "meem zabar ma"
    },
    {
     "letters": [
      1
     ],
-    "start": 6.09,
-    "end": 12.18,
+    "start": 5.24,
+    "end": 10.49,
     "say": "alif madd"
    },
    {
     "letters": [
      2
     ],
-    "start": 12.18,
-    "end": 18.27,
+    "start": 10.49,
+    "end": 15.73,
     "say": "hamza zabar a"
    },
    {
     "letters": [
      3
     ],
-    "start": 18.27,
-    "end": 24.36,
+    "start": 15.73,
+    "end": 20.98,
     "say": "haa zabar ha"
    },
    {
     "letters": [
      4
     ],
-    "start": 24.36,
-    "end": 30.45,
+    "start": 20.98,
+    "end": 26.22,
     "say": "alif"
    },
    {
@@ -227,8 +227,8 @@
      3,
      4
     ],
-    "start": 30.45,
-    "end": 42.29,
+    "start": 26.22,
+    "end": 36.42,
     "say": "= maaha",
     "whole": true
    }
@@ -239,31 +239,31 @@
      0
     ],
     "start": 0.0,
-    "end": 3.39,
+    "end": 6.23,
     "say": "seen zabar sa"
    },
    {
     "letters": [
      1
     ],
-    "start": 3.39,
-    "end": 6.79,
+    "start": 6.23,
+    "end": 12.46,
     "say": "meem zabar ma"
    },
    {
     "letters": [
      2
     ],
-    "start": 6.79,
-    "end": 10.18,
+    "start": 12.46,
+    "end": 18.69,
     "say": "alif madd"
    },
    {
     "letters": [
      3
     ],
-    "start": 10.18,
-    "end": 13.58,
+    "start": 18.69,
+    "end": 24.92,
     "say": "hamza pesh u"
    },
    {
@@ -273,8 +273,8 @@
      2,
      3
     ],
-    "start": 13.58,
-    "end": 18.86,
+    "start": 24.92,
+    "end": 34.61,
     "say": "= samau",
     "whole": true
    }
